@@ -3,96 +3,6 @@
   <channel id="Quince.cr">
     <display-name>UCR Canal 15</display-name>
   </channel>
-  <programme start="20261127000000 -0600" stop="20261127020000 -0600" channel="Quince.cr">
-    <title>Por siempre cine</title>
-  </programme>
-  <programme start="20261127020000 -0600" stop="20261127023000 -0600" channel="Quince.cr">
-    <title>A la gorra ni quien corra</title>
-  </programme>
-  <programme start="20261127023000 -0600" stop="20261127030000 -0600" channel="Quince.cr">
-    <title>Economía y Sociedad</title>
-  </programme>
-  <programme start="20261127030000 -0600" stop="20261127040000 -0600" channel="Quince.cr">
-    <title>UNA Mirada</title>
-  </programme>
-  <programme start="20261127040000 -0600" stop="20261127050000 -0600" channel="Quince.cr">
-    <title>Sexo luego existo</title>
-  </programme>
-  <programme start="20261127050000 -0600" stop="20261127060000 -0600" channel="Quince.cr">
-    <title>Música Progresiva</title>
-  </programme>
-  <programme start="20261127060000 -0600" stop="20261127063000 -0600" channel="Quince.cr">
-    <title>RT: La lista de Erick</title>
-  </programme>
-  <programme start="20261127063000 -0600" stop="20261127070000 -0600" channel="Quince.cr">
-    <title>RPM</title>
-  </programme>
-  <programme start="20261127070000 -0600" stop="20261127080000 -0600" channel="Quince.cr">
-    <title>Desayunos de Radio Universidad</title>
-  </programme>
-  <programme start="20261127080000 -0600" stop="20261127083000 -0600" channel="Quince.cr">
-    <title>Forjadores</title>
-  </programme>
-  <programme start="20261127083000 -0600" stop="20261127090000 -0600" channel="Quince.cr">
-    <title>Desde la U</title>
-  </programme>
-  <programme start="20261127090000 -0600" stop="20261127100000 -0600" channel="Quince.cr">
-    <title>A traves del visor</title>
-  </programme>
-  <programme start="20261127100000 -0600" stop="20261127110000 -0600" channel="Quince.cr">
-    <title>Documental</title>
-  </programme>
-  <programme start="20261127110000 -0600" stop="20261127113000 -0600" channel="Quince.cr">
-    <title>Forjadores</title>
-  </programme>
-  <programme start="20261127113000 -0600" stop="20261127120000 -0600" channel="Quince.cr">
-    <title>RPM</title>
-  </programme>
-  <programme start="20261127120000 -0600" stop="20261127123000 -0600" channel="Quince.cr">
-    <title>DW Noticias</title>
-  </programme>
-  <programme start="20261127123000 -0600" stop="20261127130000 -0600" channel="Quince.cr">
-    <title>RT: Reporta</title>
-  </programme>
-  <programme start="20261127130000 -0600" stop="20261127150000 -0600" channel="Quince.cr">
-    <title>Por siempre cine</title>
-  </programme>
-  <programme start="20261127150000 -0600" stop="20261127153000 -0600" channel="Quince.cr">
-    <title>Imágenes de Iberoamérica</title>
-  </programme>
-  <programme start="20261127153000 -0600" stop="20261127160000 -0600" channel="Quince.cr">
-    <title>RPM</title>
-  </programme>
-  <programme start="20261127160000 -0600" stop="20261127163000 -0600" channel="Quince.cr">
-    <title>Forjadores</title>
-  </programme>
-  <programme start="20261127163000 -0600" stop="20261127170000 -0600" channel="Quince.cr">
-    <title>A la gorra ni quien orra</title>
-  </programme>
-  <programme start="20261127170000 -0600" stop="20261127180000 -0600" channel="Quince.cr">
-    <title>Documental</title>
-  </programme>
-  <programme start="20261127180000 -0600" stop="20261127190000 -0600" channel="Quince.cr">
-    <title>Interferencia</title>
-  </programme>
-  <programme start="20261127190000 -0600" stop="20261127193000 -0600" channel="Quince.cr">
-    <title>DW Noticias</title>
-  </programme>
-  <programme start="20261127193000 -0600" stop="20261127200000 -0600" channel="Quince.cr">
-    <title>Economía y Sociedad</title>
-  </programme>
-  <programme start="20261127200000 -0600" stop="20261127210000 -0600" channel="Quince.cr">
-    <title>UNA Mirada</title>
-  </programme>
-  <programme start="20261127210000 -0600" stop="20261127220000 -0600" channel="Quince.cr">
-    <title>Sexo luego existo</title>
-  </programme>
-  <programme start="20261127220000 -0600" stop="20261127230000 -0600" channel="Quince.cr">
-    <title>Documental</title>
-  </programme>
-  <programme start="20261127230000 -0600" stop="20261128000000 -0600" channel="Quince.cr">
-    <title>Música Progresiva</title>
-  </programme>
   <programme start="20261128000000 -0600" stop="20261128020000 -0600" channel="Quince.cr">
     <title>Por siempre cine</title>
   </programme>
@@ -652,6 +562,96 @@
     <title>Lo que somos</title>
   </programme>
   <programme start="20261203230000 -0600" stop="20261204000000 -0600" channel="Quince.cr">
+    <title>Música Progresiva</title>
+  </programme>
+  <programme start="20261204000000 -0600" stop="20261204020000 -0600" channel="Quince.cr">
+    <title>Por siempre cine</title>
+  </programme>
+  <programme start="20261204020000 -0600" stop="20261204023000 -0600" channel="Quince.cr">
+    <title>A la gorra ni quien corra</title>
+  </programme>
+  <programme start="20261204023000 -0600" stop="20261204030000 -0600" channel="Quince.cr">
+    <title>Economía y Sociedad</title>
+  </programme>
+  <programme start="20261204030000 -0600" stop="20261204040000 -0600" channel="Quince.cr">
+    <title>UNA Mirada</title>
+  </programme>
+  <programme start="20261204040000 -0600" stop="20261204050000 -0600" channel="Quince.cr">
+    <title>Sexo luego existo</title>
+  </programme>
+  <programme start="20261204050000 -0600" stop="20261204060000 -0600" channel="Quince.cr">
+    <title>Música Progresiva</title>
+  </programme>
+  <programme start="20261204060000 -0600" stop="20261204063000 -0600" channel="Quince.cr">
+    <title>RT: La lista de Erick</title>
+  </programme>
+  <programme start="20261204063000 -0600" stop="20261204070000 -0600" channel="Quince.cr">
+    <title>RPM</title>
+  </programme>
+  <programme start="20261204070000 -0600" stop="20261204080000 -0600" channel="Quince.cr">
+    <title>Desayunos de Radio Universidad</title>
+  </programme>
+  <programme start="20261204080000 -0600" stop="20261204083000 -0600" channel="Quince.cr">
+    <title>Forjadores</title>
+  </programme>
+  <programme start="20261204083000 -0600" stop="20261204090000 -0600" channel="Quince.cr">
+    <title>Desde la U</title>
+  </programme>
+  <programme start="20261204090000 -0600" stop="20261204100000 -0600" channel="Quince.cr">
+    <title>A traves del visor</title>
+  </programme>
+  <programme start="20261204100000 -0600" stop="20261204110000 -0600" channel="Quince.cr">
+    <title>Documental</title>
+  </programme>
+  <programme start="20261204110000 -0600" stop="20261204113000 -0600" channel="Quince.cr">
+    <title>Forjadores</title>
+  </programme>
+  <programme start="20261204113000 -0600" stop="20261204120000 -0600" channel="Quince.cr">
+    <title>RPM</title>
+  </programme>
+  <programme start="20261204120000 -0600" stop="20261204123000 -0600" channel="Quince.cr">
+    <title>DW Noticias</title>
+  </programme>
+  <programme start="20261204123000 -0600" stop="20261204130000 -0600" channel="Quince.cr">
+    <title>RT: Reporta</title>
+  </programme>
+  <programme start="20261204130000 -0600" stop="20261204150000 -0600" channel="Quince.cr">
+    <title>Por siempre cine</title>
+  </programme>
+  <programme start="20261204150000 -0600" stop="20261204153000 -0600" channel="Quince.cr">
+    <title>Imágenes de Iberoamérica</title>
+  </programme>
+  <programme start="20261204153000 -0600" stop="20261204160000 -0600" channel="Quince.cr">
+    <title>RPM</title>
+  </programme>
+  <programme start="20261204160000 -0600" stop="20261204163000 -0600" channel="Quince.cr">
+    <title>Forjadores</title>
+  </programme>
+  <programme start="20261204163000 -0600" stop="20261204170000 -0600" channel="Quince.cr">
+    <title>A la gorra ni quien orra</title>
+  </programme>
+  <programme start="20261204170000 -0600" stop="20261204180000 -0600" channel="Quince.cr">
+    <title>Documental</title>
+  </programme>
+  <programme start="20261204180000 -0600" stop="20261204190000 -0600" channel="Quince.cr">
+    <title>Interferencia</title>
+  </programme>
+  <programme start="20261204190000 -0600" stop="20261204193000 -0600" channel="Quince.cr">
+    <title>DW Noticias</title>
+  </programme>
+  <programme start="20261204193000 -0600" stop="20261204200000 -0600" channel="Quince.cr">
+    <title>Economía y Sociedad</title>
+  </programme>
+  <programme start="20261204200000 -0600" stop="20261204210000 -0600" channel="Quince.cr">
+    <title>UNA Mirada</title>
+  </programme>
+  <programme start="20261204210000 -0600" stop="20261204220000 -0600" channel="Quince.cr">
+    <title>Sexo luego existo</title>
+  </programme>
+  <programme start="20261204220000 -0600" stop="20261204230000 -0600" channel="Quince.cr">
+    <title>Documental</title>
+  </programme>
+  <programme start="20261204230000 -0600" stop="20261205000000 -0600" channel="Quince.cr">
     <title>Música Progresiva</title>
   </programme>
 </tv>
