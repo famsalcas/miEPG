@@ -3,33 +3,6 @@
   <channel id="Canal2.cr">
     <display-name>Canal 2 (Costa Rica)</display-name>
   </channel>
-  <programme start="20261128000000 -0600" stop="20261128040000 -0600" channel="Canal2.cr">
-    <title>Playlist</title>
-  </programme>
-  <programme start="20261128040000 -0600" stop="20261128080000 -0600" channel="Canal2.cr">
-    <title>Playlist</title>
-  </programme>
-  <programme start="20261128080000 -0600" stop="20261128120000 -0600" channel="Canal2.cr">
-    <title>Playlist</title>
-  </programme>
-  <programme start="20261128120000 -0600" stop="20261128130000 -0600" channel="Canal2.cr">
-    <title>Zeta TV</title>
-  </programme>
-  <programme start="20261128130000 -0600" stop="20261128140000 -0600" channel="Canal2.cr">
-    <title>Hecho en Costa Rica</title>
-  </programme>
-  <programme start="20261128140000 -0600" stop="20261128170000 -0600" channel="Canal2.cr">
-    <title>Playlist</title>
-  </programme>
-  <programme start="20261128170000 -0600" stop="20261128190000 -0600" channel="Canal2.cr">
-    <title>Best TV</title>
-  </programme>
-  <programme start="20261128190000 -0600" stop="20261128220000 -0600" channel="Canal2.cr">
-    <title>Playlist</title>
-  </programme>
-  <programme start="20261128220000 -0600" stop="20261129000000 -0600" channel="Canal2.cr">
-    <title>Best TV</title>
-  </programme>
   <programme start="20261129000000 -0600" stop="20261129040000 -0600" channel="Canal2.cr">
     <title>Playlist</title>
   </programme>
@@ -252,7 +225,34 @@
   <programme start="20261204210000 -0600" stop="20261204223000 -0600" channel="Canal2.cr">
     <title>Playlist</title>
   </programme>
-  <programme start="20261204223000 -0600" stop="20261204233000 -0600" channel="Canal2.cr">
+  <programme start="20261204223000 -0600" stop="20261205000000 -0600" channel="Canal2.cr">
     <title>Pelando el ojo</title>
+  </programme>
+  <programme start="20261205000000 -0600" stop="20261205040000 -0600" channel="Canal2.cr">
+    <title>Playlist</title>
+  </programme>
+  <programme start="20261205040000 -0600" stop="20261205080000 -0600" channel="Canal2.cr">
+    <title>Playlist</title>
+  </programme>
+  <programme start="20261205080000 -0600" stop="20261205120000 -0600" channel="Canal2.cr">
+    <title>Playlist</title>
+  </programme>
+  <programme start="20261205120000 -0600" stop="20261205130000 -0600" channel="Canal2.cr">
+    <title>Zeta TV</title>
+  </programme>
+  <programme start="20261205130000 -0600" stop="20261205140000 -0600" channel="Canal2.cr">
+    <title>Hecho en Costa Rica</title>
+  </programme>
+  <programme start="20261205140000 -0600" stop="20261205170000 -0600" channel="Canal2.cr">
+    <title>Playlist</title>
+  </programme>
+  <programme start="20261205170000 -0600" stop="20261205190000 -0600" channel="Canal2.cr">
+    <title>Best TV</title>
+  </programme>
+  <programme start="20261205190000 -0600" stop="20261205220000 -0600" channel="Canal2.cr">
+    <title>Playlist</title>
+  </programme>
+  <programme start="20261205220000 -0600" stop="20261205230000 -0600" channel="Canal2.cr">
+    <title>Best TV</title>
   </programme>
 </tv>

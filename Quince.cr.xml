@@ -3,90 +3,6 @@
   <channel id="Quince.cr">
     <display-name>UCR Canal 15</display-name>
   </channel>
-  <programme start="20261128000000 -0600" stop="20261128020000 -0600" channel="Quince.cr">
-    <title>Por siempre cine</title>
-  </programme>
-  <programme start="20261128020000 -0600" stop="20261128040000 -0600" channel="Quince.cr">
-    <title>Palco Preferencial</title>
-  </programme>
-  <programme start="20261128040000 -0600" stop="20261128050000 -0600" channel="Quince.cr">
-    <title>Música Progresiva</title>
-  </programme>
-  <programme start="20261128050000 -0600" stop="20261128060000 -0600" channel="Quince.cr">
-    <title>Pandemonium</title>
-  </programme>
-  <programme start="20261128060000 -0600" stop="20261128063000 -0600" channel="Quince.cr">
-    <title>NCC: Noticiero Cientifico y Cultural</title>
-  </programme>
-  <programme start="20261128063000 -0600" stop="20261128070000 -0600" channel="Quince.cr">
-    <title>Euromaxx</title>
-  </programme>
-  <programme start="20261128070000 -0600" stop="20261128073000 -0600" channel="Quince.cr">
-    <title>Panda Chino</title>
-  </programme>
-  <programme start="20261128073000 -0600" stop="20261128080000 -0600" channel="Quince.cr">
-    <title>Clubes son amores</title>
-  </programme>
-  <programme start="20261128080000 -0600" stop="20261128083000 -0600" channel="Quince.cr">
-    <title>Bien a gusto</title>
-  </programme>
-  <programme start="20261128083000 -0600" stop="20261128090000 -0600" channel="Quince.cr">
-    <title>Economía y Sociedad</title>
-  </programme>
-  <programme start="20261128090000 -0600" stop="20261128100000 -0600" channel="Quince.cr">
-    <title>UNA Mirada</title>
-  </programme>
-  <programme start="20261128100000 -0600" stop="20261128103000 -0600" channel="Quince.cr">
-    <title>Fuerza Latina</title>
-  </programme>
-  <programme start="20261128103000 -0600" stop="20261128110000 -0600" channel="Quince.cr">
-    <title>Euromaxx</title>
-  </programme>
-  <programme start="20261128110000 -0600" stop="20261128113000 -0600" channel="Quince.cr">
-    <title>NCC: Noticiero Cientifico y Cultural</title>
-  </programme>
-  <programme start="20261128113000 -0600" stop="20261128120000 -0600" channel="Quince.cr">
-    <title>NCC: Noticiero Cientifico y Cultural</title>
-  </programme>
-  <programme start="20261128120000 -0600" stop="20261128123000 -0600" channel="Quince.cr">
-    <title>DW Noticias</title>
-  </programme>
-  <programme start="20261128123000 -0600" stop="20261128130000 -0600" channel="Quince.cr">
-    <title>RT: La lista de Erick</title>
-  </programme>
-  <programme start="20261128130000 -0600" stop="20261128133000 -0600" channel="Quince.cr">
-    <title>Q-Deportes</title>
-  </programme>
-  <programme start="20261128133000 -0600" stop="20261128140000 -0600" channel="Quince.cr">
-    <title>BIen a gusto</title>
-  </programme>
-  <programme start="20261128140000 -0600" stop="20261128150000 -0600" channel="Quince.cr">
-    <title>JOyas de GUanajuato</title>
-  </programme>
-  <programme start="20261128150000 -0600" stop="20261128170000 -0600" channel="Quince.cr">
-    <title>Por siempre cine</title>
-  </programme>
-  <programme start="20261128170000 -0600" stop="20261128173000 -0600" channel="Quince.cr">
-    <title>NCC: Noticiero Cientifico y Cultural</title>
-  </programme>
-  <programme start="20261128173000 -0600" stop="20261128180000 -0600" channel="Quince.cr">
-    <title>NCC: Noticiero Cientifico y Cultural</title>
-  </programme>
-  <programme start="20261128180000 -0600" stop="20261128190000 -0600" channel="Quince.cr">
-    <title>El museo del viento</title>
-  </programme>
-  <programme start="20261128190000 -0600" stop="20261128200000 -0600" channel="Quince.cr">
-    <title>Sexo luego existo</title>
-  </programme>
-  <programme start="20261128200000 -0600" stop="20261128220000 -0600" channel="Quince.cr">
-    <title>Palco Preferencial</title>
-  </programme>
-  <programme start="20261128220000 -0600" stop="20261128230000 -0600" channel="Quince.cr">
-    <title>Música Progresiva</title>
-  </programme>
-  <programme start="20261128230000 -0600" stop="20261129000000 -0600" channel="Quince.cr">
-    <title>Pandemonium</title>
-  </programme>
   <programme start="20261129000000 -0600" stop="20261129020000 -0600" channel="Quince.cr">
     <title>Palco Preferencial</title>
   </programme>
@@ -653,5 +569,89 @@
   </programme>
   <programme start="20261204230000 -0600" stop="20261205000000 -0600" channel="Quince.cr">
     <title>Música Progresiva</title>
+  </programme>
+  <programme start="20261205000000 -0600" stop="20261205020000 -0600" channel="Quince.cr">
+    <title>Por siempre cine</title>
+  </programme>
+  <programme start="20261205020000 -0600" stop="20261205040000 -0600" channel="Quince.cr">
+    <title>Palco Preferencial</title>
+  </programme>
+  <programme start="20261205040000 -0600" stop="20261205050000 -0600" channel="Quince.cr">
+    <title>Música Progresiva</title>
+  </programme>
+  <programme start="20261205050000 -0600" stop="20261205060000 -0600" channel="Quince.cr">
+    <title>Pandemonium</title>
+  </programme>
+  <programme start="20261205060000 -0600" stop="20261205063000 -0600" channel="Quince.cr">
+    <title>NCC: Noticiero Cientifico y Cultural</title>
+  </programme>
+  <programme start="20261205063000 -0600" stop="20261205070000 -0600" channel="Quince.cr">
+    <title>Euromaxx</title>
+  </programme>
+  <programme start="20261205070000 -0600" stop="20261205073000 -0600" channel="Quince.cr">
+    <title>Panda Chino</title>
+  </programme>
+  <programme start="20261205073000 -0600" stop="20261205080000 -0600" channel="Quince.cr">
+    <title>Clubes son amores</title>
+  </programme>
+  <programme start="20261205080000 -0600" stop="20261205083000 -0600" channel="Quince.cr">
+    <title>Bien a gusto</title>
+  </programme>
+  <programme start="20261205083000 -0600" stop="20261205090000 -0600" channel="Quince.cr">
+    <title>Economía y Sociedad</title>
+  </programme>
+  <programme start="20261205090000 -0600" stop="20261205100000 -0600" channel="Quince.cr">
+    <title>UNA Mirada</title>
+  </programme>
+  <programme start="20261205100000 -0600" stop="20261205103000 -0600" channel="Quince.cr">
+    <title>Fuerza Latina</title>
+  </programme>
+  <programme start="20261205103000 -0600" stop="20261205110000 -0600" channel="Quince.cr">
+    <title>Euromaxx</title>
+  </programme>
+  <programme start="20261205110000 -0600" stop="20261205113000 -0600" channel="Quince.cr">
+    <title>NCC: Noticiero Cientifico y Cultural</title>
+  </programme>
+  <programme start="20261205113000 -0600" stop="20261205120000 -0600" channel="Quince.cr">
+    <title>NCC: Noticiero Cientifico y Cultural</title>
+  </programme>
+  <programme start="20261205120000 -0600" stop="20261205123000 -0600" channel="Quince.cr">
+    <title>DW Noticias</title>
+  </programme>
+  <programme start="20261205123000 -0600" stop="20261205130000 -0600" channel="Quince.cr">
+    <title>RT: La lista de Erick</title>
+  </programme>
+  <programme start="20261205130000 -0600" stop="20261205133000 -0600" channel="Quince.cr">
+    <title>Q-Deportes</title>
+  </programme>
+  <programme start="20261205133000 -0600" stop="20261205140000 -0600" channel="Quince.cr">
+    <title>BIen a gusto</title>
+  </programme>
+  <programme start="20261205140000 -0600" stop="20261205150000 -0600" channel="Quince.cr">
+    <title>JOyas de GUanajuato</title>
+  </programme>
+  <programme start="20261205150000 -0600" stop="20261205170000 -0600" channel="Quince.cr">
+    <title>Por siempre cine</title>
+  </programme>
+  <programme start="20261205170000 -0600" stop="20261205173000 -0600" channel="Quince.cr">
+    <title>NCC: Noticiero Cientifico y Cultural</title>
+  </programme>
+  <programme start="20261205173000 -0600" stop="20261205180000 -0600" channel="Quince.cr">
+    <title>NCC: Noticiero Cientifico y Cultural</title>
+  </programme>
+  <programme start="20261205180000 -0600" stop="20261205190000 -0600" channel="Quince.cr">
+    <title>El museo del viento</title>
+  </programme>
+  <programme start="20261205190000 -0600" stop="20261205200000 -0600" channel="Quince.cr">
+    <title>Sexo luego existo</title>
+  </programme>
+  <programme start="20261205200000 -0600" stop="20261205220000 -0600" channel="Quince.cr">
+    <title>Palco Preferencial</title>
+  </programme>
+  <programme start="20261205220000 -0600" stop="20261205230000 -0600" channel="Quince.cr">
+    <title>Música Progresiva</title>
+  </programme>
+  <programme start="20261205230000 -0600" stop="20261206000000 -0600" channel="Quince.cr">
+    <title>Pandemonium</title>
   </programme>
 </tv>
