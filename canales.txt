@@ -293,6 +293,7 @@ La 2,La2
 0636,TVEInternacional.cr
 0225,ArirangTV
 CGTN en Espanol,CGTNESPANOL.uy
+CGTN Documentary,CGTN-Documentary
 DW,DW.ni
 0643,HispanTV.ar
 I566.69367.schedulesdirect.org,RussiaToday.mx
@@ -377,6 +378,7 @@ I192.27773.schedulesdirect.org,CNNenEspanol.ni
 ForoTV,FOROtv.mx
 Fox News,FoxNews.ni
 El Toro TV,ElToro
+Negocios TV,NegociosTV
 I348.105781.schedulesdirect.org,France24-ES
 tlformula,Teleformula
 24H.Cl,24Chile
@@ -454,6 +456,7 @@ M+ Estrenos HD,MovistarEstrenos
 Daystar.Español.us2,DaystarES
 ESNE,ElSembrador
 I310.16350.schedulesdirect.org,EWTN
+TR3CE,TR3CE
 MariaVision,MariaVision
 America.ar,America.ar
 America TV,America.pe
