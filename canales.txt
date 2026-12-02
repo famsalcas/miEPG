@@ -55,7 +55,7 @@ plex.tv.FreeTV.Estelar.plex,freetv-estelar
 plex.tv.FreeTV.Familia.plex,freetv-familia
 plex.tv.FreeTV.Sureño.plex,freetv-sureno
 plex.tv.FreeTV.Horror.plex,freetv-terror
-plex.tv.ARTFLIX.-.Movie.Classics.plex,Artflix-Es
+plex.tv.ARTFLIX.-.Películas.Clásicas.plex,Artflix-Es
 42ee7ce6165d5342be3e509f0afe5048,Canela.Clasicos
 02cdd68d6244543b83ff35d990891463,Canela.HollywoodyMas
 3bc1756db0ef525b9cab86edcd426c55,Canela.NarcoDrama
