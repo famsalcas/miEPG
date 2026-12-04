@@ -1,11 +1,11 @@
 Canal1.cr,Canal1.cr
 Canal2.cr,Canal2.cr
-Canal4HD.cr,Canal4.cr
-6 de Costa Rica,Canal6.cr
-7 de Costa Rica Teletica,7_Teletica.cr
-Multimedios Costa Rica,Canal8.cr
-11 de Costa Rica,Canal11.cr
-Canal13HD.cr,Canal13.cr
+Canal.4.de.Costa.Rica.cr,Canal4.cr
+Canal.6.de.Costa.Rica.cr,Canal6.cr
+Canal.7.de.Costa.Rica.(Teletica).cr,Teletica.cr
+Canal.Multimedios.(Costa.Rica).cr,Canal8.cr
+Canal.11.de.Costa.Rica.cr,Canal11.cr
+Canal.13.de.Costa.Rica.cr,Canal13.cr
 Tvn14.cr,Tvn14.cr
 Tvsur14.cr,Tvsur14.cr
 Quince.cr,Quince.cr
@@ -16,7 +16,7 @@ Enlace,Enlace.cr
 Trivision.cr,Trivision.cr
 Opa.cr,Opa.cr
 Telefides.cr,Telefides.cr
-Extra TV 42 de Costa Rica,Canal42.cr
+Canal.Extra.TV.42.de.Costa.Rica.cr,Canal42.cr
 SanJoseTV.cr,SanJoseTV.cr
 Tv Retro Palmares,TvRetroPalmares.ms
 RetroX TV,RetroXTV.ms
@@ -71,7 +71,7 @@ Cine Mexicano,CineMexicano.mx
 608049aefa2b8ae93c2c3a63-67db0a3892cb453db28ab020,CineRomantico
 Cine Sony,CineSONY.us
 608049aefa2b8ae93c2c3a63-67db3546d66f778a752f7eaa,Pelimex
-Cinecanal Pacífico,Cinecanal.gt
+Canal.Cinecanal.(Costa.Rica).cr,Cinecanal.gt
 Cinema Platino,CinemaPlatino.cr
 Cinemax Panregional,Cinemax.ni
 608049aefa2b8ae93c2c3a63-62167144ab2095ca85353ad6,CINEPRIDE
@@ -143,8 +143,7 @@ Space Panregional,Space.ni
 Studio Universal Panregional,StudioUniversal.ni
 Canal.Sundance.TV.(España).sv,SundanceTV
 TCM,TCM.cr
-TNT Centroamérica y Caribe,TNT.ni
-TNT.Mx,TNT.mx
+Canal.TNT.(Costa.Rica).cr,TNT.ni
 I208.16288.schedulesdirect.org,DePelícula.cr
 0442,az-deportes
 AYM Sports,AYMSports.mx
@@ -183,7 +182,7 @@ FOX SPORTS 3 AR,FOXSports3.ar
 Fox Sports Cono Norte,FOXSports.mx
 I341.71328.schedulesdirect.org,FOXSports2.mx
 Fox Sports 3,FOXSports3.mx
-futvHD,FUTV
+FUTV.(Costa.Rica).cr,FUTV
 0648,Garage.ar
 GolPlay.es,GolPlay.es
 Golf Channel,GolfChannel.cr
@@ -417,19 +416,19 @@ Golden Premier,GoldenPremier.mx
 Golden Premier 2,GoldenPremier2.mx
 HBO Chile,HBO.cl
 HBOHD.Sur,HBO.co
-hboHD.Mx,HBO.ni
+Canal.HBO.(Costa.Rica).cr,HBO.ni
 HBO.East.us2,HBO.us
-HBO 2,BO2Latinoamerica.ni
+Canal.HBO.2.Latinoamérica.cr,HBO2Latinoamerica.ni
 HBO.Comedy.HD.us2,HBOComedy.us
 I391.34879.schedulesdirect.org,HBOFamilyLatinoamerica.ni
 HBO.Hits.us2,HBOHits.us
 HBO Latino Este,HBOLatinoEste.ni
 HBO.Zone.HD.us2,HBOMovies.us
-HBO Mundi,HBOMundi.ni
-HBOPlHD.Mx,HBOPlus.ni 
-HBOPop.Lat,HBOPop.ni
+Canal.HBO.Mundi.cr,HBOMundi.ni
+Canal.HBO.Plus.cr,HBOPlus.ni
+Canal.HBO.Pop.cr,HBOPop.ni
 I407.80120.schedulesdirect.org,HBOSignatureLatinoamerica.ni
-I409.34887.schedulesdirect.org,HBOXtreme.ni
+Canal.HBO.Xtreme.cr,HBOXtreme.ni
 MGM.Presents.us2,MGMPresents.us
 MGM.Presents.Action.us2,MGMPresentsAction.us
 MGM.Presents:.Horror.us2,MGMPresentsHorror.us
