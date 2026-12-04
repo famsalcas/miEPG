@@ -293,6 +293,7 @@
 0615,Telemundo Internacional • Feed 1,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0615.png
 1615,Telemundo Internacional • Feed 2,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0615.png
 0616,Univisión,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0616.png
+1616,Univisión Miami,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0616.png
 0617,Galavisión,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0617.png
 0618,Atreseries • Feed 1,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0618.png
 1618,Atreseries • Feed 2,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0618.png
@@ -329,6 +330,7 @@
 1646,Universo • Feed 2,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0646.png
 0647,Telemundo Puerto Rico,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0647.png
 0648,El Garage TV,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0648.png
+0649,Telemundo Miami,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0649.png
 0701,Discovery Channel • Feed 1,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0701.png
 1701,Discovery Channel • Feed 2,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0701.png
 2701,Discovery Channel • Feed 3,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0701.png
@@ -634,6 +636,8 @@ py0008,C9N • Paraguay,https://raw.githubusercontent.com/Puticastillo/EPGCL/mai
 py0009,NPY • Paraguay,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/homero/0000.jpg
 py0010,Unicanal • Paraguay,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/homero/0000.jpg
 py0011,Estación 40 • Paraguay,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/py0011.png
+py0012,Monumental TV • Paraguay,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/py0012.png
+py0013,Mega TV • Paraguay,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/py0013.png
 sv0001,Canal 2 (TCS) • El Salvador,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/homero/0000.jpg
 sv0002,Canal 4 (TCS) • El Salvador,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/homero/0000.jpg
 sv0003,Canal 6 (TCS) • El Salvador,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/homero/0000.jpg
