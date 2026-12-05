@@ -3,57 +3,6 @@
   <channel id="Opa.cr">
     <display-name>Opa Canal 36</display-name>
   </channel>
-  <programme start="20261204003000 -0600" stop="20261204020000 -0600" channel="Opa.cr">
-    <title>El Octavo Mandamiento</title>
-  </programme>
-  <programme start="20261204020000 -0600" stop="20261204080000 -0600" channel="Opa.cr">
-    <title>Central Ahora</title>
-  </programme>
-  <programme start="20261204080000 -0600" stop="20261204090000 -0600" channel="Opa.cr">
-    <title>Central Noticias</title>
-  </programme>
-  <programme start="20261204090000 -0600" stop="20261204100000 -0600" channel="Opa.cr">
-    <title>Está Pasando</title>
-  </programme>
-  <programme start="20261204100000 -0600" stop="20261204110000 -0600" channel="Opa.cr">
-    <title>Misa</title>
-  </programme>
-  <programme start="20261204110000 -0600" stop="20261204123000 -0600" channel="Opa.cr">
-    <title>El Octavo Mandamiento</title>
-  </programme>
-  <programme start="20261204123000 -0600" stop="20261204130000 -0600" channel="Opa.cr">
-    <title>Testigo Directo</title>
-  </programme>
-  <programme start="20261204130000 -0600" stop="20261204140000 -0600" channel="Opa.cr">
-    <title>Fuera de juego</title>
-  </programme>
-  <programme start="20261204140000 -0600" stop="20261204160000 -0600" channel="Opa.cr">
-    <title>Central Ahora</title>
-  </programme>
-  <programme start="20261204160000 -0600" stop="20261204170000 -0600" channel="Opa.cr">
-    <title>Central Mundo</title>
-  </programme>
-  <programme start="20261204170000 -0600" stop="20261204180000 -0600" channel="Opa.cr">
-    <title>Se vive la</title>
-  </programme>
-  <programme start="20261204180000 -0600" stop="20261204190000 -0600" channel="Opa.cr">
-    <title>Central Noticias</title>
-  </programme>
-  <programme start="20261204190000 -0600" stop="20261204200000 -0600" channel="Opa.cr">
-    <title>Está Pasando</title>
-  </programme>
-  <programme start="20261204200000 -0600" stop="20261204213000 -0600" channel="Opa.cr">
-    <title>El Octavo Mandamiento</title>
-  </programme>
-  <programme start="20261204213000 -0600" stop="20261204223000 -0600" channel="Opa.cr">
-    <title>Central Noticias</title>
-  </programme>
-  <programme start="20261204223000 -0600" stop="20261204233000 -0600" channel="Opa.cr">
-    <title>Se vive la</title>
-  </programme>
-  <programme start="20261204233000 -0600" stop="20261205003000 -0600" channel="Opa.cr">
-    <title>Testigo Directo</title>
-  </programme>
   <programme start="20261205003000 -0600" stop="20261205020000 -0600" channel="Opa.cr">
     <title>El Octavo Mandamiento</title>
   </programme>
@@ -322,6 +271,57 @@
     <title>A doble nudo</title>
   </programme>
   <programme start="20261210233000 -0600" stop="20261211003000 -0600" channel="Opa.cr">
+    <title>Testigo Directo</title>
+  </programme>
+  <programme start="20261211003000 -0600" stop="20261211020000 -0600" channel="Opa.cr">
+    <title>El Octavo Mandamiento</title>
+  </programme>
+  <programme start="20261211020000 -0600" stop="20261211080000 -0600" channel="Opa.cr">
+    <title>Central Ahora</title>
+  </programme>
+  <programme start="20261211080000 -0600" stop="20261211090000 -0600" channel="Opa.cr">
+    <title>Central Noticias</title>
+  </programme>
+  <programme start="20261211090000 -0600" stop="20261211100000 -0600" channel="Opa.cr">
+    <title>Está Pasando</title>
+  </programme>
+  <programme start="20261211100000 -0600" stop="20261211110000 -0600" channel="Opa.cr">
+    <title>Misa</title>
+  </programme>
+  <programme start="20261211110000 -0600" stop="20261211123000 -0600" channel="Opa.cr">
+    <title>El Octavo Mandamiento</title>
+  </programme>
+  <programme start="20261211123000 -0600" stop="20261211130000 -0600" channel="Opa.cr">
+    <title>Testigo Directo</title>
+  </programme>
+  <programme start="20261211130000 -0600" stop="20261211140000 -0600" channel="Opa.cr">
+    <title>Fuera de juego</title>
+  </programme>
+  <programme start="20261211140000 -0600" stop="20261211160000 -0600" channel="Opa.cr">
+    <title>Central Ahora</title>
+  </programme>
+  <programme start="20261211160000 -0600" stop="20261211170000 -0600" channel="Opa.cr">
+    <title>Central Mundo</title>
+  </programme>
+  <programme start="20261211170000 -0600" stop="20261211180000 -0600" channel="Opa.cr">
+    <title>Se vive la</title>
+  </programme>
+  <programme start="20261211180000 -0600" stop="20261211190000 -0600" channel="Opa.cr">
+    <title>Central Noticias</title>
+  </programme>
+  <programme start="20261211190000 -0600" stop="20261211200000 -0600" channel="Opa.cr">
+    <title>Está Pasando</title>
+  </programme>
+  <programme start="20261211200000 -0600" stop="20261211213000 -0600" channel="Opa.cr">
+    <title>El Octavo Mandamiento</title>
+  </programme>
+  <programme start="20261211213000 -0600" stop="20261211223000 -0600" channel="Opa.cr">
+    <title>Central Noticias</title>
+  </programme>
+  <programme start="20261211223000 -0600" stop="20261211233000 -0600" channel="Opa.cr">
+    <title>Se vive la</title>
+  </programme>
+  <programme start="20261211233000 -0600" stop="20261212003000 -0600" channel="Opa.cr">
     <title>Testigo Directo</title>
   </programme>
 </tv>
