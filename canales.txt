@@ -1,11 +1,11 @@
 Canal1.cr,Canal1.cr
 Canal2.cr,Canal2.cr
-Canal.4.de.Costa.Rica.cr,Canal4.cr
-Canal.6.de.Costa.Rica.cr,Canal6.cr
-Canal.7.de.Costa.Rica.(Teletica).cr,Teletica.cr
-Canal.Multimedios.(Costa.Rica).cr,Canal8.cr
-Canal.11.de.Costa.Rica.cr,Canal11.cr
-Canal.13.de.Costa.Rica.cr,Canal13.cr
+Canal4.cr,Canal4.cr
+cr0002,Canal6.cr
+cr0001,Teletica.cr
+cr0005,Canal8.cr
+cr0003,Canal11.cr
+cr0004,Canal13.cr
 Tvn14.cr,Tvn14.cr
 Tvsur14.cr,Tvsur14.cr
 Quince.cr,Quince.cr
@@ -16,7 +16,7 @@ Enlace,Enlace.cr
 Trivision.cr,Trivision.cr
 Opa.cr,Opa.cr
 Telefides.cr,Telefides.cr
-Canal.Extra.TV.42.de.Costa.Rica.cr,Canal42.cr
+Extra TV 42 de Costa Rica,Canal42.cr
 SanJoseTV.cr,SanJoseTV.cr
 Tv Retro Palmares,TvRetroPalmares.ms
 RetroX TV,RetroXTV.ms
@@ -182,7 +182,7 @@ FOX SPORTS 3 AR,FOXSports3.ar
 Fox Sports Cono Norte,FOXSports.mx
 I341.71328.schedulesdirect.org,FOXSports2.mx
 Fox Sports 3,FOXSports3.mx
-FUTV.(Costa.Rica).cr,FUTV
+FUTV,FUTV
 0648,Garage.ar
 GolPlay.es,GolPlay.es
 Golf Channel,GolfChannel.cr
