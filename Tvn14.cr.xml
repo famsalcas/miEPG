@@ -3,63 +3,6 @@
   <channel id="Tvn14.cr">
     <display-name>TV Norte 14</display-name>
   </channel>
-  <programme start="20261205000000 -0600" stop="20261205050000 -0600" channel="Tvn14.cr">
-    <title>Videos Musicales</title>
-  </programme>
-  <programme start="20261205050000 -0600" stop="20261205060000 -0600" channel="Tvn14.cr">
-    <title>Música Alegre</title>
-  </programme>
-  <programme start="20261205060000 -0600" stop="20261205070000 -0600" channel="Tvn14.cr">
-    <title>TVN Noticias Rep</title>
-  </programme>
-  <programme start="20261205070000 -0600" stop="20261205073000 -0600" channel="Tvn14.cr">
-    <title>En Forma – DW-Rep</title>
-  </programme>
-  <programme start="20261205073000 -0600" stop="20261205080000 -0600" channel="Tvn14.cr">
-    <title>RPM – DW Rep</title>
-  </programme>
-  <programme start="20261205080000 -0600" stop="20261205083000 -0600" channel="Tvn14.cr">
-    <title>Escápate – DW</title>
-  </programme>
-  <programme start="20261205083000 -0600" stop="20261205090000 -0600" channel="Tvn14.cr">
-    <title>ABC mouse REP</title>
-  </programme>
-  <programme start="20261205090000 -0600" stop="20261205110000 -0600" channel="Tvn14.cr">
-    <title>FRANJA INFANTIL REP Lunes</title>
-  </programme>
-  <programme start="20261205110000 -0600" stop="20261205130000 -0600" channel="Tvn14.cr">
-    <title>Tome Nota – Rep Martes</title>
-  </programme>
-  <programme start="20261205130000 -0600" stop="20261205140000 -0600" channel="Tvn14.cr">
-    <title>El Cirujano – China Rep</title>
-  </programme>
-  <programme start="20261205130000 -0600" stop="20261205140000 -0600" channel="Tvn14.cr">
-    <title>Buen Sabor</title>
-  </programme>
-  <programme start="20261205140000 -0600" stop="20261205160000 -0600" channel="Tvn14.cr">
-    <title>Explosión musical</title>
-  </programme>
-  <programme start="20261205160000 -0600" stop="20261205170000 -0600" channel="Tvn14.cr">
-    <title>Estacion 14 – Rep</title>
-  </programme>
-  <programme start="20261205170000 -0600" stop="20261205180000 -0600" channel="Tvn14.cr">
-    <title>Cultura Friki</title>
-  </programme>
-  <programme start="20261205180000 -0600" stop="20261205190000 -0600" channel="Tvn14.cr">
-    <title>TVN Noticias edición sabatina</title>
-  </programme>
-  <programme start="20261205190000 -0600" stop="20261205193000 -0600" channel="Tvn14.cr">
-    <title>LÚDICO Presenta</title>
-  </programme>
-  <programme start="20261205193000 -0600" stop="20261205210000 -0600" channel="Tvn14.cr">
-    <title>Cine del Recuerdo</title>
-  </programme>
-  <programme start="20261205210000 -0600" stop="20261205230000 -0600" channel="Tvn14.cr">
-    <title>Explosión Musical – Rep</title>
-  </programme>
-  <programme start="20261205230000 -0600" stop="20261206000000 -0600" channel="Tvn14.cr">
-    <title>TVN NOTICIAS Sabatino Rep</title>
-  </programme>
   <programme start="20261206000000 -0600" stop="20261206030000 -0600" channel="Tvn14.cr">
     <title>Videos Musicales</title>
   </programme>
@@ -491,5 +434,62 @@
   </programme>
   <programme start="20261211230000 -0600" stop="20261212000000 -0600" channel="Tvn14.cr">
     <title>TVN Noticias (Repetición)</title>
+  </programme>
+  <programme start="20261212000000 -0600" stop="20261212050000 -0600" channel="Tvn14.cr">
+    <title>Videos Musicales</title>
+  </programme>
+  <programme start="20261212050000 -0600" stop="20261212060000 -0600" channel="Tvn14.cr">
+    <title>Música Alegre</title>
+  </programme>
+  <programme start="20261212060000 -0600" stop="20261212070000 -0600" channel="Tvn14.cr">
+    <title>TVN Noticias Rep</title>
+  </programme>
+  <programme start="20261212070000 -0600" stop="20261212073000 -0600" channel="Tvn14.cr">
+    <title>En Forma – DW-Rep</title>
+  </programme>
+  <programme start="20261212073000 -0600" stop="20261212080000 -0600" channel="Tvn14.cr">
+    <title>RPM – DW Rep</title>
+  </programme>
+  <programme start="20261212080000 -0600" stop="20261212083000 -0600" channel="Tvn14.cr">
+    <title>Escápate – DW</title>
+  </programme>
+  <programme start="20261212083000 -0600" stop="20261212090000 -0600" channel="Tvn14.cr">
+    <title>ABC mouse REP</title>
+  </programme>
+  <programme start="20261212090000 -0600" stop="20261212110000 -0600" channel="Tvn14.cr">
+    <title>FRANJA INFANTIL REP Lunes</title>
+  </programme>
+  <programme start="20261212110000 -0600" stop="20261212130000 -0600" channel="Tvn14.cr">
+    <title>Tome Nota – Rep Martes</title>
+  </programme>
+  <programme start="20261212130000 -0600" stop="20261212140000 -0600" channel="Tvn14.cr">
+    <title>El Cirujano – China Rep</title>
+  </programme>
+  <programme start="20261212130000 -0600" stop="20261212140000 -0600" channel="Tvn14.cr">
+    <title>Buen Sabor</title>
+  </programme>
+  <programme start="20261212140000 -0600" stop="20261212160000 -0600" channel="Tvn14.cr">
+    <title>Explosión musical</title>
+  </programme>
+  <programme start="20261212160000 -0600" stop="20261212170000 -0600" channel="Tvn14.cr">
+    <title>Estacion 14 – Rep</title>
+  </programme>
+  <programme start="20261212170000 -0600" stop="20261212180000 -0600" channel="Tvn14.cr">
+    <title>Cultura Friki</title>
+  </programme>
+  <programme start="20261212180000 -0600" stop="20261212190000 -0600" channel="Tvn14.cr">
+    <title>TVN Noticias edición sabatina</title>
+  </programme>
+  <programme start="20261212190000 -0600" stop="20261212193000 -0600" channel="Tvn14.cr">
+    <title>LÚDICO Presenta</title>
+  </programme>
+  <programme start="20261212193000 -0600" stop="20261212210000 -0600" channel="Tvn14.cr">
+    <title>Cine del Recuerdo</title>
+  </programme>
+  <programme start="20261212210000 -0600" stop="20261212230000 -0600" channel="Tvn14.cr">
+    <title>Explosión Musical – Rep</title>
+  </programme>
+  <programme start="20261212230000 -0600" stop="20261213000000 -0600" channel="Tvn14.cr">
+    <title>TVN NOTICIAS Sabatino Rep</title>
   </programme>
 </tv>
