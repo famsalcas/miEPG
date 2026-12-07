@@ -1,11 +1,11 @@
 Canal1.cr,Canal1.cr
 Canal2.cr,Canal2.cr
-Canal4.cr,Canal4.cr
-cr0002,Canal6.cr
-cr0001,Teletica.cr
-cr0005,Canal8.cr
-cr0003,Canal11.cr
-cr0004,Canal13.cr
+4 de Costa Rica,Canal4.cr
+6 de Costa Rica,Canal6.cr
+7 de Costa Rica Teletica,Teletica.cr
+Multimedios Costa Rica,Canal8.cr
+11 de Costa Rica,Canal11.cr
+13 de Costa Rica,Canal13.cr
 Tvn14.cr,Tvn14.cr
 Tvsur14.cr,Tvsur14.cr
 Quince.cr,Quince.cr
