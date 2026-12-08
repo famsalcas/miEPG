@@ -3,48 +3,6 @@
   <channel id="Canal2.cr">
     <display-name>Canal 2 (Costa Rica)</display-name>
   </channel>
-  <programme start="20261207000000 -0600" stop="20261207040000 -0600" channel="Canal2.cr">
-    <title>Playlist</title>
-  </programme>
-  <programme start="20261207040000 -0600" stop="20261207060000 -0600" channel="Canal2.cr">
-    <title>Playlist</title>
-  </programme>
-  <programme start="20261207060000 -0600" stop="20261207070000 -0600" channel="Canal2.cr">
-    <title>Noticias Monumental</title>
-  </programme>
-  <programme start="20261207070000 -0600" stop="20261207090000 -0600" channel="Canal2.cr">
-    <title>Nuestra Voz</title>
-  </programme>
-  <programme start="20261207090000 -0600" stop="20261207110000 -0600" channel="Canal2.cr">
-    <title>Playlist</title>
-  </programme>
-  <programme start="20261207110000 -0600" stop="20261207123000 -0600" channel="Canal2.cr">
-    <title>Noticias Monumental</title>
-  </programme>
-  <programme start="20261207123000 -0600" stop="20261207140000 -0600" channel="Canal2.cr">
-    <title>Escenario Deportivo</title>
-  </programme>
-  <programme start="20261207140000 -0600" stop="20261207150000 -0600" channel="Canal2.cr">
-    <title>Videoteca</title>
-  </programme>
-  <programme start="20261207150000 -0600" stop="20261207160000 -0600" channel="Canal2.cr">
-    <title>Conecta2</title>
-  </programme>
-  <programme start="20261207160000 -0600" stop="20261207170000 -0600" channel="Canal2.cr">
-    <title>Central Mundo</title>
-  </programme>
-  <programme start="20261207170000 -0600" stop="20261207190000 -0600" channel="Canal2.cr">
-    <title>Pelando el ojo</title>
-  </programme>
-  <programme start="20261207190000 -0600" stop="20261207200000 -0600" channel="Canal2.cr">
-    <title>Playlist Retro</title>
-  </programme>
-  <programme start="20261207200000 -0600" stop="20261207223000 -0600" channel="Canal2.cr">
-    <title>Playlist</title>
-  </programme>
-  <programme start="20261207223000 -0600" stop="20261208000000 -0600" channel="Canal2.cr">
-    <title>Pelando el ojo</title>
-  </programme>
   <programme start="20261208000000 -0600" stop="20261208040000 -0600" channel="Canal2.cr">
     <title>Playlist</title>
   </programme>
@@ -252,7 +210,49 @@
   <programme start="20261213190000 -0600" stop="20261213200000 -0600" channel="Canal2.cr">
     <title>Momentos Reloj TV</title>
   </programme>
-  <programme start="20261213200000 -0600" stop="20261213210000 -0600" channel="Canal2.cr">
+  <programme start="20261213200000 -0600" stop="20261214000000 -0600" channel="Canal2.cr">
     <title>Playlist</title>
+  </programme>
+  <programme start="20261214000000 -0600" stop="20261214040000 -0600" channel="Canal2.cr">
+    <title>Playlist</title>
+  </programme>
+  <programme start="20261214040000 -0600" stop="20261214060000 -0600" channel="Canal2.cr">
+    <title>Playlist</title>
+  </programme>
+  <programme start="20261214060000 -0600" stop="20261214070000 -0600" channel="Canal2.cr">
+    <title>Noticias Monumental</title>
+  </programme>
+  <programme start="20261214070000 -0600" stop="20261214090000 -0600" channel="Canal2.cr">
+    <title>Nuestra Voz</title>
+  </programme>
+  <programme start="20261214090000 -0600" stop="20261214110000 -0600" channel="Canal2.cr">
+    <title>Playlist</title>
+  </programme>
+  <programme start="20261214110000 -0600" stop="20261214123000 -0600" channel="Canal2.cr">
+    <title>Noticias Monumental</title>
+  </programme>
+  <programme start="20261214123000 -0600" stop="20261214140000 -0600" channel="Canal2.cr">
+    <title>Escenario Deportivo</title>
+  </programme>
+  <programme start="20261214140000 -0600" stop="20261214150000 -0600" channel="Canal2.cr">
+    <title>Videoteca</title>
+  </programme>
+  <programme start="20261214150000 -0600" stop="20261214160000 -0600" channel="Canal2.cr">
+    <title>Conecta2</title>
+  </programme>
+  <programme start="20261214160000 -0600" stop="20261214170000 -0600" channel="Canal2.cr">
+    <title>Central Mundo</title>
+  </programme>
+  <programme start="20261214170000 -0600" stop="20261214190000 -0600" channel="Canal2.cr">
+    <title>Pelando el ojo</title>
+  </programme>
+  <programme start="20261214190000 -0600" stop="20261214200000 -0600" channel="Canal2.cr">
+    <title>Playlist Retro</title>
+  </programme>
+  <programme start="20261214200000 -0600" stop="20261214223000 -0600" channel="Canal2.cr">
+    <title>Playlist</title>
+  </programme>
+  <programme start="20261214223000 -0600" stop="20261214233000 -0600" channel="Canal2.cr">
+    <title>Pelando el ojo</title>
   </programme>
 </tv>

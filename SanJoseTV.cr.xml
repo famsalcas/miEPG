@@ -3,18 +3,6 @@
   <channel id="SanJoseTV.cr">
     <display-name>San Jose TV</display-name>
   </channel>
-  <programme start="20261207010000 -0600" stop="20261207080000 -0600" channel="SanJoseTV.cr">
-    <title>Hermano Salvador Gomez</title>
-  </programme>
-  <programme start="20261207080000 -0600" stop="20261207090000 -0600" channel="SanJoseTV.cr">
-    <title>Radio Revista Vida y Esperanza</title>
-  </programme>
-  <programme start="20261207080000 -0600" stop="20261207190000 -0600" channel="SanJoseTV.cr">
-    <title>Radio Revista Vida y Esperanza</title>
-  </programme>
-  <programme start="20261207190000 -0600" stop="20261208080000 -0600" channel="SanJoseTV.cr">
-    <title>Radio Revista Vida y Esperanza</title>
-  </programme>
   <programme start="20261208080000 -0600" stop="20261208190000 -0600" channel="SanJoseTV.cr">
     <title>Radio Revista Vida y Esperanza</title>
   </programme>
@@ -108,7 +96,19 @@
   <programme start="20261213000000 -0600" stop="20261213173000 -0600" channel="SanJoseTV.cr">
     <title>Música y Prédicas</title>
   </programme>
-  <programme start="20261213173000 -0600" stop="20261213183000 -0600" channel="SanJoseTV.cr">
+  <programme start="20261213173000 -0600" stop="20261214010000 -0600" channel="SanJoseTV.cr">
     <title>Santo Rosario y Santa Misa</title>
+  </programme>
+  <programme start="20261214010000 -0600" stop="20261214080000 -0600" channel="SanJoseTV.cr">
+    <title>Hermano Salvador Gomez</title>
+  </programme>
+  <programme start="20261214080000 -0600" stop="20261214090000 -0600" channel="SanJoseTV.cr">
+    <title>Radio Revista Vida y Esperanza</title>
+  </programme>
+  <programme start="20261214080000 -0600" stop="20261214190000 -0600" channel="SanJoseTV.cr">
+    <title>Radio Revista Vida y Esperanza</title>
+  </programme>
+  <programme start="20261214190000 -0600" stop="20261214200000 -0600" channel="SanJoseTV.cr">
+    <title>Radio Revista Vida y Esperanza</title>
   </programme>
 </tv>
