@@ -143,7 +143,7 @@ Space Panregional,Space.ni
 Studio Universal Panregional,StudioUniversal.ni
 Canal.Sundance.TV.(España).sv,SundanceTV
 TCM,TCM.cr
-Canal.TNT.(Costa.Rica).cr,TNT.ni
+Canal.TNT.(Costa.Rica).cr,TNT.ni,-2
 I208.16288.schedulesdirect.org,DePelícula.cr
 0442,az-deportes
 AYM Sports,AYMSports.mx
