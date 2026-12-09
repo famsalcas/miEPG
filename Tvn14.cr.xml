@@ -3,84 +3,6 @@
   <channel id="Tvn14.cr">
     <display-name>TV Norte 14</display-name>
   </channel>
-  <programme start="20261208000000 -0600" stop="20261208030000 -0600" channel="Tvn14.cr">
-    <title>Videos Musicales</title>
-  </programme>
-  <programme start="20261208030000 -0600" stop="20261208050000 -0600" channel="Tvn14.cr">
-    <title>UCR-MXI-Rep</title>
-  </programme>
-  <programme start="20261208050000 -0600" stop="20261208060000 -0600" channel="Tvn14.cr">
-    <title>Programa</title>
-  </programme>
-  <programme start="20261208060000 -0600" stop="20261208070000 -0600" channel="Tvn14.cr">
-    <title>TVN Noticias Rep</title>
-  </programme>
-  <programme start="20261208070000 -0600" stop="20261208080000 -0600" channel="Tvn14.cr">
-    <title>Con sello de oro- SINART</title>
-  </programme>
-  <programme start="20261208080000 -0600" stop="20261208090000 -0600" channel="Tvn14.cr">
-    <title>Tal como somos – RTAL Rep</title>
-  </programme>
-  <programme start="20261208090000 -0600" stop="20261208100000 -0600" channel="Tvn14.cr">
-    <title>Documentales UNED</title>
-  </programme>
-  <programme start="20261208100000 -0600" stop="20261208110000 -0600" channel="Tvn14.cr">
-    <title>Tome Nota</title>
-  </programme>
-  <programme start="20261208110000 -0600" stop="20261208120000 -0600" channel="Tvn14.cr">
-    <title>Retratos – ZTV</title>
-  </programme>
-  <programme start="20261208120000 -0600" stop="20261208130000 -0600" channel="Tvn14.cr">
-    <title>TVN Noticias</title>
-  </programme>
-  <programme start="20261208130000 -0600" stop="20261208133000 -0600" channel="Tvn14.cr">
-    <title>Todo Gol – DW</title>
-  </programme>
-  <programme start="20261208133000 -0600" stop="20261208140000 -0600" channel="Tvn14.cr">
-    <title>Todo lo que sé – RTAL REP</title>
-  </programme>
-  <programme start="20261208140000 -0600" stop="20261208143000 -0600" channel="Tvn14.cr">
-    <title>Franja Infantil Panda Chino</title>
-  </programme>
-  <programme start="20261208143000 -0600" stop="20261208150000 -0600" channel="Tvn14.cr">
-    <title>Franja Infantil Los Cuentos de Cheski</title>
-  </programme>
-  <programme start="20261208150000 -0600" stop="20261208153000 -0600" channel="Tvn14.cr">
-    <title>SINART – Aprendo en casa Primaria</title>
-  </programme>
-  <programme start="20261208153000 -0600" stop="20261208160000 -0600" channel="Tvn14.cr">
-    <title>Buen Sabor con Oky-rep</title>
-  </programme>
-  <programme start="20261208160000 -0600" stop="20261208170000 -0600" channel="Tvn14.cr">
-    <title>Programa</title>
-  </programme>
-  <programme start="20261208170000 -0600" stop="20261208180000 -0600" channel="Tvn14.cr">
-    <title>Tardeándola</title>
-  </programme>
-  <programme start="20261208180000 -0600" stop="20261208190000 -0600" channel="Tvn14.cr">
-    <title>TVN Noticias</title>
-  </programme>
-  <programme start="20261208190000 -0600" stop="20261208193000 -0600" channel="Tvn14.cr">
-    <title>Agro Activo-Rep</title>
-  </programme>
-  <programme start="20261208193000 -0600" stop="20261208200000 -0600" channel="Tvn14.cr">
-    <title>A viva vos – RTAL-Rep</title>
-  </programme>
-  <programme start="20261208200000 -0600" stop="20261208203000 -0600" channel="Tvn14.cr">
-    <title>El Andariego + Visión Deportiva</title>
-  </programme>
-  <programme start="20261208203000 -0600" stop="20261208213000 -0600" channel="Tvn14.cr">
-    <title>La Barra Balón</title>
-  </programme>
-  <programme start="20261208213000 -0600" stop="20261208220000 -0600" channel="Tvn14.cr">
-    <title>Palomitas Mixtas</title>
-  </programme>
-  <programme start="20261208220000 -0600" stop="20261208230000 -0600" channel="Tvn14.cr">
-    <title>Punto y Coma – UNED</title>
-  </programme>
-  <programme start="20261208230000 -0600" stop="20261209000000 -0600" channel="Tvn14.cr">
-    <title>Rep. Tardeando</title>
-  </programme>
   <programme start="20261209000000 -0600" stop="20261209060000 -0600" channel="Tvn14.cr">
     <title>Videos Musicales</title>
   </programme>
@@ -491,5 +413,83 @@
   </programme>
   <programme start="20261214230000 -0600" stop="20261215000000 -0600" channel="Tvn14.cr">
     <title>TVN Noticias (Repetición)</title>
+  </programme>
+  <programme start="20261215000000 -0600" stop="20261215030000 -0600" channel="Tvn14.cr">
+    <title>Videos Musicales</title>
+  </programme>
+  <programme start="20261215030000 -0600" stop="20261215050000 -0600" channel="Tvn14.cr">
+    <title>UCR-MXI-Rep</title>
+  </programme>
+  <programme start="20261215050000 -0600" stop="20261215060000 -0600" channel="Tvn14.cr">
+    <title>Programa</title>
+  </programme>
+  <programme start="20261215060000 -0600" stop="20261215070000 -0600" channel="Tvn14.cr">
+    <title>TVN Noticias Rep</title>
+  </programme>
+  <programme start="20261215070000 -0600" stop="20261215080000 -0600" channel="Tvn14.cr">
+    <title>Con sello de oro- SINART</title>
+  </programme>
+  <programme start="20261215080000 -0600" stop="20261215090000 -0600" channel="Tvn14.cr">
+    <title>Tal como somos – RTAL Rep</title>
+  </programme>
+  <programme start="20261215090000 -0600" stop="20261215100000 -0600" channel="Tvn14.cr">
+    <title>Documentales UNED</title>
+  </programme>
+  <programme start="20261215100000 -0600" stop="20261215110000 -0600" channel="Tvn14.cr">
+    <title>Tome Nota</title>
+  </programme>
+  <programme start="20261215110000 -0600" stop="20261215120000 -0600" channel="Tvn14.cr">
+    <title>Retratos – ZTV</title>
+  </programme>
+  <programme start="20261215120000 -0600" stop="20261215130000 -0600" channel="Tvn14.cr">
+    <title>TVN Noticias</title>
+  </programme>
+  <programme start="20261215130000 -0600" stop="20261215133000 -0600" channel="Tvn14.cr">
+    <title>Todo Gol – DW</title>
+  </programme>
+  <programme start="20261215133000 -0600" stop="20261215140000 -0600" channel="Tvn14.cr">
+    <title>Todo lo que sé – RTAL REP</title>
+  </programme>
+  <programme start="20261215140000 -0600" stop="20261215143000 -0600" channel="Tvn14.cr">
+    <title>Franja Infantil Panda Chino</title>
+  </programme>
+  <programme start="20261215143000 -0600" stop="20261215150000 -0600" channel="Tvn14.cr">
+    <title>Franja Infantil Los Cuentos de Cheski</title>
+  </programme>
+  <programme start="20261215150000 -0600" stop="20261215153000 -0600" channel="Tvn14.cr">
+    <title>SINART – Aprendo en casa Primaria</title>
+  </programme>
+  <programme start="20261215153000 -0600" stop="20261215160000 -0600" channel="Tvn14.cr">
+    <title>Buen Sabor con Oky-rep</title>
+  </programme>
+  <programme start="20261215160000 -0600" stop="20261215170000 -0600" channel="Tvn14.cr">
+    <title>Programa</title>
+  </programme>
+  <programme start="20261215170000 -0600" stop="20261215180000 -0600" channel="Tvn14.cr">
+    <title>Tardeándola</title>
+  </programme>
+  <programme start="20261215180000 -0600" stop="20261215190000 -0600" channel="Tvn14.cr">
+    <title>TVN Noticias</title>
+  </programme>
+  <programme start="20261215190000 -0600" stop="20261215193000 -0600" channel="Tvn14.cr">
+    <title>Agro Activo-Rep</title>
+  </programme>
+  <programme start="20261215193000 -0600" stop="20261215200000 -0600" channel="Tvn14.cr">
+    <title>A viva vos – RTAL-Rep</title>
+  </programme>
+  <programme start="20261215200000 -0600" stop="20261215203000 -0600" channel="Tvn14.cr">
+    <title>El Andariego + Visión Deportiva</title>
+  </programme>
+  <programme start="20261215203000 -0600" stop="20261215213000 -0600" channel="Tvn14.cr">
+    <title>La Barra Balón</title>
+  </programme>
+  <programme start="20261215213000 -0600" stop="20261215220000 -0600" channel="Tvn14.cr">
+    <title>Palomitas Mixtas</title>
+  </programme>
+  <programme start="20261215220000 -0600" stop="20261215230000 -0600" channel="Tvn14.cr">
+    <title>Punto y Coma – UNED</title>
+  </programme>
+  <programme start="20261215230000 -0600" stop="20261216000000 -0600" channel="Tvn14.cr">
+    <title>Rep. Tardeando</title>
   </programme>
 </tv>
