@@ -2,7 +2,7 @@ Canal1.cr,Canal1.cr
 Canal2.cr,Canal2.cr
 4 de Costa Rica,Canal4.cr
 6 de Costa Rica,Canal6.cr
-Teletica,Teletica.cr
+Canal.7.de.Costa.Rica.(Teletica).cr,Teletica.cr
 Multimedios Costa Rica,Canal8.cr
 11 de Costa Rica,Canal11.cr
 Canal.11.de.Costa.Rica.cr,Canal13.cr
@@ -143,7 +143,7 @@ Space Panregional,Space.ni
 Studio Universal Panregional,StudioUniversal.ni
 Canal.Sundance.TV.(España).sv,SundanceTV
 TCM,TCM.cr
-Canal.TNT.(Costa.Rica).cr,TNT.ni,-2
+Canal.TNT.(Costa.Rica).cr,TNT.ni,-3
 I208.16288.schedulesdirect.org,DePelícula.cr
 0442,az-deportes
 AYM Sports,AYMSports.mx
@@ -160,7 +160,7 @@ DAZN 1,DAZN 1
 ESPN Sur,ESPN.ar
 4411,ESPN.ni
 ESPN 2 Sur,ESPN2.ar
-ESPN 2 Norte,ESPN2.ni
+Canal.ESPN.2.(Costa.Rica).cr,ESPN2.ni
 ESPN 3 Sur,ESPN3.ar
 ESPN 3,ESPN3.ni,-1
 ESPN 4 Centroamérica y Caribe,ESPN4.ni
@@ -182,7 +182,7 @@ FOX SPORTS 3 AR,FOXSports3.ar
 Fox Sports Cono Norte,FOXSports.mx
 I341.71328.schedulesdirect.org,FOXSports2.mx
 Fox Sports 3,FOXSports3.mx
-FUTV,FUTV
+FUTV.(Costa.Rica).cr,FUTV
 0648,Garage.ar
 GolPlay.es,GolPlay.es
 Golf Channel,GolfChannel.cr
