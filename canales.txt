@@ -71,9 +71,9 @@ Cine Mexicano,CineMexicano.mx
 608049aefa2b8ae93c2c3a63-67db0a3892cb453db28ab020,CineRomantico
 Cine Sony,CineSONY.us
 608049aefa2b8ae93c2c3a63-67db3546d66f778a752f7eaa,Pelimex
-Canal.Cinecanal.(Costa.Rica).cr,Cinecanal.gt
+I166.82428.schedulesdirect.org,Cinecanal.gt
 Cinema Platino,CinemaPlatino.cr
-Cinemax Panregional,Cinemax.ni
+I173.101730.schedulesdirect.org,Cinemax.ni
 608049aefa2b8ae93c2c3a63-62167144ab2095ca85353ad6,CINEPRIDE
 0858,ClaroCinema
 0831,CloverChannel
@@ -90,9 +90,9 @@ I326.82892.schedulesdirect.org,GreatAmericanCountry.us
 Hallmark.Channel.HD.us2,HallmarkChannel.us
 Hallmark.Family.us2,HallmarkFamily.us
 Hallmark.Mystery.HD.us2,HallmarkMoviesMysteries.us
-I455.90682.schedulesdirect.org,Lifetime.ni,-2
-Lifetime.Mx,Lifetime.mx
-0839,MC
+I456.106095.schedulesdirect.org,Lifetime.ni,-2
+I252.60150.schedulesdirect.org,Lifetime.us
+I465.18329.schedulesdirect.org,MC
 Multipr,Multipremier
 MyTime Movie Network (Rakuten TV),MyTimeMovieNetwork.es
 ES2800001G7,PlanetadeCine
@@ -139,11 +139,11 @@ RunTime Clásicos,RunTimeClasicos
 608049aefa2b8ae93c2c3a63-66843849a017b7e51aeb28d7,RuntimeComedia.lat
 608049aefa2b8ae93c2c3a63-668434f6a017b7e51aeb28d3,RuntimeComedia.lat
 349e0f0840cf21b888bff327b41a2413,Scares
-Space Panregional,Space.ni
-Studio Universal Panregional,StudioUniversal.ni
+I583.60801.schedulesdirect.org,Space.ni
+I679.29017.schedulesdirect.org,StudioUniversal.ni
 Canal.Sundance.TV.(España).sv,SundanceTV
-TCM,TCM.cr
-Canal.TNT.(Costa.Rica).cr,TNT.ni,-3
+I681.19246.schedulesdirect.org,TCM.cr
+I700.80807.schedulesdirect.org,TNT.ni
 I208.16288.schedulesdirect.org,DePelícula.cr
 0442,az-deportes
 AYM Sports,AYMSports.mx
@@ -160,12 +160,14 @@ DAZN 1,DAZN 1
 ESPN Sur,ESPN.ar
 4411,ESPN.ni
 ESPN 2 Sur,ESPN2.ar
-Canal.ESPN.2.(Costa.Rica).cr,ESPN2.ni
+I293.96876.schedulesdirect.org,ESPN2.ni
 ESPN 3 Sur,ESPN3.ar
-ESPN 3,ESPN3.ni,-1
-ESPN 4 Centroamérica y Caribe,ESPN4.ni
+ESPN 3,ESPN3.ni
+I297.65930.schedulesdirect.org,ESPN4.ni
 ESPN 4 Sur,ESPN4.ar
+I298.30392.schedulesdirect.org,ESPN5.cr
 ESPN 5,ESPN5.co
+I300.47374.schedulesdirect.org,ESPN6.cr
 ESPN 6 HD.cl,ESPN6.pe
 ESPN 7 HD.cl,ESPN7.pe
 ESPN Deportes,ESPNDeportes.us
@@ -177,11 +179,11 @@ FOX+ Centroamérica,FoxPlus.cr
 Fox Nicaragua,Fox.ni
 Fox Guatemala,Fox.gt
 FOX SPORTS AR,FOXSportsConoSur.ar
-FOX SPORTS 2 AR,FOXSports2.ar
+I342.66365.schedulesdirect.org,FOXSports2.ar
 FOX SPORTS 3 AR,FOXSports3.ar
-Fox Sports Cono Norte,FOXSports.mx
+I338.61704.schedulesdirect.org,FOXSports.mx
 I341.71328.schedulesdirect.org,FOXSports2.mx
-Fox Sports 3,FOXSports3.mx
+I344.105005.schedulesdirect.org,FOXSports3.mx
 FUTV.(Costa.Rica).cr,FUTV
 0648,Garage.ar
 GolPlay.es,GolPlay.es
@@ -199,14 +201,14 @@ SkySp16.Mx,SkySports16.mx
 SkySpNews,SkySports24.mx
 Tigo Sports Guatemala,TigoSports.gt
 TNT Sports Premium.cl,TNTSportsPremium.cl
-TUDN Centroamérica,TUDN.cr
+I719.77068.schedulesdirect.org,TUDN.cr
 TyCSports.ar,TyCSports.ar
 TyC Sp,TyCSports.cr
 608049aefa2b8ae93c2c3a63-67f45ef989089d917e1b1634,Unbeaten.us
 A&amp;E Panregional,AAndE.ni
 61b793ccf571b80007b7a610,AdrenalinaPuraTV
 0624,EnlaceJuvenil.cr
-I26.90653.schedulesdirect.org,AMC.ni,-3
+I25.90852.schedulesdirect.org,AMC.ni
 0619,AMCSeries
 Atreseries Internacional,Atreseries.ar
 AXN Andes,AXN.ni
@@ -219,38 +221,38 @@ d93912b4b21158fd95af2ceb8979c586,Dove
 31d5929928835b90af7bee669e6dd217,El_Rey_Rebel
 15cc44e50d8453e18f21ea37713319c5,ElectricNow
 Estrella TV,EstrellaTV.us
-Eurochannel,Eurochannel.pe
-Europa Europa,EuropaEuropa.pe
+I304.16574.schedulesdirect.org,Eurochannel.pe
+I307.99979.schedulesdirect.org,EuropaEuropa.pe
 I190.20361.gracenote.com,Fox.us
 I258.70253.schedulesdirect.org,FXM.us
 I259.17927.schedulesdirect.org,FXX.us
 I248.58574.schedulesdirect.org,FX.us
-FX Centro,FX.ni
+I359.82819.schedulesdirect.org,FX.ni
 0852,FMH-Movies
 0853,FMH-Family
 0854,FMH-Kid
 I388.70113.gracenote.com,Pixl.us
-Las Estrellas,LasEstrellas.mx
+I451.16257.schedulesdirect.org,LasEstrellas.mx
 5f6683cf9d615b5cb8b8545307bb86fb,LatinoVibes
 Mi TV Television Clasica,MiTV_Clasica
 Mundo Series,mundoseries
-Sony Centro,Sony.ni
+I142.19385.schedulesdirect.org,Sony.ni
 Sony Chile,Sony.cl
 Sony,Sony.mx
 Sony Movies,SONYMOVIES.uy
-Star Channel Centro,StarChannel.ni
+I585.88534.schedulesdirect.org,StarChannel.ni
 Syfy.es,Syfy.es
 Syfy.HD.us2,Syfy.us
 TBS.HD.us2,TBS.us
 Telemundo Puerto Rico,Telemundo.pr
-Telemundo Panregional,Telemundo.ni
+I690.102862.schedulesdirect.org,Telemundo.ni
 TNTSeries.lat,TNTSeries.ni
-Universal TV Panregional,UniversalTV.ni
+I753.16799.schedulesdirect.org,UniversalTV.ni
 Universal TV,UniversalTV.mx
 UPtv.us2,UpTV.us
-USA Network,USANetwork.ni
+I756.56727.schedulesdirect.org,USANetwork.ni
 USA.Network.HD.(Pacific).us2,USANetwork.us
-Warner TV Panregional,WarnerTV.ni
+I769.98111.schedulesdirect.org,WarnerTV.ni
 Warner TV,WarnerTV.mx
 608049aefa2b8ae93c2c3a63-64e6e46f27a915f9b5184e9a,Cine-en-ES
 Cine Friki,CineFriki.es
@@ -260,8 +262,8 @@ Hola TV,HolaTV
 0635,AZClic
 608049aefa2b8ae93c2c3a63-6469502df73356567a64ce8e,Conecta-az
 673249433a61d400087a51ed,Construcciones-Asombrosas
-Discovery Home &amp; Health Colombia,DiscoveryHomeAndHealth.ni
-Discovery World,DiscoveryWorldLatinoamerica.ni
+I216.97928.schedulesdirect.org,DiscoveryHomeAndHealth.ni
+I228.66488.schedulesdirect.org,DiscoveryWorldLatinoamerica.ni
 I275.30259.schedulesdirect.org,E_EntertainmentTelevision.ni
 I329.91919.schedulesdirect.org,Food.Network.Lat
 Elgourmet,ElGourmet.mx
@@ -269,23 +271,23 @@ Elgourmet,ElGourmet.mx
 USBA3700002JF,ETLive
 5dd7bdd7b320a81dd501cfac172db9c1,Homeful.es
 Sun Channel,SunChannel.co
+I430.25793.schedulesdirect.org,InvestigationDiscovery.ni
 608049aefa2b8ae93c2c3a63-65cd2cf397fb4731f54ecae7,Tastemade-ES
 608049aefa2b8ae93c2c3a63-69a524507c245b3390e8a4dc,NatureMoments
 Canal.BabyFirst.TV.sv,BabyFirst
-canela.tv,CanelaKids
-Cartoon Network Atlántico Norte,CartoonNetwork
-Cartoonito Panregional,Cartoonito.ni
+I1040.101735.schedulesdirect.org,CartoonNetwork
+I1000.55719.schedulesdirect.org,Cartoonito.ni
 608049aefa2b8ae93c2c3a63-63eecb32ac23d1ee072087cb,123GO
 6254598f5083f800076d8563,BobEsponja-LAT
-Clan TVE,Clan
-Discovery Kids Latinoamerica,DiscoveryKids
-Disney Channel Centro,DisneyChannel
-Disney Junior Norte,DisneyJunior
+I177.110045.schedulesdirect.org,Clan
+I222.89909.schedulesdirect.org,DiscoveryKids
+I229.79589.schedulesdirect.org,DisneyChannel
+I232.70506.schedulesdirect.org,DisneyJunior
 0309,Dreamworks.ar
 Dreiko TV,DreikoTV
 Gogoplay TV,GogoplayTV
-1303,NickJunior
-Nickelodeon Centro,Nickelodeon
+I517.84412.schedulesdirect.org,NickJunior
+I514.16707.schedulesdirect.org,Nickelodeon
 0308,Tooncast.cr
 Canal Antena 3,Antena3.es
 0856,Antena3.ni
@@ -323,22 +325,22 @@ TalTal TV,TALTAL
 Toonami Tv,Toonami
 Mezzo,Mezzo
 3ee48530e00e0abe8eb40c71fc819aa0,AstroCiencia
-Animal Planet Panregional,AnimalPlanet.ni
+I30.96445.schedulesdirect.org,AnimalPlanet.ni
 discoveringchina,DiscoveringChina
 Canal.Discovery.Channel.(Costa.Rica).cr,DiscoveryChannel.ni
-Discovery.Channel.HD.us2,DiscoveryChannel.us
+I278.56905.schedulesdirect.org,DiscoveryChannel.us
 Discovery en Español,DiscoveryEnEspanol.us
 Discovery Familia,DiscoveryFamiliaEnEspanol.us
 Discovery Science,DiscoveryScience.ni
 Discovery Theater,DiscoveryTheater.ni
 Discovery Turbo,DiscoveryTurbo.ni
-History 2 Panregional,History2.ni
+I422.100817.schedulesdirect.org,History2.ni
 US2600019IC,Historia
 Historia y Vida,HistoriayVida
-History Panregional,History.ni
+I420.70669.schedulesdirect.org,History.ni
 479fe0d11f3f5132a3f36b617547da3b,LOVENATURE-ES
 Love the Planet,LovethePlanet
-National Geographic Centro,NationalGeographic.ni
+I503.88533.schedulesdirect.org,NationalGeographic.ni
 NatureTime,NatureTime
 Odisea,Odisea.es
 6298bd10d88ef000073f16b7,SmithsonianChannel.ar
@@ -349,7 +351,7 @@ Tennis Channel,TennisChannel
 ESBA1500001C4,DeluxeLounge
 exatv.Mx,ExaTV.cr
 HTV,HTV.cr
-Canal.MTV.(Centro).sv,MTV
+I479.84432.schedulesdirect.org,MTV
 Sol Música,SolMusica
 Telehit,TeleHit
 TelehtsMs,TeleHitMusica
@@ -389,6 +391,7 @@ tlformula,Teleformula
 0612,KanalDDrama
 Pasiones,Pasiones.ec
 RCN Novelas,RCNNovelas.ni
+I690.102862.schedulesdirect.org,Canal.Univisión.(Latinoamérica).sv
 5cf96cc422df39f1a338d165,Telemundotelenovelasclasicas
 Canal.TLNovelas.(Latinoamérica).sv,TLNovelas
 TNTNovelas,TNTNovelas.cr
@@ -410,26 +413,26 @@ I520.59961.schedulesdirect.org,CinemaxClassics.us
 I517.59373.schedulesdirect.org,CinemaxHits
 acf637e8292736265712e3be566c0e5a,CinepolisChannel
 400000069,ClassicCinema
-Golden Panregional,Golden.ni
+I373.16298.schedulesdirect.org,Golden.ni
 Golden Edge,GoldenEdge.mx
 Golden Plus,GoldenPlus.mx
 Golden Premier,GoldenPremier.mx
 Golden Premier 2,GoldenPremier2.mx
 HBO Chile,HBO.cl
 HBOHD.Sur,HBO.co
-Canal.HBO.(Costa.Rica).cr,HBO.ni
+I385.84823.schedulesdirect.org,HBO.ni
 HBO.East.us2,HBO.us
-Canal.HBO.2.Latinoamérica.cr,HBO2Latinoamerica.ni
+I1006.80652.schedulesdirect.org,HBO2Latinoamerica.ni
 HBO.Comedy.HD.us2,HBOComedy.us
 I391.34879.schedulesdirect.org,HBOFamilyLatinoamerica.ni
 HBO.Hits.us2,HBOHits.us
 HBO Latino Este,HBOLatinoEste.ni
 HBO.Zone.HD.us2,HBOMovies.us
-Canal.HBO.Mundi.cr,HBOMundi.ni
-Canal.HBO.Plus.cr,HBOPlus.ni
-Canal.HBO.Pop.cr,HBOPop.ni
+I1013.68119.schedulesdirect.org,HBOMundi.ni
+I1036.82003.schedulesdirect.org,HBOPlus.ni
+I402.68301.schedulesdirect.org,HBOPop.ni
 I407.80120.schedulesdirect.org,HBOSignatureLatinoamerica.ni
-Canal.HBO.Xtreme.cr,HBOXtreme.ni
+I410.80115.schedulesdirect.org,HBOXtreme.ni
 MGM.Presents.us2,MGMPresents.us
 MGM.Presents.Action.us2,MGMPresentsAction.us
 MGM.Presents:.Horror.us2,MGMPresentsHorror.us
@@ -583,6 +586,12 @@ TMC80s.40mediaGroup,Totalmusic-80s
 TMC2000s.40mediaGroup,Totalmusic.2000s
 plex.tv.ARTFLIX.-.Movie.Classics.plex,Artflix-Es
 plex.tv.Estrella.News.plex,Estrella.News
+I128.69387.schedulesdirect.org,BBCOne.uk
+I635.17468.schedulesdirect.org,ITV1.uk
+I115.19037.schedulesdirect.org,BBCNews.uk
+I1049.16234.schedulesdirect.org,SkyNewsInternational
+I1284.104305.schedulesdirect.org,TRT.World
+I188.20452.gracenote.com,NBC.us
 XU748107,TCL_Action
 XU042878,TCL_Holiday
 XU748107,TCL_Horror
