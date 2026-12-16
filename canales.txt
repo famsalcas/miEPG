@@ -139,8 +139,8 @@ RunTime Clásicos,RunTimeClasicos
 608049aefa2b8ae93c2c3a63-66843849a017b7e51aeb28d7,RuntimeComedia.lat
 608049aefa2b8ae93c2c3a63-668434f6a017b7e51aeb28d3,RuntimeComedia.lat
 349e0f0840cf21b888bff327b41a2413,Scares
-I583.60801.schedulesdirect.org,Space.ni
-I679.29017.schedulesdirect.org,StudioUniversal.ni
+I583.60801.schedulesdirect.org,Space.ni,+1
+I679.29017.schedulesdirect.org,StudioUniversal.ni,+1
 Canal.Sundance.TV.(España).sv,SundanceTV
 I681.19246.schedulesdirect.org,TCM.cr
 I700.80807.schedulesdirect.org,TNT.ni
@@ -326,7 +326,7 @@ Toonami Tv,Toonami
 Mezzo,Mezzo
 0161,13C.cl
 3ee48530e00e0abe8eb40c71fc819aa0,AstroCiencia
-I30.96445.schedulesdirect.org,AnimalPlanet.ni
+I30.96445.schedulesdirect.org,AnimalPlanet.ni,+1
 discoveringchina,DiscoveringChina
 Canal.Discovery.Channel.(Costa.Rica).cr,DiscoveryChannel.ni
 I278.56905.schedulesdirect.org,DiscoveryChannel.us
@@ -338,7 +338,7 @@ Discovery Turbo,DiscoveryTurbo.ni
 I422.100817.schedulesdirect.org,History2.ni
 US2600019IC,Historia
 Historia y Vida,HistoriayVida
-I420.70669.schedulesdirect.org,History.ni
+0706,History.ni
 479fe0d11f3f5132a3f36b617547da3b,LOVENATURE-ES
 Love the Planet,LovethePlanet
 I503.88533.schedulesdirect.org,NationalGeographic.ni
