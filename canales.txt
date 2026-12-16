@@ -122,10 +122,10 @@ ES2800001G7,PlanetadeCine
 60cc807324d60a0007708dc8,PlutoCinedeautor.ES
 6385e82900ab2e000768a058,PlutoWestern
 6267d4d1fb694f0007a6af0e,PlutoHorror
-Acción (Rakuten TV),RakutenAccion.es
+Películas de Acción (Rakuten TV),RakutenAccion.es
 Cine Español (Rakuten TV),RakutenCineEspanol.es
-Comedias (Rakuten TV),RakutenComedia.es
-Dramas (Rakuten TV),RakutenDrama.es
+Comedia (Rakuten TV),RakutenComedia.es
+Películas de Drama (Rakuten TV),RakutenDrama.es
 En Familia (Rakuten TV),RakutenEnFamilia.es
 Pelis Top (Rakuten TV),RakutenPelisTop.es
 Películas Románticas (Rakuten TV),RakutenRomance.es
@@ -291,8 +291,8 @@ I514.16707.schedulesdirect.org,Nickelodeon
 0308,Tooncast.cr
 Canal Antena 3,Antena3.es
 0856,Antena3.ni
-La 1,La1
-La 2,La2
+La 1,La1.es
+La 2,La2.es
 0637,Star.TVE.sv
 0636,TVEInternacional.ni
 0225,ArirangTV
