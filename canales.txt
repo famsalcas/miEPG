@@ -178,9 +178,9 @@ Fox Costa Rica,Fox.cr
 FOX+ Centroamérica,FoxPlus.cr
 Fox Nicaragua,Fox.ni
 Fox Guatemala,Fox.gt
-FOX SPORTS AR,FOXSportsConoSur.ar
-I342.66365.schedulesdirect.org,FOXSports2.ar
-FOX SPORTS 3 AR,FOXSports3.ar
+0451,FOXSportsConoSur.ar
+0452,FOXSports2.ar
+0453,FOXSports3.ar
 I338.61704.schedulesdirect.org,FOXSports.mx
 I341.71328.schedulesdirect.org,FOXSports2.mx
 I344.105005.schedulesdirect.org,FOXSports3.mx
@@ -293,8 +293,8 @@ Canal Antena 3,Antena3.es
 0856,Antena3.ni
 La 1,La1
 La 2,La2
-0637,StarTVE
-0636,TVEInternacional.cr
+0637,Star.TVE.sv
+0636,TVEInternacional.ni
 0225,ArirangTV
 CGTN en Espanol,CGTNESPANOL.uy
 CGTN Documentary,CGTN-Documentary
@@ -324,6 +324,7 @@ Retro Magico,Retromagico
 TalTal TV,TALTAL
 Toonami Tv,Toonami
 Mezzo,Mezzo
+0161,13C.cl
 3ee48530e00e0abe8eb40c71fc819aa0,AstroCiencia
 I30.96445.schedulesdirect.org,AnimalPlanet.ni
 discoveringchina,DiscoveringChina
@@ -344,7 +345,7 @@ I503.88533.schedulesdirect.org,NationalGeographic.ni
 NatureTime,NatureTime
 Odisea,Odisea.es
 6298bd10d88ef000073f16b7,SmithsonianChannel.ar
-Canal.Bandamax.sv,Bandamax
+Bandamax.ni,Bandamax.ni
 ClaroMu,ClaroMu
 Tennis Channel,TennisChannel
 5e20b730f2f8d5003d739db7-6196c8c01d310bf925e02615,ClassicRockNetwork
@@ -355,6 +356,7 @@ I479.84432.schedulesdirect.org,MTV
 Sol Música,SolMusica
 Telehit,TeleHit
 TelehtsMs,TeleHitMusica
+0515,Teleritmo.mx
 643054b1fc3be59477853717-63226c03e67cf9cd9011fcdf,TraceLatina
 643054b1fc3be59477853717-6322658be67cf9cd9011fcda,TraceUrban
 ESBD230000289,VevoRetro
@@ -429,10 +431,10 @@ HBO.Hits.us2,HBOHits.us
 HBO Latino Este,HBOLatinoEste.ni
 HBO.Zone.HD.us2,HBOMovies.us
 I1013.68119.schedulesdirect.org,HBOMundi.ni
-I1036.82003.schedulesdirect.org,HBOPlus.ni
+0815,HBOPlus.ni
 I402.68301.schedulesdirect.org,HBOPop.ni
 I407.80120.schedulesdirect.org,HBOSignatureLatinoamerica.ni
-I410.80115.schedulesdirect.org,HBOXtreme.ni
+0820,HBOXtreme.ni
 MGM.Presents.us2,MGMPresents.us
 MGM.Presents.Action.us2,MGMPresentsAction.us
 MGM.Presents:.Horror.us2,MGMPresentsHorror.us
@@ -463,13 +465,19 @@ Daystar.Español.us2,DaystarES
 ESNE,ElSembrador
 I310.16350.schedulesdirect.org,EWTN
 TR3CE,TR3CE
+0124,ISB.cl
 MariaVision,MariaVision
 America.ar,America.ar
 America TV,America.pe
 ATV.pe,ATV.pe
 13 cl,13 cl
-I417.39719.schedulesdirect.org,Caracol
-Caracol Internacional,CaracolInternacional.cr
+0105,Mega.cl
+0106,CHV.cl
+0102,LaRed.cl
+0104,TVN.cl
+0107,Canal.13.de.Chile.sv
+co0001,Caracol
+co1001,CaracolInternacional.cr
 c5c6a54fbd0328b108453e2537b7eee1,Caracol-Mix
 El Trece,13.ar
 Exitosa TV.pe,Exitosa.pe
