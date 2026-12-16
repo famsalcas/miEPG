@@ -1,12 +1,24 @@
 name: miEPG
 on:
   schedule:
-    # Hora Costa Rica = UTC-6. Minutos "raros" (no :00 ni :30) para evitar las horas pico de GitHub.
-    - cron: '23 6 * * *'    # 00:23 CR  -> corrida principal
-    - cron: '41 14 * * *'   # 08:41 CR  -> respaldo: solo corre de verdad si la principal no actualizo (ver "Guardia")
+    # Hora Costa Rica = UTC-6. Dos "ventanas" de actualizacion al dia, separadas ~12 h.
+    # GitHub a veces retrasa o NO dispara las corridas programadas, asi que cada ventana
+    # tiene 3 intentos. La "Guardia" hace que solo el primero que funcione haga el trabajo
+    # real; los demas terminan en ~10 segundos. Minutos "raros" para evitar horas pico.
+    #
+    # Ventana MANANA  (CR 05:17 / 06:47 / 08:17)
+    - cron: '17 11 * * *'
+    - cron: '47 12 * * *'
+    - cron: '17 14 * * *'
+    # Ventana NOCHE   (CR 17:17 / 18:47 / 20:17)
+    - cron: '17 23 * * *'
+    - cron: '47 0 * * *'
+    - cron: '17 2 * * *'
   workflow_dispatch:
+
 permissions:
   contents: write
+  actions: write   # necesario para el paso "Mantener activo el workflow"
 
 # Nunca dos corridas a la vez (evita choques al hacer push); la segunda espera a la primera.
 concurrency:
@@ -16,20 +28,30 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
-    timeout-minutes: 180
+    timeout-minutes: 60          # una corrida normal tarda ~15 min; si pasa de 60 algo se colgo
     steps:
     - name: Checkout del repositorio
       uses: actions/checkout@v4
       with:
         fetch-depth: 20
 
-    - name: Guardia (omitir el respaldo si ya hay una actualizacion reciente)
+    - name: Mantener activo el workflow (evita que GitHub lo desactive por inactividad)
+      env:
+        GH_TOKEN: ${{ github.token }}
+      run: |
+        gh api -X PUT "repos/${GITHUB_REPOSITORY}/actions/workflows/miEPG.yml/enable" \
+          && echo "Workflow marcado como activo" \
+          || echo "No se pudo renovar (no es grave)"
+
+    - name: Guardia (omitir si ya hay una actualizacion reciente)
       id: guardia
       run: |
-        ultimo=$(git log --author="GitHub Actions" -1 --format=%ct || echo 0)
+        ultimo=$(git log --author="GitHub Actions" -1 --format=%ct)
         edad_h=$(( ( $(date +%s) - ${ultimo:-0} ) / 3600 ))
         echo "Ultima actualizacion automatica hace ${edad_h} h"
-        if [ "${{ github.event_name }}" = "schedule" ] && [ "$edad_h" -lt 14 ]; then
+        # 8 h: deja pasar la siguiente ventana (~12 h despues) aunque la anterior se haya
+        # retrasado un par de horas, pero frena los intentos de refuerzo de la misma ventana.
+        if [ "${{ github.event_name }}" = "schedule" ] && [ "$edad_h" -lt 8 ]; then
           echo "Ya esta actualizado: se omite esta corrida."
           echo "omitir=true" >> "$GITHUB_OUTPUT"
         fi
@@ -39,13 +61,18 @@ jobs:
       run: |
         command -v xmllint >/dev/null || { sudo apt-get update && sudo apt-get install -y libxml2-utils; }
 
+    - name: Limites de espera para wget (una fuente caida no debe colgar todo)
+      if: steps.guardia.outputs.omitir != 'true'
+      run: |
+        printf 'timeout = 40\ntries = 3\nwaitretry = 5\nretry_connrefused = on\n' > "$HOME/.wgetrc"
+
     - name: Generar EPGs manuales (fechas siempre frescas)
       if: steps.guardia.outputs.omitir != 'true'
       run: python3 generar_epg_manual.py
 
     - name: Ejecutar script
       if: steps.guardia.outputs.omitir != 'true'
-      timeout-minutes: 150
+      timeout-minutes: 45
       run: |
         chmod +x .github/workflows/EPG_script.sh
         .github/workflows/EPG_script.sh
@@ -70,7 +97,7 @@ jobs:
         fi
         git commit -m "Nuevo miEPG.xml"
 
-        # Si alguien hizo push mientras corria el job (puede tardar mucho), se rebasa y se reintenta.
+        # Si alguien hizo push mientras corria el job, se rebasa y se reintenta.
         for intento in 1 2 3 4 5; do
           if git pull --rebase --autostash origin "${GITHUB_REF_NAME}" && git push origin "HEAD:${GITHUB_REF_NAME}"; then
             echo "Subido en el intento $intento"; exit 0
