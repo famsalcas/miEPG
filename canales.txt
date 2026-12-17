@@ -48,6 +48,7 @@ Teleceiba.hn,Teleceiba
 VTV.hon,VTV.hn
 RPC Pa,RPC
 TVMax,TVMax
+9b3f0b588b03c9126a053d3eebfc58db,freetv-asia
 plex.tv.FreeTV.Acción.plex,freetv-accion
 643054b1fc3be59477853717-631bbc79a273cc38add9e5e1,freetv-clasico
 plex.tv.FreeTV.Drama.plex,freetv-drama
@@ -92,6 +93,7 @@ Hallmark.Family.us2,HallmarkFamily.us
 Hallmark.Mystery.HD.us2,HallmarkMoviesMysteries.us
 I456.106095.schedulesdirect.org,Lifetime.ni,-2
 I252.60150.schedulesdirect.org,Lifetime.us
+8d8befc9060e861eb1bdd5b21c0403b3,LIfetime_Love-Drama
 I465.18329.schedulesdirect.org,MC
 Multipr,Multipremier
 MyTime Movie Network (Rakuten TV),MyTimeMovieNetwork.es
@@ -205,6 +207,12 @@ I719.77068.schedulesdirect.org,TUDN.cr
 TyCSports.ar,TyCSports.ar
 TyC Sp,TyCSports.cr
 608049aefa2b8ae93c2c3a63-67f45ef989089d917e1b1634,Unbeaten.us
+ac0caef9123a35df3b884b139340a597,CW-WWE-NXT
+8346c21c4b5b032cca68a74933e7642b,Watch_AEW
+97db4de8d8568332f9743c3999e67b3e,Latinus
+a208207740dabd5e846e107b84db9123,PopCorn_Central
+3030ce6ed7c092f0b6780f05d10405f9,MimiedoCanal
+bb4cb7662f7c1da1e9a46f9e398d57fa,Mi_raza_plus
 A&amp;E Panregional,AAndE.ni
 61b793ccf571b80007b7a610,AdrenalinaPuraTV
 0624,EnlaceJuvenil.cr
@@ -277,7 +285,7 @@ I430.25793.schedulesdirect.org,InvestigationDiscovery.ni
 Canal.BabyFirst.TV.sv,BabyFirst
 I1040.101735.schedulesdirect.org,CartoonNetwork
 I1000.55719.schedulesdirect.org,Cartoonito.ni
-608049aefa2b8ae93c2c3a63-63eecb32ac23d1ee072087cb,123GO
+ec0039d409733d4b5c562980a3e1a21e,123GO
 6254598f5083f800076d8563,BobEsponja-LAT
 I177.110045.schedulesdirect.org,Clan
 I222.89909.schedulesdirect.org,DiscoveryKids
@@ -514,7 +522,7 @@ Frecuencia Musical TV,FrecuenciaMusical
 46eb1feb60da2bc45bee66f313b564de,AztecaNoticias
 a9aae4e62e6fd8e401033cd14ceeaaa2,RCN_Noticias
 eb1dbd690001553eacdf32d7b155b933,SparkTV
-608049aefa2b8ae93c2c3a63-6623c03b28a167c6e5b3079a,SparkTV-ES
+661d6a8db518ef381a85ed60,SparkTV-ES
 Sony One Shark Tank,SonyOneShark
 Sony One Hits Acción,SonyOneHitsAccion
 Sony One Hits Comedia,SonyOneHitsComedia
@@ -604,6 +612,24 @@ XU748107,TCL_Action
 XU042878,TCL_Holiday
 XU748107,TCL_Horror
 XU513512,TCL_Romance
+24HourFreeMovies.us@SD,24HourFreeMovies.us@SD
+645e328fb164db00b4547f05,BravoVault
+CineLife.us@SD,Cinelife.us
+66635fc0ca7b22f4c3a2d743,CW-Forever
+66635e41ca7b22f4c3a2d741,CW-Gold
+MHzNow.us@SD,MHZ-Now
+MovieSphere.us@US,Moviesphere.us
+Revry.us@SD,Revry
+RevryLatinX.us@SD,Revry-LAT
+StoriesbyAMC.us@SD,AMC-Stories
+TNAWrestlingChannel.pl@SD,TNA-Wrestling
+ViceNews.us@SD,ViceNews
+WatchitKID.us@SD,Watch-it-Kid
+Wonder.uk@SD,Wonder
+661fca34414d94009d1206ec,MiramaxMovies
+100#9999614,ION-Plus.us
+100#99951157,ION-Mystery.us
+AMCenEspanol.us@SD,AMC-esp
 I578.38944.schedulesdirect.org,Playboy
 XXX2,Venus
 XXX3,Sextreme
