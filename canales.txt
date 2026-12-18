@@ -1,11 +1,11 @@
 Canal1.cr,Canal1.cr
 Canal2.cr,Canal2.cr
-Canal.4.de.Costa.Rica.cr,Canal4.cr
-Canal.6.de.Costa.Rica.cr,Canal6.cr
-Canal.7.de.Costa.Rica.(Teletica).cr,Teletica.cr
+4 de Costa Rica,Canal4.cr
+6 de Costa Rica,Canal6.cr
+7 de Costa Rica Teletica,Teletica.cr
 Multimedios Costa Rica,Canal8.cr
-Canal.13.de.Costa.Rica.cr,Canal11.cr
-Canal.13.de.Costa.Rica.cr,Canal13.cr
+11 de Costa Rica,Canal11.cr
+13 de Costa Rica,Canal13.cr
 Tvn14.cr,Tvn14.cr
 Tvsur14.cr,Tvsur14.cr
 Quince.cr,Quince.cr
@@ -142,7 +142,7 @@ RunTime Clásicos,RunTimeClasicos
 608049aefa2b8ae93c2c3a63-66843849a017b7e51aeb28d7,RuntimeComedia.lat
 608049aefa2b8ae93c2c3a63-668434f6a017b7e51aeb28d3,RuntimeComedia.lat
 349e0f0840cf21b888bff327b41a2413,Scares
-I583.60801.schedulesdirect.org,Space.ni,+1
+Space Panregional,Space.ni
 I679.29017.schedulesdirect.org,StudioUniversal.ni,+1
 Canal.Sundance.TV.(España).sv,SundanceTV
 I681.19246.schedulesdirect.org,TCM.cr
@@ -178,7 +178,7 @@ ESPN Premium,ESPNPremium.pe
 eurosport 1,eurosport 1,Eurosport4K.es
 608049aefa2b8ae93c2c3a63-66633339ebeb02ee8bd1597c,FIFAplus
 Fox Costa Rica,Fox.cr
-FOX+ Centroamérica,FoxPlus.cr
+FOX+ Centroamerica,FoxPlus.cr
 Fox Nicaragua,Fox.ni
 Fox Guatemala,Fox.gt
 0451,FOXSportsConoSur.ar
@@ -187,7 +187,7 @@ Fox Guatemala,Fox.gt
 I338.61704.schedulesdirect.org,FOXSports.mx
 I341.71328.schedulesdirect.org,FOXSports2.mx
 I344.105005.schedulesdirect.org,FOXSports3.mx
-FUTV.(Costa.Rica).cr,FUTV
+FUTV,FUTV
 0648,Garage.ar
 GolPlay.es,GolPlay.es
 Golf Channel,GolfChannel.cr
@@ -217,7 +217,7 @@ bb4cb7662f7c1da1e9a46f9e398d57fa,Mi_raza_plus
 A&amp;E Panregional,AAndE.ni
 61b793ccf571b80007b7a610,AdrenalinaPuraTV
 0624,EnlaceJuvenil.cr
-I25.90852.schedulesdirect.org,AMC.ni
+I25.90852.schedulesdirect.org,AMC.ni,2
 0619,AMCSeries
 Atreseries Internacional,Atreseries.ar
 AXN Andes,AXN.ni
@@ -233,7 +233,7 @@ Estrella TV,EstrellaTV.us
 I304.16574.schedulesdirect.org,Eurochannel.pe
 I307.99979.schedulesdirect.org,EuropaEuropa.pe
 I190.20361.gracenote.com,Fox.us
-I258.70253.schedulesdirect.org,FXM.us
+FX Centro,FXM.us
 I259.17927.schedulesdirect.org,FXX.us
 I248.58574.schedulesdirect.org,FX.us
 I359.82819.schedulesdirect.org,FX.ni
@@ -245,23 +245,21 @@ I451.16257.schedulesdirect.org,LasEstrellas.mx
 5f6683cf9d615b5cb8b8545307bb86fb,LatinoVibes
 Mi TV Television Clasica,MiTV_Clasica
 Mundo Series,mundoseries
-I142.19385.schedulesdirect.org,Sony.ni
+Sony Centro,Sony.ni
 Sony Chile,Sony.cl
-Sony,Sony.mx
 Sony Movies,SONYMOVIES.uy
-I585.88534.schedulesdirect.org,StarChannel.ni
+Star Channel Centro,StarChannel.ni
 Syfy.es,Syfy.es
 Syfy.HD.us2,Syfy.us
 TBS.HD.us2,TBS.us
 Telemundo Puerto Rico,Telemundo.pr
-I690.102862.schedulesdirect.org,Telemundo.ni
+Telemundo Panregional,Telemundo.ni
 TNTSeries.lat,TNTSeries.ni
-I753.16799.schedulesdirect.org,UniversalTV.ni
-Universal TV,UniversalTV.mx
+Universal Panregional,UniversalTV.ni
 UPtv.us2,UpTV.us
 I756.56727.schedulesdirect.org,USANetwork.ni
 USA.Network.HD.(Pacific).us2,USANetwork.us
-I769.98111.schedulesdirect.org,WarnerTV.ni
+I769.98111.schedulesdirect.org,WarnerTV.ni,-2
 Warner TV,WarnerTV.mx
 608049aefa2b8ae93c2c3a63-64e6e46f27a915f9b5184e9a,Cine-en-ES
 Cine Friki,CineFriki.es
@@ -335,7 +333,7 @@ Toonami Tv,Toonami
 Mezzo,Mezzo
 0161,13C.cl
 3ee48530e00e0abe8eb40c71fc819aa0,AstroCiencia
-I30.96445.schedulesdirect.org,AnimalPlanet.ni,+1
+I30.96445.schedulesdirect.org,AnimalPlanet.ni,1
 discoveringchina,DiscoveringChina
 Canal.Discovery.Channel.(Costa.Rica).cr,DiscoveryChannel.ni
 I278.56905.schedulesdirect.org,DiscoveryChannel.us
@@ -347,7 +345,7 @@ Discovery Turbo,DiscoveryTurbo.ni
 I422.100817.schedulesdirect.org,History2.ni
 US2600019IC,Historia
 Historia y Vida,HistoriayVida
-0706,History.ni
+History Panregional,History.ni
 479fe0d11f3f5132a3f36b617547da3b,LOVENATURE-ES
 Love the Planet,LovethePlanet
 I503.88533.schedulesdirect.org,NationalGeographic.ni
