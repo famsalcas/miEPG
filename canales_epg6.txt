@@ -229,6 +229,7 @@
 0451,Fox Sports • Argentina,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0451.png
 0452,Fox Sports 2 • Argentina,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0452.png
 0453,Fox Sports 3 • Argentina,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0453.png
+0454,Liga 1 • Perú,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/homero/0000.jpg
 0501,Stingray IConcerts,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0501.png
 0502,MTV Latino,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0502.png
 0503,Concert Channel,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0503.png
@@ -481,7 +482,7 @@
 0976,AVI,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0976.png
 0977,AVI Rewind,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0977.png
 0978,AVI Kids,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0978.png
-0979,AVI Toons,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0979.png
+0979,AVI Retrotoons,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0979.png
 0980,AVI Action,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0980.png
 0981,AVI Horizon,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0981.png
 0982,AVI Garage,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0982.png
@@ -498,6 +499,7 @@
 0993,Totalmusic,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0993.png
 0994,Totalmusic 80s,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0994.png
 0995,Totalmusic 2000s,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/0995.png
+0996,AVI Jr,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/homero/0000.jpg
 ar0001,Canal Siete • Argentina,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/ar0001.png
 ar0002,Telefe • Argentina,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/ar0002.png
 ar1002,Telefe • Córdoba, Argentina,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/ar1002.png
@@ -626,6 +628,18 @@ pe0010,RPP TV • Perú,https://raw.githubusercontent.com/Puticastillo/EPGCL/mai
 pe0011,A La Cocina TV • Perú,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/pe0011.png
 pe0012,PBO • Perú,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/pedro/pe0012.png
 pe0013,Telelima • Perú,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/homero/pe0013.jpg
+pe0014,Exitosa TV • Perú,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/homero/0000.jpg
+pe0015,Juntos TV • Perú,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/homero/0000.jpg
+pe0016,TV Libertad • Perú,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/homero/0000.jpg
+pe0017,Rumbo Minero • Perú,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/homero/0000.jpg
+pe0018,Trivu • Perú,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/homero/0000.jpg
+pe0019,TV Perú Noticias,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/homero/0000.jpg
+pe0020,La Tele • Perú,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/homero/0000.jpg
+pe0021,Viva TV • Perú,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/homero/0000.jpg
+pe0022,Canal IPe • Perú,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/homero/0000.jpg
+pe0023,Congreso TV • Perú,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/homero/0000.jpg
+pe0024,Justicia TV • Perú,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/homero/0000.jpg
+pe0025,USMP TV • Perú,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/homero/0000.jpg
 py0001,SNT (Canal 9) • Paraguay,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/homero/0000.jpg
 py0002,Telefuturo • Paraguay,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/homero/0000.jpg
 py0003,Trece (Canal 13) • Paraguay,https://raw.githubusercontent.com/Puticastillo/EPGCL/main/homero/0000.jpg
