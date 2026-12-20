@@ -65,6 +65,7 @@ AtlantaDream.wnba,WNBA - Atlanta Dream,https://a.espncdn.com/i/teamlogos/wnba/50
 ChicagoSky.wnba,WNBA - Chicago Sky,https://a.espncdn.com/i/teamlogos/wnba/500/chi.png
 DallasWings.wnba,WNBA - Dallas Wings,https://a.espncdn.com/i/teamlogos/wnba/500/dal.png
 GoldenStateValkyries.wnba,WNBA - Golden State Valkyries,https://a.espncdn.com/i/teamlogos/wnba/500/gs.png
+HoustonComets.wnba,WNBA - Houston Comets,https://a.espncdn.com/i/teamlogos/wnba/500/hou.png
 IndianaFever.wnba,WNBA - Indiana Fever,https://a.espncdn.com/i/teamlogos/wnba/500/ind.png
 LasVegasAces.wnba,WNBA - Las Vegas Aces,https://a.espncdn.com/i/teamlogos/wnba/500/lv.png
 LosAngelesSparks.wnba,WNBA - Los Angeles Sparks,https://a.espncdn.com/i/teamlogos/wnba/500/la.png
@@ -165,8 +166,6 @@ SanJoseEarthquakes.mls,MLS - San Jose Earthquakes,https://a.espncdn.com/i/teamlo
 SeattleSoundersFC.mls,MLS - Seattle Sounders FC,https://a.espncdn.com/i/teamlogos/soccer/500/9726.png
 SportingKansasCity.mls,MLS - Sporting Kansas City,https://a.espncdn.com/i/teamlogos/soccer/500/186.png
 StLouisCITYSC.mls,MLS - St. Louis CITY SC,https://a.espncdn.com/i/teamlogos/soccer/500/21812.png
-TBDAway.mls,MLS - TBD Away,
-TBDHome.mls,MLS - TBD Home,
 TorontoFC.mls,MLS - Toronto FC,https://a.espncdn.com/i/teamlogos/soccer/500/7318.png
 VancouverWhitecaps.mls,MLS - Vancouver Whitecaps,https://a.espncdn.com/i/teamlogos/soccer/500/9727.png
 AFCBournemouth.epl,Premier League - AFC Bournemouth,https://a.espncdn.com/i/teamlogos/soccer/500/349.png
