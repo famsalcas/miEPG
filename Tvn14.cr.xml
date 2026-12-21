@@ -3,69 +3,6 @@
   <channel id="Tvn14.cr">
     <display-name>TV Norte 14</display-name>
   </channel>
-  <programme start="20261220000000 -0600" stop="20261220030000 -0600" channel="Tvn14.cr">
-    <title>Videos Musicales</title>
-  </programme>
-  <programme start="20261220030000 -0600" stop="20261220043000 -0600" channel="Tvn14.cr">
-    <title>Noche de conciertos – UCR</title>
-  </programme>
-  <programme start="20261220043000 -0600" stop="20261220053000 -0600" channel="Tvn14.cr">
-    <title>MXI-UCR</title>
-  </programme>
-  <programme start="20261220053000 -0600" stop="20261220060000 -0600" channel="Tvn14.cr">
-    <title>FORO – VOA</title>
-  </programme>
-  <programme start="20261220060000 -0600" stop="20261220070000 -0600" channel="Tvn14.cr">
-    <title>SESSIONS – TD</title>
-  </programme>
-  <programme start="20261220070000 -0600" stop="20261220090000 -0600" channel="Tvn14.cr">
-    <title>Clásicos y más Viernes Rep</title>
-  </programme>
-  <programme start="20261220090000 -0600" stop="20261220100000 -0600" channel="Tvn14.cr">
-    <title>FRANJA INFANTIL REP Miércoles</title>
-  </programme>
-  <programme start="20261220100000 -0600" stop="20261220110000 -0600" channel="Tvn14.cr">
-    <title>FRANJA INFANTIL REP Jueves</title>
-  </programme>
-  <programme start="20261220110000 -0600" stop="20261220120000 -0600" channel="Tvn14.cr">
-    <title>Tome Nota Rep Jueves</title>
-  </programme>
-  <programme start="20261220120000 -0600" stop="20261220123000 -0600" channel="Tvn14.cr">
-    <title>Agro Activo</title>
-  </programme>
-  <programme start="20261220123000 -0600" stop="20261220130000 -0600" channel="Tvn14.cr">
-    <title>Nexos – UCR</title>
-  </programme>
-  <programme start="20261220130000 -0600" stop="20261220140000 -0600" channel="Tvn14.cr">
-    <title>Futbol entre lineas – RTAL Rep</title>
-  </programme>
-  <programme start="20261220140000 -0600" stop="20261220143000 -0600" channel="Tvn14.cr">
-    <title>Todo Deporte – DW</title>
-  </programme>
-  <programme start="20261220143000 -0600" stop="20261220150000 -0600" channel="Tvn14.cr">
-    <title>Eso que llamamos amor- RTAL</title>
-  </programme>
-  <programme start="20261220150000 -0600" stop="20261220170000 -0600" channel="Tvn14.cr">
-    <title>Eventos del recuerdo TVN</title>
-  </programme>
-  <programme start="20261220170000 -0600" stop="20261220180000 -0600" channel="Tvn14.cr">
-    <title>Aduana 24/7</title>
-  </programme>
-  <programme start="20261220180000 -0600" stop="20261220190000 -0600" channel="Tvn14.cr">
-    <title>Domingo Deportivo</title>
-  </programme>
-  <programme start="20261220190000 -0600" stop="20261220200000 -0600" channel="Tvn14.cr">
-    <title>Tertulia de Noche</title>
-  </programme>
-  <programme start="20261220200000 -0600" stop="20261220213000 -0600" channel="Tvn14.cr">
-    <title>Clásicos y más</title>
-  </programme>
-  <programme start="20261220213000 -0600" stop="20261220220900 -0600" channel="Tvn14.cr">
-    <title>LÚDICO Presenta-Rep</title>
-  </programme>
-  <programme start="20261220220900 -0600" stop="20261221000000 -0600" channel="Tvn14.cr">
-    <title>Cine del Recuerdo-Rep</title>
-  </programme>
   <programme start="20261221000000 -0600" stop="20261221060000 -0600" channel="Tvn14.cr">
     <title>Videos Musicales</title>
   </programme>
@@ -491,5 +428,68 @@
   </programme>
   <programme start="20261226230000 -0600" stop="20261227000000 -0600" channel="Tvn14.cr">
     <title>TVN NOTICIAS Sabatino Rep</title>
+  </programme>
+  <programme start="20261227000000 -0600" stop="20261227030000 -0600" channel="Tvn14.cr">
+    <title>Videos Musicales</title>
+  </programme>
+  <programme start="20261227030000 -0600" stop="20261227043000 -0600" channel="Tvn14.cr">
+    <title>Noche de conciertos – UCR</title>
+  </programme>
+  <programme start="20261227043000 -0600" stop="20261227053000 -0600" channel="Tvn14.cr">
+    <title>MXI-UCR</title>
+  </programme>
+  <programme start="20261227053000 -0600" stop="20261227060000 -0600" channel="Tvn14.cr">
+    <title>FORO – VOA</title>
+  </programme>
+  <programme start="20261227060000 -0600" stop="20261227070000 -0600" channel="Tvn14.cr">
+    <title>SESSIONS – TD</title>
+  </programme>
+  <programme start="20261227070000 -0600" stop="20261227090000 -0600" channel="Tvn14.cr">
+    <title>Clásicos y más Viernes Rep</title>
+  </programme>
+  <programme start="20261227090000 -0600" stop="20261227100000 -0600" channel="Tvn14.cr">
+    <title>FRANJA INFANTIL REP Miércoles</title>
+  </programme>
+  <programme start="20261227100000 -0600" stop="20261227110000 -0600" channel="Tvn14.cr">
+    <title>FRANJA INFANTIL REP Jueves</title>
+  </programme>
+  <programme start="20261227110000 -0600" stop="20261227120000 -0600" channel="Tvn14.cr">
+    <title>Tome Nota Rep Jueves</title>
+  </programme>
+  <programme start="20261227120000 -0600" stop="20261227123000 -0600" channel="Tvn14.cr">
+    <title>Agro Activo</title>
+  </programme>
+  <programme start="20261227123000 -0600" stop="20261227130000 -0600" channel="Tvn14.cr">
+    <title>Nexos – UCR</title>
+  </programme>
+  <programme start="20261227130000 -0600" stop="20261227140000 -0600" channel="Tvn14.cr">
+    <title>Futbol entre lineas – RTAL Rep</title>
+  </programme>
+  <programme start="20261227140000 -0600" stop="20261227143000 -0600" channel="Tvn14.cr">
+    <title>Todo Deporte – DW</title>
+  </programme>
+  <programme start="20261227143000 -0600" stop="20261227150000 -0600" channel="Tvn14.cr">
+    <title>Eso que llamamos amor- RTAL</title>
+  </programme>
+  <programme start="20261227150000 -0600" stop="20261227170000 -0600" channel="Tvn14.cr">
+    <title>Eventos del recuerdo TVN</title>
+  </programme>
+  <programme start="20261227170000 -0600" stop="20261227180000 -0600" channel="Tvn14.cr">
+    <title>Aduana 24/7</title>
+  </programme>
+  <programme start="20261227180000 -0600" stop="20261227190000 -0600" channel="Tvn14.cr">
+    <title>Domingo Deportivo</title>
+  </programme>
+  <programme start="20261227190000 -0600" stop="20261227200000 -0600" channel="Tvn14.cr">
+    <title>Tertulia de Noche</title>
+  </programme>
+  <programme start="20261227200000 -0600" stop="20261227213000 -0600" channel="Tvn14.cr">
+    <title>Clásicos y más</title>
+  </programme>
+  <programme start="20261227213000 -0600" stop="20261227220900 -0600" channel="Tvn14.cr">
+    <title>LÚDICO Presenta-Rep</title>
+  </programme>
+  <programme start="20261227220900 -0600" stop="20261227230900 -0600" channel="Tvn14.cr">
+    <title>Cine del Recuerdo-Rep</title>
   </programme>
 </tv>

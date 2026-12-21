@@ -3,93 +3,6 @@
   <channel id="Quince.cr">
     <display-name>UCR Canal 15</display-name>
   </channel>
-  <programme start="20261220000000 -0600" stop="20261220020000 -0600" channel="Quince.cr">
-    <title>Palco Preferencial</title>
-  </programme>
-  <programme start="20261220020000 -0600" stop="20261220040000 -0600" channel="Quince.cr">
-    <title>Por siempre cine</title>
-  </programme>
-  <programme start="20261220040000 -0600" stop="20261220043000 -0600" channel="Quince.cr">
-    <title>NCC: Noticiero Cientifico y Cultural</title>
-  </programme>
-  <programme start="20261220043000 -0600" stop="20261220050000 -0600" channel="Quince.cr">
-    <title>NCC: Noticiero Cientifico y Cultural</title>
-  </programme>
-  <programme start="20261220050000 -0600" stop="20261220060000 -0600" channel="Quince.cr">
-    <title>Sexo luego existo</title>
-  </programme>
-  <programme start="20261220060000 -0600" stop="20261220063000 -0600" channel="Quince.cr">
-    <title>Imágenes de Iberoamérica</title>
-  </programme>
-  <programme start="20261220063000 -0600" stop="20261220070000 -0600" channel="Quince.cr">
-    <title>NCC: Noticiero Cientifico y Cultural</title>
-  </programme>
-  <programme start="20261220070000 -0600" stop="20261220073000 -0600" channel="Quince.cr">
-    <title>Cuentacuentos</title>
-  </programme>
-  <programme start="20261220073000 -0600" stop="20261220080000 -0600" channel="Quince.cr">
-    <title>La banda de Andy</title>
-  </programme>
-  <programme start="20261220080000 -0600" stop="20261220100000 -0600" channel="Quince.cr">
-    <title>Por siempre cine</title>
-  </programme>
-  <programme start="20261220100000 -0600" stop="20261220103000 -0600" channel="Quince.cr">
-    <title>Fuerza Latina</title>
-  </programme>
-  <programme start="20261220103000 -0600" stop="20261220110000 -0600" channel="Quince.cr">
-    <title>Q-Deportes</title>
-  </programme>
-  <programme start="20261220110000 -0600" stop="20261220120000 -0600" channel="Quince.cr">
-    <title>UNA MIrada</title>
-  </programme>
-  <programme start="20261220120000 -0600" stop="20261220123000 -0600" channel="Quince.cr">
-    <title>Palabra de mujer</title>
-  </programme>
-  <programme start="20261220123000 -0600" stop="20261220130000 -0600" channel="Quince.cr">
-    <title>¿Quién cuida y cómo?</title>
-  </programme>
-  <programme start="20261220130000 -0600" stop="20261220140000 -0600" channel="Quince.cr">
-    <title>A traves del visor</title>
-  </programme>
-  <programme start="20261220140000 -0600" stop="20261220143000 -0600" channel="Quince.cr">
-    <title>Desde la U</title>
-  </programme>
-  <programme start="20261220143000 -0600" stop="20261220150000 -0600" channel="Quince.cr">
-    <title>Nexos</title>
-  </programme>
-  <programme start="20261220150000 -0600" stop="20261220170000 -0600" channel="Quince.cr">
-    <title>Palco Preferencial</title>
-  </programme>
-  <programme start="20261220170000 -0600" stop="20261220173000 -0600" channel="Quince.cr">
-    <title>¿Cómo te afecta?</title>
-  </programme>
-  <programme start="20261220173000 -0600" stop="20261220180000 -0600" channel="Quince.cr">
-    <title>Libros al aire</title>
-  </programme>
-  <programme start="20261220180000 -0600" stop="20261220183000 -0600" channel="Quince.cr">
-    <title>Economía y Sociedad</title>
-  </programme>
-  <programme start="20261220183000 -0600" stop="20261220190000 -0600" channel="Quince.cr">
-    <title>Centinelas de la salud</title>
-  </programme>
-  <programme start="20261220190000 -0600" stop="20261220193000 -0600" channel="Quince.cr">
-    <title>Cultura 21</title>
-  </programme>
-  <programme start="20261220193000 -0600" stop="20261220200000 -0600" channel="Quince.cr">
-    <title>NCC: Noticiero Cientifico y Cultural</title>
-  </programme>
-  <programme start="20261220200000 -0600" stop="20261220203000 -0600" channel="Quince.cr">
-    <title>Q-Deportes</title>
-  </programme>
-  <programme start="20261220203000 -0600" stop="20261220210000 -0600" channel="Quince.cr">
-    <title>Cociencia</title>
-  </programme>
-  <programme start="20261220210000 -0600" stop="20261220230000 -0600" channel="Quince.cr">
-    <title>Por siempre cine</title>
-  </programme>
-  <programme start="20261220230000 -0600" stop="20261221000000 -0600" channel="Quince.cr">
-    <title>Sexo luego existo</title>
-  </programme>
   <programme start="20261221000000 -0600" stop="20261221023000 -0600" channel="Quince.cr">
     <title>Por siempre cine</title>
   </programme>
@@ -653,5 +566,92 @@
   </programme>
   <programme start="20261226230000 -0600" stop="20261227000000 -0600" channel="Quince.cr">
     <title>Pandemonium</title>
+  </programme>
+  <programme start="20261227000000 -0600" stop="20261227020000 -0600" channel="Quince.cr">
+    <title>Palco Preferencial</title>
+  </programme>
+  <programme start="20261227020000 -0600" stop="20261227040000 -0600" channel="Quince.cr">
+    <title>Por siempre cine</title>
+  </programme>
+  <programme start="20261227040000 -0600" stop="20261227043000 -0600" channel="Quince.cr">
+    <title>NCC: Noticiero Cientifico y Cultural</title>
+  </programme>
+  <programme start="20261227043000 -0600" stop="20261227050000 -0600" channel="Quince.cr">
+    <title>NCC: Noticiero Cientifico y Cultural</title>
+  </programme>
+  <programme start="20261227050000 -0600" stop="20261227060000 -0600" channel="Quince.cr">
+    <title>Sexo luego existo</title>
+  </programme>
+  <programme start="20261227060000 -0600" stop="20261227063000 -0600" channel="Quince.cr">
+    <title>Imágenes de Iberoamérica</title>
+  </programme>
+  <programme start="20261227063000 -0600" stop="20261227070000 -0600" channel="Quince.cr">
+    <title>NCC: Noticiero Cientifico y Cultural</title>
+  </programme>
+  <programme start="20261227070000 -0600" stop="20261227073000 -0600" channel="Quince.cr">
+    <title>Cuentacuentos</title>
+  </programme>
+  <programme start="20261227073000 -0600" stop="20261227080000 -0600" channel="Quince.cr">
+    <title>La banda de Andy</title>
+  </programme>
+  <programme start="20261227080000 -0600" stop="20261227100000 -0600" channel="Quince.cr">
+    <title>Por siempre cine</title>
+  </programme>
+  <programme start="20261227100000 -0600" stop="20261227103000 -0600" channel="Quince.cr">
+    <title>Fuerza Latina</title>
+  </programme>
+  <programme start="20261227103000 -0600" stop="20261227110000 -0600" channel="Quince.cr">
+    <title>Q-Deportes</title>
+  </programme>
+  <programme start="20261227110000 -0600" stop="20261227120000 -0600" channel="Quince.cr">
+    <title>UNA MIrada</title>
+  </programme>
+  <programme start="20261227120000 -0600" stop="20261227123000 -0600" channel="Quince.cr">
+    <title>Palabra de mujer</title>
+  </programme>
+  <programme start="20261227123000 -0600" stop="20261227130000 -0600" channel="Quince.cr">
+    <title>¿Quién cuida y cómo?</title>
+  </programme>
+  <programme start="20261227130000 -0600" stop="20261227140000 -0600" channel="Quince.cr">
+    <title>A traves del visor</title>
+  </programme>
+  <programme start="20261227140000 -0600" stop="20261227143000 -0600" channel="Quince.cr">
+    <title>Desde la U</title>
+  </programme>
+  <programme start="20261227143000 -0600" stop="20261227150000 -0600" channel="Quince.cr">
+    <title>Nexos</title>
+  </programme>
+  <programme start="20261227150000 -0600" stop="20261227170000 -0600" channel="Quince.cr">
+    <title>Palco Preferencial</title>
+  </programme>
+  <programme start="20261227170000 -0600" stop="20261227173000 -0600" channel="Quince.cr">
+    <title>¿Cómo te afecta?</title>
+  </programme>
+  <programme start="20261227173000 -0600" stop="20261227180000 -0600" channel="Quince.cr">
+    <title>Libros al aire</title>
+  </programme>
+  <programme start="20261227180000 -0600" stop="20261227183000 -0600" channel="Quince.cr">
+    <title>Economía y Sociedad</title>
+  </programme>
+  <programme start="20261227183000 -0600" stop="20261227190000 -0600" channel="Quince.cr">
+    <title>Centinelas de la salud</title>
+  </programme>
+  <programme start="20261227190000 -0600" stop="20261227193000 -0600" channel="Quince.cr">
+    <title>Cultura 21</title>
+  </programme>
+  <programme start="20261227193000 -0600" stop="20261227200000 -0600" channel="Quince.cr">
+    <title>NCC: Noticiero Cientifico y Cultural</title>
+  </programme>
+  <programme start="20261227200000 -0600" stop="20261227203000 -0600" channel="Quince.cr">
+    <title>Q-Deportes</title>
+  </programme>
+  <programme start="20261227203000 -0600" stop="20261227210000 -0600" channel="Quince.cr">
+    <title>Cociencia</title>
+  </programme>
+  <programme start="20261227210000 -0600" stop="20261227230000 -0600" channel="Quince.cr">
+    <title>Por siempre cine</title>
+  </programme>
+  <programme start="20261227230000 -0600" stop="20261228000000 -0600" channel="Quince.cr">
+    <title>Sexo luego existo</title>
   </programme>
 </tv>

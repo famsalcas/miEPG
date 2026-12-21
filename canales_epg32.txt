@@ -1,4 +1,5 @@
 # Fuente: https://api.40mediagroup.com/xmltv/programacion/todos/xmltv.xml
+CuarentaTV.40mediaGroup,cuarentaTV,https://api.40mediagroup.com/xmltv/img/channels/cuarentatv/branding/logo-31da3ce7ef65.png
 ENTMain.40mediaGroup,ENT Channel,https://api.40mediagroup.com/xmltv/img/channels/ent-channel/branding/logo-092603050519.png
 ENTFamily.40mediaGroup,ENT Family,https://api.40mediagroup.com/xmltv/img/channels/ent-family/branding/logo-64cdff2b6d56.png
 ENTMovies.40mediaGroup,ENT Movies,https://api.40mediagroup.com/xmltv/img/channels/ent-movies/branding/logo-011b49ac48c4.png
@@ -7,6 +8,8 @@ ENTClassic.40mediaGroup,ENT Classic,https://api.40mediagroup.com/xmltv/img/chann
 ENTLife.40mediaGroup,ENT Life,https://api.40mediagroup.com/xmltv/img/channels/ent-life/branding/logo-4875dfa3c69b.png
 ENTExtreme.40mediaGroup,ENT Extreme,https://api.40mediagroup.com/xmltv/img/channels/ent-extreme/branding/logo-f29aac765502.png
 ENTComedy.40mediaGroup,ENT Comedy,https://api.40mediagroup.com/xmltv/img/channels/ent-comedy/branding/logo-23186f41aae9.png
+ENTKids.40mediaGroup,ENT Kids,https://api.40mediagroup.com/xmltv/img/channels/ent-kids/branding/logo-f31305370228.png
+ENTSeries.40mediaGroup,ENT Series,https://api.40mediagroup.com/xmltv/img/channels/ent-series/branding/logo-0ccb0c13db3e.png
 TMC.40mediaGroup,Totalmusic,https://api.40mediagroup.com/xmltv/img/channels/totalmusic-main/branding/logo-ae220a185bff.png
 TMC80s.40mediaGroup,Totalmusic 80s,https://api.40mediagroup.com/xmltv/img/channels/totalmusic-80s/branding/logo-03807b27a048.png
 TMC2000s.40mediaGroup,Totalmusic 2000s,https://api.40mediagroup.com/xmltv/img/channels/totalmusic-00s/branding/logo-160a95e5a701.png

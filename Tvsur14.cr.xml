@@ -3,33 +3,6 @@
   <channel id="Tvsur14.cr">
     <display-name>TV Sur 14</display-name>
   </channel>
-  <programme start="20261220000000 -0600" stop="20261220070000 -0600" channel="Tvsur14.cr">
-    <title>Videos Musicales</title>
-  </programme>
-  <programme start="20261220070000 -0600" stop="20261220080000 -0600" channel="Tvsur14.cr">
-    <title>Santa Misa</title>
-  </programme>
-  <programme start="20261220080000 -0600" stop="20261220100000 -0600" channel="Tvsur14.cr">
-    <title>Videos Musicales</title>
-  </programme>
-  <programme start="20261220100000 -0600" stop="20261220130000 -0600" channel="Tvsur14.cr">
-    <title>Videos Musicales</title>
-  </programme>
-  <programme start="20261220130000 -0600" stop="20261220160000 -0600" channel="Tvsur14.cr">
-    <title>Documental</title>
-  </programme>
-  <programme start="20261220160000 -0600" stop="20261220170000 -0600" channel="Tvsur14.cr">
-    <title>Santa Misa</title>
-  </programme>
-  <programme start="20261220170000 -0600" stop="20261220190000 -0600" channel="Tvsur14.cr">
-    <title>Coronilla</title>
-  </programme>
-  <programme start="20261220190000 -0600" stop="20261220210000 -0600" channel="Tvsur14.cr">
-    <title>Camino de fe</title>
-  </programme>
-  <programme start="20261220210000 -0600" stop="20261221000000 -0600" channel="Tvsur14.cr">
-    <title>CLasicos</title>
-  </programme>
   <programme start="20261221000000 -0600" stop="20261221070000 -0600" channel="Tvsur14.cr">
     <title>Videos Musicales</title>
   </programme>
@@ -426,7 +399,34 @@
   <programme start="20261226160000 -0600" stop="20261226210000 -0600" channel="Tvsur14.cr">
     <title>Videos Musicales</title>
   </programme>
-  <programme start="20261226210000 -0600" stop="20261226220000 -0600" channel="Tvsur14.cr">
+  <programme start="20261226210000 -0600" stop="20261227000000 -0600" channel="Tvsur14.cr">
     <title>Videos Musicales</title>
+  </programme>
+  <programme start="20261227000000 -0600" stop="20261227070000 -0600" channel="Tvsur14.cr">
+    <title>Videos Musicales</title>
+  </programme>
+  <programme start="20261227070000 -0600" stop="20261227080000 -0600" channel="Tvsur14.cr">
+    <title>Santa Misa</title>
+  </programme>
+  <programme start="20261227080000 -0600" stop="20261227100000 -0600" channel="Tvsur14.cr">
+    <title>Videos Musicales</title>
+  </programme>
+  <programme start="20261227100000 -0600" stop="20261227130000 -0600" channel="Tvsur14.cr">
+    <title>Videos Musicales</title>
+  </programme>
+  <programme start="20261227130000 -0600" stop="20261227160000 -0600" channel="Tvsur14.cr">
+    <title>Documental</title>
+  </programme>
+  <programme start="20261227160000 -0600" stop="20261227170000 -0600" channel="Tvsur14.cr">
+    <title>Santa Misa</title>
+  </programme>
+  <programme start="20261227170000 -0600" stop="20261227190000 -0600" channel="Tvsur14.cr">
+    <title>Coronilla</title>
+  </programme>
+  <programme start="20261227190000 -0600" stop="20261227210000 -0600" channel="Tvsur14.cr">
+    <title>Camino de fe</title>
+  </programme>
+  <programme start="20261227210000 -0600" stop="20261227220000 -0600" channel="Tvsur14.cr">
+    <title>CLasicos</title>
   </programme>
 </tv>
