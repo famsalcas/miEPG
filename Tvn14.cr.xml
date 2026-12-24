@@ -3,75 +3,6 @@
   <channel id="Tvn14.cr">
     <display-name>TV Norte 14</display-name>
   </channel>
-  <programme start="20261223000000 -0600" stop="20261223060000 -0600" channel="Tvn14.cr">
-    <title>Videos Musicales</title>
-  </programme>
-  <programme start="20261223060000 -0600" stop="20261223070000 -0600" channel="Tvn14.cr">
-    <title>TVN Noticias Rep</title>
-  </programme>
-  <programme start="20261223070000 -0600" stop="20261223073000 -0600" channel="Tvn14.cr">
-    <title>Vision Futuro – DW</title>
-  </programme>
-  <programme start="20261223073000 -0600" stop="20261223090000 -0600" channel="Tvn14.cr">
-    <title>Conciencia – UCR -Rep</title>
-  </programme>
-  <programme start="20261223090000 -0600" stop="20261223093000 -0600" channel="Tvn14.cr">
-    <title>RPM – DW</title>
-  </programme>
-  <programme start="20261223093000 -0600" stop="20261223100000 -0600" channel="Tvn14.cr">
-    <title>Retratos – ZTV REP</title>
-  </programme>
-  <programme start="20261223100000 -0600" stop="20261223103000 -0600" channel="Tvn14.cr">
-    <title>Retratos – ZTV REP</title>
-  </programme>
-  <programme start="20261223103000 -0600" stop="20261223113000 -0600" channel="Tvn14.cr">
-    <title>Santa Misa</title>
-  </programme>
-  <programme start="20261223113000 -0600" stop="20261223120000 -0600" channel="Tvn14.cr">
-    <title>Recintos de Fe – RTal</title>
-  </programme>
-  <programme start="20261223120000 -0600" stop="20261223130000 -0600" channel="Tvn14.cr">
-    <title>TVN Noticias</title>
-  </programme>
-  <programme start="20261223130000 -0600" stop="20261223143000 -0600" channel="Tvn14.cr">
-    <title>El Cirujano – China</title>
-  </programme>
-  <programme start="20261223143000 -0600" stop="20261223150000 -0600" channel="Tvn14.cr">
-    <title>ABC Mouse</title>
-  </programme>
-  <programme start="20261223150000 -0600" stop="20261223160000 -0600" channel="Tvn14.cr">
-    <title>SINART – Aprendo en casa Primaria</title>
-  </programme>
-  <programme start="20261223160000 -0600" stop="20261223163000 -0600" channel="Tvn14.cr">
-    <title>Historia en tránsito – RTAL</title>
-  </programme>
-  <programme start="20261223163000 -0600" stop="20261223170000 -0600" channel="Tvn14.cr">
-    <title>Flow Importado, Ritmo pegado – RTAL</title>
-  </programme>
-  <programme start="20261223170000 -0600" stop="20261223180000 -0600" channel="Tvn14.cr">
-    <title>Tardeándola</title>
-  </programme>
-  <programme start="20261223180000 -0600" stop="20261223190000 -0600" channel="Tvn14.cr">
-    <title>TVN Noticias</title>
-  </programme>
-  <programme start="20261223190000 -0600" stop="20261223200000 -0600" channel="Tvn14.cr">
-    <title>Pro Rodeo</title>
-  </programme>
-  <programme start="20261223200000 -0600" stop="20261223203000 -0600" channel="Tvn14.cr">
-    <title>El Andariego + Visión Deportiva</title>
-  </programme>
-  <programme start="20261223203000 -0600" stop="20261223210000 -0600" channel="Tvn14.cr">
-    <title>Generación X – RTAL -Rep</title>
-  </programme>
-  <programme start="20261223210000 -0600" stop="20261223220000 -0600" channel="Tvn14.cr">
-    <title>Tertulia de Noche</title>
-  </programme>
-  <programme start="20261223220000 -0600" stop="20261223230000 -0600" channel="Tvn14.cr">
-    <title>De pueblo en pueblo – Sinart</title>
-  </programme>
-  <programme start="20261223230000 -0600" stop="20261224000000 -0600" channel="Tvn14.cr">
-    <title>TVN Noticias (Repetición)</title>
-  </programme>
   <programme start="20261224000000 -0600" stop="20261224060000 -0600" channel="Tvn14.cr">
     <title>Videos Musicales</title>
   </programme>
@@ -491,5 +422,74 @@
   </programme>
   <programme start="20261229230000 -0600" stop="20261230000000 -0600" channel="Tvn14.cr">
     <title>Rep. Tardeando</title>
+  </programme>
+  <programme start="20261230000000 -0600" stop="20261230060000 -0600" channel="Tvn14.cr">
+    <title>Videos Musicales</title>
+  </programme>
+  <programme start="20261230060000 -0600" stop="20261230070000 -0600" channel="Tvn14.cr">
+    <title>TVN Noticias Rep</title>
+  </programme>
+  <programme start="20261230070000 -0600" stop="20261230073000 -0600" channel="Tvn14.cr">
+    <title>Vision Futuro – DW</title>
+  </programme>
+  <programme start="20261230073000 -0600" stop="20261230090000 -0600" channel="Tvn14.cr">
+    <title>Conciencia – UCR -Rep</title>
+  </programme>
+  <programme start="20261230090000 -0600" stop="20261230093000 -0600" channel="Tvn14.cr">
+    <title>RPM – DW</title>
+  </programme>
+  <programme start="20261230093000 -0600" stop="20261230100000 -0600" channel="Tvn14.cr">
+    <title>Retratos – ZTV REP</title>
+  </programme>
+  <programme start="20261230100000 -0600" stop="20261230103000 -0600" channel="Tvn14.cr">
+    <title>Retratos – ZTV REP</title>
+  </programme>
+  <programme start="20261230103000 -0600" stop="20261230113000 -0600" channel="Tvn14.cr">
+    <title>Santa Misa</title>
+  </programme>
+  <programme start="20261230113000 -0600" stop="20261230120000 -0600" channel="Tvn14.cr">
+    <title>Recintos de Fe – RTal</title>
+  </programme>
+  <programme start="20261230120000 -0600" stop="20261230130000 -0600" channel="Tvn14.cr">
+    <title>TVN Noticias</title>
+  </programme>
+  <programme start="20261230130000 -0600" stop="20261230143000 -0600" channel="Tvn14.cr">
+    <title>El Cirujano – China</title>
+  </programme>
+  <programme start="20261230143000 -0600" stop="20261230150000 -0600" channel="Tvn14.cr">
+    <title>ABC Mouse</title>
+  </programme>
+  <programme start="20261230150000 -0600" stop="20261230160000 -0600" channel="Tvn14.cr">
+    <title>SINART – Aprendo en casa Primaria</title>
+  </programme>
+  <programme start="20261230160000 -0600" stop="20261230163000 -0600" channel="Tvn14.cr">
+    <title>Historia en tránsito – RTAL</title>
+  </programme>
+  <programme start="20261230163000 -0600" stop="20261230170000 -0600" channel="Tvn14.cr">
+    <title>Flow Importado, Ritmo pegado – RTAL</title>
+  </programme>
+  <programme start="20261230170000 -0600" stop="20261230180000 -0600" channel="Tvn14.cr">
+    <title>Tardeándola</title>
+  </programme>
+  <programme start="20261230180000 -0600" stop="20261230190000 -0600" channel="Tvn14.cr">
+    <title>TVN Noticias</title>
+  </programme>
+  <programme start="20261230190000 -0600" stop="20261230200000 -0600" channel="Tvn14.cr">
+    <title>Pro Rodeo</title>
+  </programme>
+  <programme start="20261230200000 -0600" stop="20261230203000 -0600" channel="Tvn14.cr">
+    <title>El Andariego + Visión Deportiva</title>
+  </programme>
+  <programme start="20261230203000 -0600" stop="20261230210000 -0600" channel="Tvn14.cr">
+    <title>Generación X – RTAL -Rep</title>
+  </programme>
+  <programme start="20261230210000 -0600" stop="20261230220000 -0600" channel="Tvn14.cr">
+    <title>Tertulia de Noche</title>
+  </programme>
+  <programme start="20261230220000 -0600" stop="20261230230000 -0600" channel="Tvn14.cr">
+    <title>De pueblo en pueblo – Sinart</title>
+  </programme>
+  <programme start="20261230230000 -0600" stop="20261231000000 -0600" channel="Tvn14.cr">
+    <title>TVN Noticias (Repetición)</title>
   </programme>
 </tv>

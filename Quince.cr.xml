@@ -3,108 +3,6 @@
   <channel id="Quince.cr">
     <display-name>UCR Canal 15</display-name>
   </channel>
-  <programme start="20261223000000 -0600" stop="20261223020000 -0600" channel="Quince.cr">
-    <title>Por siempre cine</title>
-  </programme>
-  <programme start="20261223020000 -0600" stop="20261223023000 -0600" channel="Quince.cr">
-    <title>A la gorra ni quien corra</title>
-  </programme>
-  <programme start="20261223023000 -0600" stop="20261223030000 -0600" channel="Quince.cr">
-    <title>NCC: Noticiero Cientifico y Cultural</title>
-  </programme>
-  <programme start="20261223030000 -0600" stop="20261223033000 -0600" channel="Quince.cr">
-    <title>Centinelas de la salud</title>
-  </programme>
-  <programme start="20261223033000 -0600" stop="20261223040000 -0600" channel="Quince.cr">
-    <title>Conciencia</title>
-  </programme>
-  <programme start="20261223040000 -0600" stop="20261223050000 -0600" channel="Quince.cr">
-    <title>Sexo luego existo</title>
-  </programme>
-  <programme start="20261223050000 -0600" stop="20261223053000 -0600" channel="Quince.cr">
-    <title>Música Progresiva</title>
-  </programme>
-  <programme start="20261223053000 -0600" stop="20261223060000 -0600" channel="Quince.cr">
-    <title>Centinelas de la salud</title>
-  </programme>
-  <programme start="20261223060000 -0600" stop="20261223063000 -0600" channel="Quince.cr">
-    <title>Imágenes de Iberoamérica</title>
-  </programme>
-  <programme start="20261223063000 -0600" stop="20261223070000 -0600" channel="Quince.cr">
-    <title>GlobalES</title>
-  </programme>
-  <programme start="20261223070000 -0600" stop="20261223080000 -0600" channel="Quince.cr">
-    <title>Desayunos de Radio Universidad</title>
-  </programme>
-  <programme start="20261223080000 -0600" stop="20261223083000 -0600" channel="Quince.cr">
-    <title>forjadores</title>
-  </programme>
-  <programme start="20261223083000 -0600" stop="20261223090000 -0600" channel="Quince.cr">
-    <title>Cultura 21</title>
-  </programme>
-  <programme start="20261223090000 -0600" stop="20261223093000 -0600" channel="Quince.cr">
-    <title>¿Cómo te afecta?</title>
-  </programme>
-  <programme start="20261223093000 -0600" stop="20261223100000 -0600" channel="Quince.cr">
-    <title>Libros al aire</title>
-  </programme>
-  <programme start="20261223100000 -0600" stop="20261223110000 -0600" channel="Quince.cr">
-    <title>Documental</title>
-  </programme>
-  <programme start="20261223110000 -0600" stop="20261223113000 -0600" channel="Quince.cr">
-    <title>Forjadores</title>
-  </programme>
-  <programme start="20261223113000 -0600" stop="20261223120000 -0600" channel="Quince.cr">
-    <title>GLobalES</title>
-  </programme>
-  <programme start="20261223120000 -0600" stop="20261223123000 -0600" channel="Quince.cr">
-    <title>DW Noticias</title>
-  </programme>
-  <programme start="20261223123000 -0600" stop="20261223130000 -0600" channel="Quince.cr">
-    <title>RT: El África de Lumumba</title>
-  </programme>
-  <programme start="20261223130000 -0600" stop="20261223150000 -0600" channel="Quince.cr">
-    <title>Por siempre cine</title>
-  </programme>
-  <programme start="20261223150000 -0600" stop="20261223153000 -0600" channel="Quince.cr">
-    <title>Imágenes de Iberoamérica</title>
-  </programme>
-  <programme start="20261223153000 -0600" stop="20261223160000 -0600" channel="Quince.cr">
-    <title>GlobalES</title>
-  </programme>
-  <programme start="20261223160000 -0600" stop="20261223163000 -0600" channel="Quince.cr">
-    <title>Forjadores</title>
-  </programme>
-  <programme start="20261223163000 -0600" stop="20261223170000 -0600" channel="Quince.cr">
-    <title>A la gorra ni quien corra</title>
-  </programme>
-  <programme start="20261223170000 -0600" stop="20261223180000 -0600" channel="Quince.cr">
-    <title>Documental</title>
-  </programme>
-  <programme start="20261223180000 -0600" stop="20261223190000 -0600" channel="Quince.cr">
-    <title>Interferencia</title>
-  </programme>
-  <programme start="20261223190000 -0600" stop="20261223193000 -0600" channel="Quince.cr">
-    <title>DW Noticias</title>
-  </programme>
-  <programme start="20261223193000 -0600" stop="20261223200000 -0600" channel="Quince.cr">
-    <title>NCC: Noticiero Cientifico y Cultural</title>
-  </programme>
-  <programme start="20261223200000 -0600" stop="20261223203000 -0600" channel="Quince.cr">
-    <title>Centinelas de la salud</title>
-  </programme>
-  <programme start="20261223203000 -0600" stop="20261223210000 -0600" channel="Quince.cr">
-    <title>Conciencia</title>
-  </programme>
-  <programme start="20261223210000 -0600" stop="20261223220000 -0600" channel="Quince.cr">
-    <title>Joyas de Guanajuato</title>
-  </programme>
-  <programme start="20261223220000 -0600" stop="20261223230000 -0600" channel="Quince.cr">
-    <title>Documental</title>
-  </programme>
-  <programme start="20261223230000 -0600" stop="20261224000000 -0600" channel="Quince.cr">
-    <title>Música Progresiva</title>
-  </programme>
   <programme start="20261224000000 -0600" stop="20261224020000 -0600" channel="Quince.cr">
     <title>Por siempre cine</title>
   </programme>
@@ -652,6 +550,108 @@
     <title>Documental</title>
   </programme>
   <programme start="20261229230000 -0600" stop="20261230000000 -0600" channel="Quince.cr">
+    <title>Música Progresiva</title>
+  </programme>
+  <programme start="20261230000000 -0600" stop="20261230020000 -0600" channel="Quince.cr">
+    <title>Por siempre cine</title>
+  </programme>
+  <programme start="20261230020000 -0600" stop="20261230023000 -0600" channel="Quince.cr">
+    <title>A la gorra ni quien corra</title>
+  </programme>
+  <programme start="20261230023000 -0600" stop="20261230030000 -0600" channel="Quince.cr">
+    <title>NCC: Noticiero Cientifico y Cultural</title>
+  </programme>
+  <programme start="20261230030000 -0600" stop="20261230033000 -0600" channel="Quince.cr">
+    <title>Centinelas de la salud</title>
+  </programme>
+  <programme start="20261230033000 -0600" stop="20261230040000 -0600" channel="Quince.cr">
+    <title>Conciencia</title>
+  </programme>
+  <programme start="20261230040000 -0600" stop="20261230050000 -0600" channel="Quince.cr">
+    <title>Sexo luego existo</title>
+  </programme>
+  <programme start="20261230050000 -0600" stop="20261230053000 -0600" channel="Quince.cr">
+    <title>Música Progresiva</title>
+  </programme>
+  <programme start="20261230053000 -0600" stop="20261230060000 -0600" channel="Quince.cr">
+    <title>Centinelas de la salud</title>
+  </programme>
+  <programme start="20261230060000 -0600" stop="20261230063000 -0600" channel="Quince.cr">
+    <title>Imágenes de Iberoamérica</title>
+  </programme>
+  <programme start="20261230063000 -0600" stop="20261230070000 -0600" channel="Quince.cr">
+    <title>GlobalES</title>
+  </programme>
+  <programme start="20261230070000 -0600" stop="20261230080000 -0600" channel="Quince.cr">
+    <title>Desayunos de Radio Universidad</title>
+  </programme>
+  <programme start="20261230080000 -0600" stop="20261230083000 -0600" channel="Quince.cr">
+    <title>forjadores</title>
+  </programme>
+  <programme start="20261230083000 -0600" stop="20261230090000 -0600" channel="Quince.cr">
+    <title>Cultura 21</title>
+  </programme>
+  <programme start="20261230090000 -0600" stop="20261230093000 -0600" channel="Quince.cr">
+    <title>¿Cómo te afecta?</title>
+  </programme>
+  <programme start="20261230093000 -0600" stop="20261230100000 -0600" channel="Quince.cr">
+    <title>Libros al aire</title>
+  </programme>
+  <programme start="20261230100000 -0600" stop="20261230110000 -0600" channel="Quince.cr">
+    <title>Documental</title>
+  </programme>
+  <programme start="20261230110000 -0600" stop="20261230113000 -0600" channel="Quince.cr">
+    <title>Forjadores</title>
+  </programme>
+  <programme start="20261230113000 -0600" stop="20261230120000 -0600" channel="Quince.cr">
+    <title>GLobalES</title>
+  </programme>
+  <programme start="20261230120000 -0600" stop="20261230123000 -0600" channel="Quince.cr">
+    <title>DW Noticias</title>
+  </programme>
+  <programme start="20261230123000 -0600" stop="20261230130000 -0600" channel="Quince.cr">
+    <title>RT: El África de Lumumba</title>
+  </programme>
+  <programme start="20261230130000 -0600" stop="20261230150000 -0600" channel="Quince.cr">
+    <title>Por siempre cine</title>
+  </programme>
+  <programme start="20261230150000 -0600" stop="20261230153000 -0600" channel="Quince.cr">
+    <title>Imágenes de Iberoamérica</title>
+  </programme>
+  <programme start="20261230153000 -0600" stop="20261230160000 -0600" channel="Quince.cr">
+    <title>GlobalES</title>
+  </programme>
+  <programme start="20261230160000 -0600" stop="20261230163000 -0600" channel="Quince.cr">
+    <title>Forjadores</title>
+  </programme>
+  <programme start="20261230163000 -0600" stop="20261230170000 -0600" channel="Quince.cr">
+    <title>A la gorra ni quien corra</title>
+  </programme>
+  <programme start="20261230170000 -0600" stop="20261230180000 -0600" channel="Quince.cr">
+    <title>Documental</title>
+  </programme>
+  <programme start="20261230180000 -0600" stop="20261230190000 -0600" channel="Quince.cr">
+    <title>Interferencia</title>
+  </programme>
+  <programme start="20261230190000 -0600" stop="20261230193000 -0600" channel="Quince.cr">
+    <title>DW Noticias</title>
+  </programme>
+  <programme start="20261230193000 -0600" stop="20261230200000 -0600" channel="Quince.cr">
+    <title>NCC: Noticiero Cientifico y Cultural</title>
+  </programme>
+  <programme start="20261230200000 -0600" stop="20261230203000 -0600" channel="Quince.cr">
+    <title>Centinelas de la salud</title>
+  </programme>
+  <programme start="20261230203000 -0600" stop="20261230210000 -0600" channel="Quince.cr">
+    <title>Conciencia</title>
+  </programme>
+  <programme start="20261230210000 -0600" stop="20261230220000 -0600" channel="Quince.cr">
+    <title>Joyas de Guanajuato</title>
+  </programme>
+  <programme start="20261230220000 -0600" stop="20261230230000 -0600" channel="Quince.cr">
+    <title>Documental</title>
+  </programme>
+  <programme start="20261230230000 -0600" stop="20261231000000 -0600" channel="Quince.cr">
     <title>Música Progresiva</title>
   </programme>
 </tv>

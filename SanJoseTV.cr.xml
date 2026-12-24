@@ -3,12 +3,6 @@
   <channel id="SanJoseTV.cr">
     <display-name>San Jose TV</display-name>
   </channel>
-  <programme start="20261223080000 -0600" stop="20261223190000 -0600" channel="SanJoseTV.cr">
-    <title>Radio Revista Vida y Esperanza</title>
-  </programme>
-  <programme start="20261223190000 -0600" stop="20261224000000 -0600" channel="SanJoseTV.cr">
-    <title>Radio Revista Vida y Esperanza</title>
-  </programme>
   <programme start="20261224000000 -0600" stop="20261224040000 -0600" channel="SanJoseTV.cr">
     <title>Música y Prédicas</title>
   </programme>
@@ -108,7 +102,13 @@
   <programme start="20261229080000 -0600" stop="20261229190000 -0600" channel="SanJoseTV.cr">
     <title>Radio Revista Vida y Esperanza</title>
   </programme>
-  <programme start="20261229190000 -0600" stop="20261229200000 -0600" channel="SanJoseTV.cr">
+  <programme start="20261229190000 -0600" stop="20261230080000 -0600" channel="SanJoseTV.cr">
     <title>Jueves,08:00,Radio Revista Vida y Esperanza</title>
+  </programme>
+  <programme start="20261230080000 -0600" stop="20261230190000 -0600" channel="SanJoseTV.cr">
+    <title>Radio Revista Vida y Esperanza</title>
+  </programme>
+  <programme start="20261230190000 -0600" stop="20261230200000 -0600" channel="SanJoseTV.cr">
+    <title>Radio Revista Vida y Esperanza</title>
   </programme>
 </tv>
