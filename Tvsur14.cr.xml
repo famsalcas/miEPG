@@ -3,81 +3,6 @@
   <channel id="Tvsur14.cr">
     <display-name>TV Sur 14</display-name>
   </channel>
-  <programme start="20261225000000 -0600" stop="20261225070000 -0600" channel="Tvsur14.cr">
-    <title>Videos Musicales</title>
-  </programme>
-  <programme start="20261225070000 -0600" stop="20261225073000 -0600" channel="Tvsur14.cr">
-    <title>Santo Rosario</title>
-  </programme>
-  <programme start="20261225073000 -0600" stop="20261225080000 -0600" channel="Tvsur14.cr">
-    <title>Videos Cristianos</title>
-  </programme>
-  <programme start="20261225080000 -0600" stop="20261225090000 -0600" channel="Tvsur14.cr">
-    <title>Infantiles</title>
-  </programme>
-  <programme start="20261225090000 -0600" stop="20261225090500 -0600" channel="Tvsur14.cr">
-    <title>Avance Informativo</title>
-  </programme>
-  <programme start="20261225090500 -0600" stop="20261225100000 -0600" channel="Tvsur14.cr">
-    <title>Complacencias</title>
-  </programme>
-  <programme start="20261225100000 -0600" stop="20261225110000 -0600" channel="Tvsur14.cr">
-    <title>Videos Musicales</title>
-  </programme>
-  <programme start="20261225110000 -0600" stop="20261225110500 -0600" channel="Tvsur14.cr">
-    <title>Avance Informativo</title>
-  </programme>
-  <programme start="20261225110500 -0600" stop="20261225120000 -0600" channel="Tvsur14.cr">
-    <title>Caso Cerrado</title>
-  </programme>
-  <programme start="20261225120000 -0600" stop="20261225123000 -0600" channel="Tvsur14.cr">
-    <title>TV Sur Noticias</title>
-  </programme>
-  <programme start="20261225123000 -0600" stop="20261225133000 -0600" channel="Tvsur14.cr">
-    <title>Caso Cerrado</title>
-  </programme>
-  <programme start="20261225133000 -0600" stop="20261225140000 -0600" channel="Tvsur14.cr">
-    <title>Videos Musicales</title>
-  </programme>
-  <programme start="20261225140000 -0600" stop="20261225140500 -0600" channel="Tvsur14.cr">
-    <title>Avance Informativo</title>
-  </programme>
-  <programme start="20261225140500 -0600" stop="20261225150000 -0600" channel="Tvsur14.cr">
-    <title>Complacencias</title>
-  </programme>
-  <programme start="20261225150000 -0600" stop="20261225155500 -0600" channel="Tvsur14.cr">
-    <title>Videos Musicales</title>
-  </programme>
-  <programme start="20261225155500 -0600" stop="20261225160000 -0600" channel="Tvsur14.cr">
-    <title>Avance Informativo</title>
-  </programme>
-  <programme start="20261225160000 -0600" stop="20261225170000 -0600" channel="Tvsur14.cr">
-    <title>Infantiles</title>
-  </programme>
-  <programme start="20261225170000 -0600" stop="20261225173000 -0600" channel="Tvsur14.cr">
-    <title>Programa</title>
-  </programme>
-  <programme start="20261225173000 -0600" stop="20261225180000 -0600" channel="Tvsur14.cr">
-    <title>Videos Musicales</title>
-  </programme>
-  <programme start="20261225180000 -0600" stop="20261225190000 -0600" channel="Tvsur14.cr">
-    <title>TV Sur Noticias Estelar</title>
-  </programme>
-  <programme start="20261225190000 -0600" stop="20261225193000 -0600" channel="Tvsur14.cr">
-    <title>Documental</title>
-  </programme>
-  <programme start="20261225193000 -0600" stop="20261225200000 -0600" channel="Tvsur14.cr">
-    <title>Economia y Sociedad</title>
-  </programme>
-  <programme start="20261225200000 -0600" stop="20261225210000 -0600" channel="Tvsur14.cr">
-    <title>UNA Mirada</title>
-  </programme>
-  <programme start="20261225210000 -0600" stop="20261225213000 -0600" channel="Tvsur14.cr">
-    <title>TV Sur Noticias Nocturna</title>
-  </programme>
-  <programme start="20261225213000 -0600" stop="20261226000000 -0600" channel="Tvsur14.cr">
-    <title>Videos Musicales</title>
-  </programme>
   <programme start="20261226000000 -0600" stop="20261226070000 -0600" channel="Tvsur14.cr">
     <title>Videos Musicales</title>
   </programme>
@@ -426,7 +351,82 @@
   <programme start="20261231210000 -0600" stop="20261231213000 -0600" channel="Tvsur14.cr">
     <title>TV Sur Noticias Nocturna</title>
   </programme>
-  <programme start="20261231213000 -0600" stop="20261231223000 -0600" channel="Tvsur14.cr">
+  <programme start="20261231213000 -0600" stop="20270101000000 -0600" channel="Tvsur14.cr">
+    <title>Videos Musicales</title>
+  </programme>
+  <programme start="20270101000000 -0600" stop="20270101070000 -0600" channel="Tvsur14.cr">
+    <title>Videos Musicales</title>
+  </programme>
+  <programme start="20270101070000 -0600" stop="20270101073000 -0600" channel="Tvsur14.cr">
+    <title>Santo Rosario</title>
+  </programme>
+  <programme start="20270101073000 -0600" stop="20270101080000 -0600" channel="Tvsur14.cr">
+    <title>Videos Cristianos</title>
+  </programme>
+  <programme start="20270101080000 -0600" stop="20270101090000 -0600" channel="Tvsur14.cr">
+    <title>Infantiles</title>
+  </programme>
+  <programme start="20270101090000 -0600" stop="20270101090500 -0600" channel="Tvsur14.cr">
+    <title>Avance Informativo</title>
+  </programme>
+  <programme start="20270101090500 -0600" stop="20270101100000 -0600" channel="Tvsur14.cr">
+    <title>Complacencias</title>
+  </programme>
+  <programme start="20270101100000 -0600" stop="20270101110000 -0600" channel="Tvsur14.cr">
+    <title>Videos Musicales</title>
+  </programme>
+  <programme start="20270101110000 -0600" stop="20270101110500 -0600" channel="Tvsur14.cr">
+    <title>Avance Informativo</title>
+  </programme>
+  <programme start="20270101110500 -0600" stop="20270101120000 -0600" channel="Tvsur14.cr">
+    <title>Caso Cerrado</title>
+  </programme>
+  <programme start="20270101120000 -0600" stop="20270101123000 -0600" channel="Tvsur14.cr">
+    <title>TV Sur Noticias</title>
+  </programme>
+  <programme start="20270101123000 -0600" stop="20270101133000 -0600" channel="Tvsur14.cr">
+    <title>Caso Cerrado</title>
+  </programme>
+  <programme start="20270101133000 -0600" stop="20270101140000 -0600" channel="Tvsur14.cr">
+    <title>Videos Musicales</title>
+  </programme>
+  <programme start="20270101140000 -0600" stop="20270101140500 -0600" channel="Tvsur14.cr">
+    <title>Avance Informativo</title>
+  </programme>
+  <programme start="20270101140500 -0600" stop="20270101150000 -0600" channel="Tvsur14.cr">
+    <title>Complacencias</title>
+  </programme>
+  <programme start="20270101150000 -0600" stop="20270101155500 -0600" channel="Tvsur14.cr">
+    <title>Videos Musicales</title>
+  </programme>
+  <programme start="20270101155500 -0600" stop="20270101160000 -0600" channel="Tvsur14.cr">
+    <title>Avance Informativo</title>
+  </programme>
+  <programme start="20270101160000 -0600" stop="20270101170000 -0600" channel="Tvsur14.cr">
+    <title>Infantiles</title>
+  </programme>
+  <programme start="20270101170000 -0600" stop="20270101173000 -0600" channel="Tvsur14.cr">
+    <title>Programa</title>
+  </programme>
+  <programme start="20270101173000 -0600" stop="20270101180000 -0600" channel="Tvsur14.cr">
+    <title>Videos Musicales</title>
+  </programme>
+  <programme start="20270101180000 -0600" stop="20270101190000 -0600" channel="Tvsur14.cr">
+    <title>TV Sur Noticias Estelar</title>
+  </programme>
+  <programme start="20270101190000 -0600" stop="20270101193000 -0600" channel="Tvsur14.cr">
+    <title>Documental</title>
+  </programme>
+  <programme start="20270101193000 -0600" stop="20270101200000 -0600" channel="Tvsur14.cr">
+    <title>Economia y Sociedad</title>
+  </programme>
+  <programme start="20270101200000 -0600" stop="20270101210000 -0600" channel="Tvsur14.cr">
+    <title>UNA Mirada</title>
+  </programme>
+  <programme start="20270101210000 -0600" stop="20270101213000 -0600" channel="Tvsur14.cr">
+    <title>TV Sur Noticias Nocturna</title>
+  </programme>
+  <programme start="20270101213000 -0600" stop="20270101223000 -0600" channel="Tvsur14.cr">
     <title>Videos Musicales</title>
   </programme>
 </tv>

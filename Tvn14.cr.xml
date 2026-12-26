@@ -3,78 +3,6 @@
   <channel id="Tvn14.cr">
     <display-name>TV Norte 14</display-name>
   </channel>
-  <programme start="20261225000000 -0600" stop="20261225060000 -0600" channel="Tvn14.cr">
-    <title>VIdeos Musicales</title>
-  </programme>
-  <programme start="20261225060000 -0600" stop="20261225070000 -0600" channel="Tvn14.cr">
-    <title>TVN Noticias Rep</title>
-  </programme>
-  <programme start="20261225070000 -0600" stop="20261225073000 -0600" channel="Tvn14.cr">
-    <title>Zambú – ZTV Rep</title>
-  </programme>
-  <programme start="20261225073000 -0600" stop="20261225080000 -0600" channel="Tvn14.cr">
-    <title>1,2 A MOVERSE REP</title>
-  </programme>
-  <programme start="20261225080000 -0600" stop="20261225090000 -0600" channel="Tvn14.cr">
-    <title>Programa</title>
-  </programme>
-  <programme start="20261225090000 -0600" stop="20261225093000 -0600" channel="Tvn14.cr">
-    <title>Vision Futuro – DW Rep</title>
-  </programme>
-  <programme start="20261225093000 -0600" stop="20261225100000 -0600" channel="Tvn14.cr">
-    <title>Enlaces – Enlaces</title>
-  </programme>
-  <programme start="20261225100000 -0600" stop="20261225103000 -0600" channel="Tvn14.cr">
-    <title>Recintos de Fe – Rtal Rep</title>
-  </programme>
-  <programme start="20261225103000 -0600" stop="20261225113000 -0600" channel="Tvn14.cr">
-    <title>Santa Misa</title>
-  </programme>
-  <programme start="20261225113000 -0600" stop="20261225120000 -0600" channel="Tvn14.cr">
-    <title>Generación X – RTAL</title>
-  </programme>
-  <programme start="20261225120000 -0600" stop="20261225130000 -0600" channel="Tvn14.cr">
-    <title>TVN Noticias</title>
-  </programme>
-  <programme start="20261225130000 -0600" stop="20261225140000 -0600" channel="Tvn14.cr">
-    <title>Con sello de oro- SINART Rep</title>
-  </programme>
-  <programme start="20261225140000 -0600" stop="20261225143000 -0600" channel="Tvn14.cr">
-    <title>Franja Infantil Panda Chino</title>
-  </programme>
-  <programme start="20261225143000 -0600" stop="20261225150000 -0600" channel="Tvn14.cr">
-    <title>Franja Infantil Los Cuentos de Cheski</title>
-  </programme>
-  <programme start="20261225150000 -0600" stop="20261225153000 -0600" channel="Tvn14.cr">
-    <title>SINART – Aprendo en casa Primaria</title>
-  </programme>
-  <programme start="20261225153000 -0600" stop="20261225160000 -0600" channel="Tvn14.cr">
-    <title>Bilingual Explorers</title>
-  </programme>
-  <programme start="20261225160000 -0600" stop="20261225170000 -0600" channel="Tvn14.cr">
-    <title>Programa</title>
-  </programme>
-  <programme start="20261225170000 -0600" stop="20261225180000 -0600" channel="Tvn14.cr">
-    <title>Programa</title>
-  </programme>
-  <programme start="20261225180000 -0600" stop="20261225190000 -0600" channel="Tvn14.cr">
-    <title>TVN Noticias</title>
-  </programme>
-  <programme start="20261225190000 -0600" stop="20261225200000 -0600" channel="Tvn14.cr">
-    <title>Lo que suena</title>
-  </programme>
-  <programme start="20261225200000 -0600" stop="20261225203000 -0600" channel="Tvn14.cr">
-    <title>El Andariego + Visión Deportiva</title>
-  </programme>
-  <programme start="20261225203000 -0600" stop="20261225223000 -0600" channel="Tvn14.cr">
-    <title>Clásicos y más</title>
-  </programme>
-  <programme start="20261225223000 -0600" stop="20261225230000 -0600" channel="Tvn14.cr">
-    <title>Enlaces – DW Rep</title>
-  </programme>
-  <programme start="20261225230000 -0600" stop="20261226000000 -0600" channel="Tvn14.cr">
-    <title>TVN Noticias (Repetición)</title>
-  </programme>
   <programme start="20261226000000 -0600" stop="20261226050000 -0600" channel="Tvn14.cr">
     <title>Videos Musicales</title>
   </programme>
@@ -490,6 +418,78 @@
     <title>Palomitas Mixtas-Rep</title>
   </programme>
   <programme start="20261231230000 -0600" stop="20270101000000 -0600" channel="Tvn14.cr">
+    <title>TVN Noticias (Repetición)</title>
+  </programme>
+  <programme start="20270101000000 -0600" stop="20270101060000 -0600" channel="Tvn14.cr">
+    <title>VIdeos Musicales</title>
+  </programme>
+  <programme start="20270101060000 -0600" stop="20270101070000 -0600" channel="Tvn14.cr">
+    <title>TVN Noticias Rep</title>
+  </programme>
+  <programme start="20270101070000 -0600" stop="20270101073000 -0600" channel="Tvn14.cr">
+    <title>Zambú – ZTV Rep</title>
+  </programme>
+  <programme start="20270101073000 -0600" stop="20270101080000 -0600" channel="Tvn14.cr">
+    <title>1,2 A MOVERSE REP</title>
+  </programme>
+  <programme start="20270101080000 -0600" stop="20270101090000 -0600" channel="Tvn14.cr">
+    <title>Programa</title>
+  </programme>
+  <programme start="20270101090000 -0600" stop="20270101093000 -0600" channel="Tvn14.cr">
+    <title>Vision Futuro – DW Rep</title>
+  </programme>
+  <programme start="20270101093000 -0600" stop="20270101100000 -0600" channel="Tvn14.cr">
+    <title>Enlaces – Enlaces</title>
+  </programme>
+  <programme start="20270101100000 -0600" stop="20270101103000 -0600" channel="Tvn14.cr">
+    <title>Recintos de Fe – Rtal Rep</title>
+  </programme>
+  <programme start="20270101103000 -0600" stop="20270101113000 -0600" channel="Tvn14.cr">
+    <title>Santa Misa</title>
+  </programme>
+  <programme start="20270101113000 -0600" stop="20270101120000 -0600" channel="Tvn14.cr">
+    <title>Generación X – RTAL</title>
+  </programme>
+  <programme start="20270101120000 -0600" stop="20270101130000 -0600" channel="Tvn14.cr">
+    <title>TVN Noticias</title>
+  </programme>
+  <programme start="20270101130000 -0600" stop="20270101140000 -0600" channel="Tvn14.cr">
+    <title>Con sello de oro- SINART Rep</title>
+  </programme>
+  <programme start="20270101140000 -0600" stop="20270101143000 -0600" channel="Tvn14.cr">
+    <title>Franja Infantil Panda Chino</title>
+  </programme>
+  <programme start="20270101143000 -0600" stop="20270101150000 -0600" channel="Tvn14.cr">
+    <title>Franja Infantil Los Cuentos de Cheski</title>
+  </programme>
+  <programme start="20270101150000 -0600" stop="20270101153000 -0600" channel="Tvn14.cr">
+    <title>SINART – Aprendo en casa Primaria</title>
+  </programme>
+  <programme start="20270101153000 -0600" stop="20270101160000 -0600" channel="Tvn14.cr">
+    <title>Bilingual Explorers</title>
+  </programme>
+  <programme start="20270101160000 -0600" stop="20270101170000 -0600" channel="Tvn14.cr">
+    <title>Programa</title>
+  </programme>
+  <programme start="20270101170000 -0600" stop="20270101180000 -0600" channel="Tvn14.cr">
+    <title>Programa</title>
+  </programme>
+  <programme start="20270101180000 -0600" stop="20270101190000 -0600" channel="Tvn14.cr">
+    <title>TVN Noticias</title>
+  </programme>
+  <programme start="20270101190000 -0600" stop="20270101200000 -0600" channel="Tvn14.cr">
+    <title>Lo que suena</title>
+  </programme>
+  <programme start="20270101200000 -0600" stop="20270101203000 -0600" channel="Tvn14.cr">
+    <title>El Andariego + Visión Deportiva</title>
+  </programme>
+  <programme start="20270101203000 -0600" stop="20270101223000 -0600" channel="Tvn14.cr">
+    <title>Clásicos y más</title>
+  </programme>
+  <programme start="20270101223000 -0600" stop="20270101230000 -0600" channel="Tvn14.cr">
+    <title>Enlaces – DW Rep</title>
+  </programme>
+  <programme start="20270101230000 -0600" stop="20270102000000 -0600" channel="Tvn14.cr">
     <title>TVN Noticias (Repetición)</title>
   </programme>
 </tv>
