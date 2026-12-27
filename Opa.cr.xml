@@ -3,39 +3,6 @@
   <channel id="Opa.cr">
     <display-name>Opa Canal 36</display-name>
   </channel>
-  <programme start="20261226003000 -0600" stop="20261226020000 -0600" channel="Opa.cr">
-    <title>El Octavo Mandamiento</title>
-  </programme>
-  <programme start="20261226020000 -0600" stop="20261226100000 -0600" channel="Opa.cr">
-    <title>Central Ahora</title>
-  </programme>
-  <programme start="20261226100000 -0600" stop="20261226110000 -0600" channel="Opa.cr">
-    <title>Equilibrio con Yaxún</title>
-  </programme>
-  <programme start="20261226110000 -0600" stop="20261226140000 -0600" channel="Opa.cr">
-    <title>Podcast Nereo Gabriel</title>
-  </programme>
-  <programme start="20261226140000 -0600" stop="20261226150000 -0600" channel="Opa.cr">
-    <title>Podcast Nereo Gabriel</title>
-  </programme>
-  <programme start="20261226150000 -0600" stop="20261226160000 -0600" channel="Opa.cr">
-    <title>Testigo Directo</title>
-  </programme>
-  <programme start="20261226160000 -0600" stop="20261226180000 -0600" channel="Opa.cr">
-    <title>A doble nudo</title>
-  </programme>
-  <programme start="20261226180000 -0600" stop="20261226200000 -0600" channel="Opa.cr">
-    <title>Está Pasando</title>
-  </programme>
-  <programme start="20261226200000 -0600" stop="20261226220000 -0600" channel="Opa.cr">
-    <title>Alma de mujer</title>
-  </programme>
-  <programme start="20261226220000 -0600" stop="20261226230000 -0600" channel="Opa.cr">
-    <title>Testigo Directo</title>
-  </programme>
-  <programme start="20261226230000 -0600" stop="20261227000000 -0600" channel="Opa.cr">
-    <title>Charlas</title>
-  </programme>
   <programme start="20261227000000 -0600" stop="20261227010000 -0600" channel="Opa.cr">
     <title>Charlas</title>
   </programme>
@@ -323,5 +290,38 @@
   </programme>
   <programme start="20270101233000 -0600" stop="20270102003000 -0600" channel="Opa.cr">
     <title>Testigo Directo</title>
+  </programme>
+  <programme start="20270102003000 -0600" stop="20270102020000 -0600" channel="Opa.cr">
+    <title>El Octavo Mandamiento</title>
+  </programme>
+  <programme start="20270102020000 -0600" stop="20270102100000 -0600" channel="Opa.cr">
+    <title>Central Ahora</title>
+  </programme>
+  <programme start="20270102100000 -0600" stop="20270102110000 -0600" channel="Opa.cr">
+    <title>Equilibrio con Yaxún</title>
+  </programme>
+  <programme start="20270102110000 -0600" stop="20270102140000 -0600" channel="Opa.cr">
+    <title>Podcast Nereo Gabriel</title>
+  </programme>
+  <programme start="20270102140000 -0600" stop="20270102150000 -0600" channel="Opa.cr">
+    <title>Podcast Nereo Gabriel</title>
+  </programme>
+  <programme start="20270102150000 -0600" stop="20270102160000 -0600" channel="Opa.cr">
+    <title>Testigo Directo</title>
+  </programme>
+  <programme start="20270102160000 -0600" stop="20270102180000 -0600" channel="Opa.cr">
+    <title>A doble nudo</title>
+  </programme>
+  <programme start="20270102180000 -0600" stop="20270102200000 -0600" channel="Opa.cr">
+    <title>Está Pasando</title>
+  </programme>
+  <programme start="20270102200000 -0600" stop="20270102220000 -0600" channel="Opa.cr">
+    <title>Alma de mujer</title>
+  </programme>
+  <programme start="20270102220000 -0600" stop="20270102230000 -0600" channel="Opa.cr">
+    <title>Testigo Directo</title>
+  </programme>
+  <programme start="20270102230000 -0600" stop="20270103000000 -0600" channel="Opa.cr">
+    <title>Charlas</title>
   </programme>
 </tv>

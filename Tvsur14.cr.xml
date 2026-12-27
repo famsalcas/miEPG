@@ -3,36 +3,6 @@
   <channel id="Tvsur14.cr">
     <display-name>TV Sur 14</display-name>
   </channel>
-  <programme start="20261226000000 -0600" stop="20261226070000 -0600" channel="Tvsur14.cr">
-    <title>Videos Musicales</title>
-  </programme>
-  <programme start="20261226070000 -0600" stop="20261226073000 -0600" channel="Tvsur14.cr">
-    <title>Santo Rosario</title>
-  </programme>
-  <programme start="20261226073000 -0600" stop="20261226080000 -0600" channel="Tvsur14.cr">
-    <title>Videos Cristianos</title>
-  </programme>
-  <programme start="20261226080000 -0600" stop="20261226093000 -0600" channel="Tvsur14.cr">
-    <title>Infantiles</title>
-  </programme>
-  <programme start="20261226093000 -0600" stop="20261226100000 -0600" channel="Tvsur14.cr">
-    <title>Nexos</title>
-  </programme>
-  <programme start="20261226100000 -0600" stop="20261226123000 -0600" channel="Tvsur14.cr">
-    <title>Videos Musicales</title>
-  </programme>
-  <programme start="20261226123000 -0600" stop="20261226150000 -0600" channel="Tvsur14.cr">
-    <title>Videos Musicales</title>
-  </programme>
-  <programme start="20261226150000 -0600" stop="20261226160000 -0600" channel="Tvsur14.cr">
-    <title>Infantiles</title>
-  </programme>
-  <programme start="20261226160000 -0600" stop="20261226210000 -0600" channel="Tvsur14.cr">
-    <title>Videos Musicales</title>
-  </programme>
-  <programme start="20261226210000 -0600" stop="20261227000000 -0600" channel="Tvsur14.cr">
-    <title>Videos Musicales</title>
-  </programme>
   <programme start="20261227000000 -0600" stop="20261227070000 -0600" channel="Tvsur14.cr">
     <title>Videos Musicales</title>
   </programme>
@@ -426,7 +396,37 @@
   <programme start="20270101210000 -0600" stop="20270101213000 -0600" channel="Tvsur14.cr">
     <title>TV Sur Noticias Nocturna</title>
   </programme>
-  <programme start="20270101213000 -0600" stop="20270101223000 -0600" channel="Tvsur14.cr">
+  <programme start="20270101213000 -0600" stop="20270102000000 -0600" channel="Tvsur14.cr">
+    <title>Videos Musicales</title>
+  </programme>
+  <programme start="20270102000000 -0600" stop="20270102070000 -0600" channel="Tvsur14.cr">
+    <title>Videos Musicales</title>
+  </programme>
+  <programme start="20270102070000 -0600" stop="20270102073000 -0600" channel="Tvsur14.cr">
+    <title>Santo Rosario</title>
+  </programme>
+  <programme start="20270102073000 -0600" stop="20270102080000 -0600" channel="Tvsur14.cr">
+    <title>Videos Cristianos</title>
+  </programme>
+  <programme start="20270102080000 -0600" stop="20270102093000 -0600" channel="Tvsur14.cr">
+    <title>Infantiles</title>
+  </programme>
+  <programme start="20270102093000 -0600" stop="20270102100000 -0600" channel="Tvsur14.cr">
+    <title>Nexos</title>
+  </programme>
+  <programme start="20270102100000 -0600" stop="20270102123000 -0600" channel="Tvsur14.cr">
+    <title>Videos Musicales</title>
+  </programme>
+  <programme start="20270102123000 -0600" stop="20270102150000 -0600" channel="Tvsur14.cr">
+    <title>Videos Musicales</title>
+  </programme>
+  <programme start="20270102150000 -0600" stop="20270102160000 -0600" channel="Tvsur14.cr">
+    <title>Infantiles</title>
+  </programme>
+  <programme start="20270102160000 -0600" stop="20270102210000 -0600" channel="Tvsur14.cr">
+    <title>Videos Musicales</title>
+  </programme>
+  <programme start="20270102210000 -0600" stop="20270102220000 -0600" channel="Tvsur14.cr">
     <title>Videos Musicales</title>
   </programme>
 </tv>
