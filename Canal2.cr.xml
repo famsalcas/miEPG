@@ -3,30 +3,6 @@
   <channel id="Canal2.cr">
     <display-name>Canal 2 (Costa Rica)</display-name>
   </channel>
-  <programme start="20261227000000 -0600" stop="20261227040000 -0600" channel="Canal2.cr">
-    <title>Playlist</title>
-  </programme>
-  <programme start="20261227040000 -0600" stop="20261227070000 -0600" channel="Canal2.cr">
-    <title>Playlist</title>
-  </programme>
-  <programme start="20261227070000 -0600" stop="20261227100000 -0600" channel="Canal2.cr">
-    <title>Playlist</title>
-  </programme>
-  <programme start="20261227100000 -0600" stop="20261227120000 -0600" channel="Canal2.cr">
-    <title>Best TV</title>
-  </programme>
-  <programme start="20261227120000 -0600" stop="20261227150000 -0600" channel="Canal2.cr">
-    <title>Playlist</title>
-  </programme>
-  <programme start="20261227150000 -0600" stop="20261227190000 -0600" channel="Canal2.cr">
-    <title>Zeta TV</title>
-  </programme>
-  <programme start="20261227190000 -0600" stop="20261227200000 -0600" channel="Canal2.cr">
-    <title>Momentos Reloj TV</title>
-  </programme>
-  <programme start="20261227200000 -0600" stop="20261228000000 -0600" channel="Canal2.cr">
-    <title>Playlist</title>
-  </programme>
   <programme start="20261228000000 -0600" stop="20261228040000 -0600" channel="Canal2.cr">
     <title>Playlist</title>
   </programme>
@@ -252,7 +228,31 @@
   <programme start="20270102190000 -0600" stop="20270102220000 -0600" channel="Canal2.cr">
     <title>Playlist</title>
   </programme>
-  <programme start="20270102220000 -0600" stop="20270102230000 -0600" channel="Canal2.cr">
+  <programme start="20270102220000 -0600" stop="20270103000000 -0600" channel="Canal2.cr">
     <title>Best TV</title>
+  </programme>
+  <programme start="20270103000000 -0600" stop="20270103040000 -0600" channel="Canal2.cr">
+    <title>Playlist</title>
+  </programme>
+  <programme start="20270103040000 -0600" stop="20270103070000 -0600" channel="Canal2.cr">
+    <title>Playlist</title>
+  </programme>
+  <programme start="20270103070000 -0600" stop="20270103100000 -0600" channel="Canal2.cr">
+    <title>Playlist</title>
+  </programme>
+  <programme start="20270103100000 -0600" stop="20270103120000 -0600" channel="Canal2.cr">
+    <title>Best TV</title>
+  </programme>
+  <programme start="20270103120000 -0600" stop="20270103150000 -0600" channel="Canal2.cr">
+    <title>Playlist</title>
+  </programme>
+  <programme start="20270103150000 -0600" stop="20270103190000 -0600" channel="Canal2.cr">
+    <title>Zeta TV</title>
+  </programme>
+  <programme start="20270103190000 -0600" stop="20270103200000 -0600" channel="Canal2.cr">
+    <title>Momentos Reloj TV</title>
+  </programme>
+  <programme start="20270103200000 -0600" stop="20270103210000 -0600" channel="Canal2.cr">
+    <title>Playlist</title>
   </programme>
 </tv>
