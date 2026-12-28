@@ -596,7 +596,7 @@ ABCNewsLive.us@SD,ABC News Live,https://upload.wikimedia.org/wikipedia/commons/t
 691cf0410a78a9ce61ad2121,America&apos;s Funniest Home Videos,
 68757c45759366af05b3b199,America&apos;s Next Top Model,
 AmericasTestKitchen.us@SD,America&apos;s Test Kitchen,https://i.imgur.com/prMkTsZ.png
-AmericasVoiceNews.us@SD,America&apos;s Voice News,https://i.imgur.com/C4w0eYC.png
+RealAmericasVoice.us@SD,America&apos;s Voice News,https://i.imgur.com/C4w0eYC.png
 65492fc7056b9700088560b5,American Crimes,
 6887a8fd8e92b5e0a7244e88,Ancient Aliens,
 66c638726838ee00085ac20d,Andromeda,
@@ -1056,7 +1056,7 @@ SmithsonianChannel.us@East,Smithsonian,https://upload.wikimedia.org/wikipedia/co
 Fox.us@East,FOX,https://static.wikia.nocookie.net/tvstations/images/8/8e/KBSIO6.png
 NationalGeographic.us@East,National Geographic,https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Natgeologo.svg/960px-Natgeologo.svg.png
 MotorTrend.us@SD,Motor Trend Network,https://i.imgur.com/hKDccCL.png
-HBO2.us@East,HBO 2,https://upload.wikimedia.org/wikipedia/commons/thumb/3/30/HBO_2_%282014%29.svg/960px-HBO_2_%282014%29.svg.png
+HBOHits.us@East,HBO Hits,https://static.hbo.com/2025-09/HBO_Hits_Plex_Logo_bw.svg
 OutdoorChannel.us@SD,Outdoor,https://i.imgur.com/Kh4MWaY.png
 StarzComedy.us@East,STARZ Comedy,https://i.imgur.com/JpKvjZe.png
 UniversalKids.us@East,Universal Kids (Off-Air),https://upload.wikimedia.org/wikipedia/commons/thumb/3/39/Universal_Kids_2019_Logo.svg/960px-Universal_Kids_2019_Logo.svg.png
@@ -1076,7 +1076,7 @@ CSPAN.us@SD,C-SPAN,https://upload.wikimedia.org/wikipedia/commons/thumb/f/f7/C-S
 NickJr.us@East,Nick Jr.,https://i.imgur.com/KT4tdQs.png
 History.us@East,History,https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/History_%282021%29.svg/500px-History_%282021%29.svg.png
 StarzEncoreWesterns.us@East,STARZ ENCORE Westerns,https://i.imgur.com/Eo6yLpN.png
-HBOSignature.us@East,HBO Signature,https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/HBO_Signature_%282014%29.svg/960px-HBO_Signature_%282014%29.svg.png
+HBODrama.us@East,HBO Drama,https://static.hbo.com/2025-09/HBO_Drama_Plex_Logo_bw.svg
 StarzCinema.us@East,STARZ Cinema,https://i.imgur.com/ghzzKoT.png
 FoxSports1.us@HD,FOX Sports 1,https://i.imgur.com/O9BapV9.png
 SECNetwork.us@SD,SEC Network,https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/SEC_Network_logo.svg/960px-SEC_Network_logo.svg.png
@@ -1085,7 +1085,7 @@ NHLNetwork.us@SD,NHL Network,https://i.imgur.com/UNZ8bef.png
 DisneyJunior.us@East,Disney Junior,https://upload.wikimedia.org/wikipedia/commons/e/e3/2024_Disney_Jr._Logo.svg
 LifetimeMovies.us@East,LMN,https://i.imgur.com/BWmqYTO.png
 Cinemax.us@East,Cinemax,https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Cinemax_2016.svg/960px-Cinemax_2016.svg.png
-HBOZone.us@East,HBO Zone,https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/HBO_Zone_%282014%29.svg/960px-HBO_Zone_%282014%29.svg.png
+HBOMovies.us@East,HBO Movies,https://static.hbo.com/2025-09/HBO_Movies_Plex_Logo_bw.svg
 NBC.us@East,NBC National,https://i.imgur.com/B1qVjQN.png
 HallmarkFamily.us@SD,Hallmark Family,https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/Hallmark_Family_2024.svg/960px-Hallmark_Family_2024.svg.png
 Ovation.us@SD,Ovation,https://i.imgur.com/A3o9gvc.png
