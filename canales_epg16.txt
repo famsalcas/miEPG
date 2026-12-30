@@ -1,4 +1,5 @@
 # Fuente: https://github.com/matthuisman/i.mjh.nz/raw/master/SamsungTVPlus/all.xml.gz
+AE2800002JG,المشهد,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/AE2800002JG_20261006T033632SQUARE.png&amp;h=250
 AE2200003UU,سولد أوت,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/AE2200003UU_20260505T035224SQUARE.png&amp;h=250
 AE160000605,أكشن,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/AE160000605_20261006T033628SQUARE.png&amp;h=250
 AE1300001FP,Top Gear,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/AE1300001FP_20241015T040427SQUARE.png&amp;h=250
@@ -16,6 +17,7 @@ AE2900001ND,Tennis+,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=h
 AE3100001NK,INTER 24/7,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/AE3100001NK_20251202T002439SQUARE.png&amp;h=250
 AE29000043H,WedoTV Sports,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/AE29000043H_20260324T035527SQUARE.png&amp;h=250
 AE9000010B,Barça 24H,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/AE9000010B_20261102T071106SQUARE.png&amp;h=250
+AE1700010HD,Manchester City,https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/10/AE1700010HD_20261208T055648.png
 AE170000929,Lovin Dubai,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/AE170000929_20260915T034646SQUARE.png&amp;h=250
 AE290000253,WedoTV Big Stories,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/AE290000253_20260310T031146SQUARE.png&amp;h=250
 AE2900003MS,WedoTV Cars,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/AE2900003MS_20260915T034654SQUARE.png&amp;h=250
@@ -25,6 +27,7 @@ AE2300001D0,Al Jazeera,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?ur
 AE4000001OO,Bloomberg TV+,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/AE4000001OO_20260120T031141SQUARE.png&amp;h=250
 AE140000138,CNN Headlines International,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/AE140000138_20260929T035410SQUARE.png&amp;h=250
 AE3000012YZ,NewsWorld,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/AE3000012YZ_20260721T034549SQUARE.png&amp;h=250
+AE28000031R,الشرق للأخبار,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/AE28000031R_20260915T034700SQUARE.png&amp;h=250
 AE2800004K1,CNBC Arabia,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/AE2800004K1_20260915T034640SQUARE.png&amp;h=250
 AE300004P1,Euronews,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/AE300004P1_20261006T033621SQUARE.png&amp;h=250
 AE600003M5,ألوان Z,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/AE600003M5_20250812T090920SQUARE.png&amp;h=250
@@ -49,7 +52,6 @@ AE3000018KG,That's 80s,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?ur
 AE3000015BW,That's 90s00s,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/AE3000015BW_20261110T044551SQUARE.png&amp;h=250
 AE300001716,Trace UK,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/AE300001716_20260317T034045SQUARE.png&amp;h=250
 AE4400001JX,Metal.Rocks,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/AE4400001JX_20260609T041511SQUARE.png&amp;h=250
-AE1700010HD,Manchester City,
 ATBD3700001EH,X-MAS Mix,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ATBD3700001EH_20261110T042655SQUARE.png&amp;h=250
 AT4800002G5,Hudson &amp; Rex,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/AT4800002G5_20261110T042631SQUARE.png&amp;h=250
 AT300009BI,Alarm für Cobra 11 / Balko,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/AT300009BI_20261110T042618SQUARE.png&amp;h=250
@@ -312,8 +314,10 @@ AU4000013MH,Challenge Accepted,https://tvpdotcomdynamiclogopus.samsungcloud.tv/r
 AU4000008CE,The Try Guys,https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/AU4000008CE_20260812T040307SQUARE.png&amp;h=250
 AU4000007YP,Brave Wilderness,https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/AU4000007YP_20260812T040535SQUARE.png&amp;h=250
 AUBA3900021BP,Choppertown,https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/AUBA3900021BP_20260812T042851SQUARE.png&amp;h=250
+AU3400006W1,COPS Reloaded,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/AU3400006W1_20261201T051923.png
 AUBA35000057Y,IRONBOAR,https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/AUBA35000057Y_20260812T043016SQUARE.png&amp;h=250
 AUBA35000069G,INTROUBLE,https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/AUBA35000069G_20260812T043020SQUARE.png&amp;h=250
+AU3400009UY,Jail,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/AU3400009UY_20261201T051934.png
 AU2300006P6,Ghost,https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/AU2300006P6_20260812T040830SQUARE.png&amp;h=250
 AUBC41000012Y,Haunt TV,https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/AUBC41000012Y_20260812T043514SQUARE.png&amp;h=250
 AU900002BU,Ghost Hunters,https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/AU900002BU_20260812T040837SQUARE.png&amp;h=250
@@ -448,10 +452,8 @@ AU14000112J,Beach Bonfire Vibes,https://tvpdotcomdynamiclogopus.samsungcloud.tv/
 AU1400012HO,Ocean Vibes,https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/AU1400012HO_20260812T041020SQUARE.png&amp;h=250
 AU120002106,Hanukkah Vibes,https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/AU120002106_20260908T033438SQUARE.png&amp;h=250
 AUBD4500003AY,Fireplace Vibes,https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/AUBD4500003AY_20260812T043449SQUARE.png&amp;h=250
+AU3900001N3,Christmas Vibes,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/AU3900001N3_20261201T051929.png
 AU3900002KD,Holiday Fireplace Vibes,https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/AU3900002KD_20261110T043121SQUARE.png&amp;h=250
-AU3900001N3,Christmas Vibes,
-AU3400006W1,COPS Reloaded,
-AU3400009UY,Jail,
 BE500001CR,BFM TV,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/BE500001CR_20251209T004039SQUARE.png&amp;h=250
 BE2700001TQ,Top Gear,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/BE2700001TQ_20241106T133925SQUARE.png&amp;h=250
 BEBD390000190,Plus belle la vie,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/BEBD390000190_20250415T020833SQUARE.png&amp;h=250
@@ -461,7 +463,9 @@ BEBD1800005DM,Comedy Station,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/res
 BEBD5100002V4,Destination Nature,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/BEBD5100002V4_20250114T115543SQUARE.png&amp;h=250
 BE4000001H2,RMC Life,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/BE4000001H2_20251202T002451SQUARE.png&amp;h=250
 BE500002SV,RMC Story,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/BE500002SV_20251209T004043SQUARE.png&amp;h=250
+BE4400001KD,Keeping Up With...,https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/10/BE4400001KD_20261215T040740.png
 BE3100003SB,Les Anges,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/BE3100003SB_20251125T100551SQUARE.png&amp;h=250
+BE4200001AS,Antiques Roadshow,https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/10/BE4200001AS_20261201T052225.png
 BE3100004BM,Qui veut gagner des millions,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/BE3100004BM_20251125T100554SQUARE.png&amp;h=250
 BE3100005TX,Y’a que la vérité qui compte,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/BE3100005TX_20251028T011144SQUARE.png&amp;h=250
 BE31000108Z,Conan O'Brien TV,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/BE31000108Z_20250826T004818SQUARE.png&amp;h=250
@@ -476,8 +480,11 @@ BE28000025A,BBC Lifestyle,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize
 BE1100002KC,Quantum Makers,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/BE1100002KC_20260707T045522SQUARE.png&amp;h=250
 BE4000003DA,Confessions Intimes,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/BE4000003DA_20261020T053421SQUARE.png&amp;h=250
 BE21000016Q,BBC Drama,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/BE21000016Q_20251111T013707SQUARE.png&amp;h=250
+BE180000354,Real Emergency,https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/10/BE180000354_20261208T055933.png
+BE4200002T3,Doctor Who,https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/10/BE4200002T3_20261201T052241.png
 BE300000893,Les filles d’à côté,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/BE300000893_20250909T014548SQUARE.png&amp;h=250
 BE300000764,Génération Sitcoms,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/BE300000764_20251013T053244SQUARE.png&amp;h=250
+BE3800002W5,Eastenders,https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/10/BE3800002W5_20261201T052249.png
 BE3300001LR,Faites entrer l'accusé,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/BE3300001LR_20250114T115619SQUARE.png&amp;h=250
 BE3100007VI,Homicide,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/BE3100007VI_20251028T011141SQUARE.png&amp;h=250
 BE2000008Z7,Ice Pilots,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/BE2000008Z7_20260721T034839SQUARE.png&amp;h=250
@@ -509,6 +516,7 @@ BE3000001M0,Tennis TV,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url
 BE200002QI,Red Bull TV,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/BE200002QI_20250114T115634SQUARE.png&amp;h=250
 BE3000010AO,After Foot TV,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/BE3000010AO_20260210T035602SQUARE.png&amp;h=250
 BE11000014B,Barça 24H,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/BE11000014B_20261102T065812SQUARE.png&amp;h=250
+BE1700001GS,Manchester City,https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/10/BE1700001GS_20261208T055925.png
 BE3800008PZ,Real Madrid TV,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/BE3800008PZ_20261013T052645SQUARE.png&amp;h=250
 BE310000291,INTER 24/7,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/BE310000291_20251202T002447SQUARE.png&amp;h=250
 BEBD32000014N,MAVTV Motorsports Network,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/BEBD32000014N_20250114T115626SQUARE.png&amp;h=250
@@ -519,6 +527,8 @@ BE2500001VD,Cool Summer Channel,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/
 BE12000013X,Metal.Rocks,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/BE12000013X_20260609T041947SQUARE.png&amp;h=250
 BE700005FJ,ELEVN,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/BE700005FJ_20260707T052802SQUARE.png&amp;h=250
 BEBB7000096R,Qwest TV,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/BEBB7000096R_20250114T115511SQUARE.png&amp;h=250
+BE4100005XD,Holiday Fireplace Vibes,https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/10/BE4100005XD_20261201T052257.png
+BE4100004GO,Christmas Vibes,https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/10/BE4100004GO_20261201T052233.png
 BE2000010TE,Cozy Vibes,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/BE2000010TE_20260609T041925SQUARE.png&amp;h=250
 BE2000014WK,Storm Vibes,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/BE2000014WK_20260609T042023SQUARE.png&amp;h=250
 BE2000013D9,Rainy Day Vibes,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/BE2000013D9_20260609T042002SQUARE.png&amp;h=250
@@ -545,14 +555,6 @@ BE3000009SE,Scream'IN,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url
 BE3000012WG,Dragon TV,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/BE3000012WG_20261013T052629SQUARE.png&amp;h=250
 BE3800003YW,Monstres et Créatures TV,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/BE3800003YW_20261020T053427SQUARE.png&amp;h=250
 BE2900002TE,Shark TV,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/BE2900002TE_20260901T053123SQUARE.png&amp;h=250
-BE4200001AS,Antiques Roadshow,
-BE4100004GO,Christmas Vibes,
-BE4200002T3,Doctor Who,
-BE3800002W5,Eastenders,
-BE4100005XD,Holiday Fireplace Vibes,
-BE4400001KD,Keeping Up With...,
-BE1700001GS,Manchester City,
-BE180000354,Real Emergency,
 BR3800004JP,Cine Pipoca de Natal,https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/BR3800004JP_20261102T074336SQUARE.png&amp;h=250
 BR3100001V1,Todo Mundo Odeia o Chris,https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/BR3100001V1_20261117T051842SQUARE.png&amp;h=250
 BR800001V6,Breaking Bad,https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/BR800001V6_20261117T051806SQUARE.png&amp;h=250
@@ -587,6 +589,7 @@ BR28000026I,Amor de Aluguel by Noverama TV,https://tvpdotcomdynamiclogopus.samsu
 BRBC300002QR,Wedotv Amor Pele Selvagem,https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/BRBC300002QR_20260128T005549SQUARE.png&amp;h=250
 BRBB4100006E9,Novelíssima,https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/BRBB4100006E9_20260128T005810SQUARE.png&amp;h=250
 BRBC2200001A2,MasterChef Brasil,https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/BRBC2200001A2_20261117T051723SQUARE.png&amp;h=250
+BR2600003MQ,Shark Tank Brasil,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/BR2600003MQ_20261208T044731.png
 BR1500005J6,Topa ou Não Topa EUA,https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/BR1500005J6_20260812T010759SQUARE.png&amp;h=250
 BR150000143,Negócio Fechado,https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/BR150000143_20261102T074253SQUARE.png&amp;h=250
 BR2400004DR,60 Dias Infiltrados na Prisão,https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/BR2400004DR_20261026T044738SQUARE.png&amp;h=250
@@ -606,6 +609,8 @@ BRBA38000615P,ZENLife By Stingray,https://tvpdotcomdynamiclogopus.samsungcloud.t
 BR1300003S3,Fireplace Vibes,https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/BR1300003S3_20260422T010023SQUARE.png&amp;h=250
 BR3300001KQ,Cozy Vibes,https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/BR3300001KQ_20260422T010017SQUARE.png&amp;h=250
 BRBA3800051PV,Stingray Naturescape,https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/BRBA3800051PV_20260128T010038SQUARE.png&amp;h=250
+BR4700001PS,Christmas Vibes,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/BR4700001PS_20261201T052336.png
+BR4400003J1,Space Live,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/BR4400003J1_20261201T052408.png
 BRBA3800056HW,Love Nature,https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/BRBA3800056HW_20260513T005450SQUARE.png&amp;h=250
 BRBD1100010LS,WildEarth,https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/BRBD1100010LS_20260128T005610SQUARE.png&amp;h=250
 BRBA3800050Q0,WeatherSpy,https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/BRBA3800050Q0_20260128T005652SQUARE.png&amp;h=250
@@ -691,6 +696,7 @@ BR1500011VP,Heartland,https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url
 BR500004BN,The Chosen,https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/BR500004BN_20260901T053405SQUARE.png&amp;h=250
 BR4300001TT,Western Bound Português,https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/BR4300001TT_20260211T003155SQUARE.png&amp;h=250
 BRBC3000018E,Rookie Blue,https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/BRBC3000018E_20260422T010034SQUARE.png&amp;h=250
+BR260000251,Sony One Emoções,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/BR260000251_20261208T044736.png
 BR2900004RB,Clube Do Terror,https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/BR2900004RB_20260128T010310SQUARE.png&amp;h=250
 BR2900001B7,O Homem que Veio do Céu,https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/BR2900001B7_20260128T010354SQUARE.png&amp;h=250
 BRBC2200013NO,Grjngo - Filmes de Faroeste,https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/BRBC2200013NO_20260128T005552SQUARE.png&amp;h=250
@@ -710,10 +716,6 @@ BRBA3800110BF,Runtime,https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url
 BRBA3800103K5,Netmovies,https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/BRBA3800103K5_20260506T004938SQUARE.png&amp;h=250
 BRBA3800023SD,MovieSphere,https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/BRBA3800023SD_20260617T004817SQUARE.png&amp;h=250
 BR300031CU,Cine Pipoca,https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/BR300031CU_20261006T042118SQUARE.png&amp;h=250
-BR4700001PS,Christmas Vibes,
-BR2600003MQ,Shark Tank Brasil,
-BR260000251,Sony One Emoções,
-BR4400003J1,Space Live,
 CA4100007AK,AFV with Alfonso Ribeiro,https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CA4100007AK_20261120T224012SQUARE.png&amp;h=250
 CA34000033Z,Hearties,https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CA34000033Z_20261120T224045SQUARE.png&amp;h=250
 CA1500004OB,MovieSphere,https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CA1500004OB_20261116T194143SQUARE.png&amp;h=250
@@ -1434,9 +1436,11 @@ DKBD14000014F,Homes Under The Hammer,https://tvpdotcomdynamiclogopeu.samsungclou
 DKBD5000043T,Don't Tell the Bride,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/DKBD5000043T_20260721T035341SQUARE.png&amp;h=250
 DK500003C6,Project Runway,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/DK500003C6_20260505T035600SQUARE.png&amp;h=250
 DK500002VH,Escape to the Country,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/DK500002VH_20260804T050952SQUARE.png&amp;h=250
+DK4200001BD,Antiques Roadshow,https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/10/DK4200001BD_20261201T052607.png
 DKBD1000002VV,Robot Wars by Mech+,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/DKBD1000002VV_20250114T115929SQUARE.png&amp;h=250
 DK5000045J,Family Feud,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/DK5000045J_20250819T033120SQUARE.png&amp;h=250
 DK460000172,Letterman TV,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/DK460000172_20260421T123643SQUARE.png&amp;h=250
+DK300002NF,Sony One Comedy TV,https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/10/DK300002NF_20260421T123652.png
 DK22000011D,Anger Management,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/DK22000011D_20261013T053520SQUARE.png&amp;h=250
 DKBD400005ZX,Just For Laughs,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/DKBD400005ZX_20250114T115927SQUARE.png&amp;h=250
 DKBC39000052X,FailArmy,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/DKBC39000052X_20260210T035801SQUARE.png&amp;h=250
@@ -1449,12 +1453,14 @@ DKBD19000010I,Love Pets,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?u
 DK1200002BT,Quantum Makers,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/DK1200002BT_20260707T050632SQUARE.png&amp;h=250
 DK2100001IO,Rookie Blue,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/DK2100001IO_20260224T030622SQUARE.png&amp;h=250
 DK300006IY,Sony One FAVES,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/DK300006IY_20261026T042207SQUARE.png&amp;h=250
+DK18000032Y,Real Emergency,https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/10/DK18000032Y_20261208T060745.png
 DKBD33000012N,Andromeda,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/DKBD33000012N_20250114T120134SQUARE.png&amp;h=250
 DKBD330000359,Relic Hunter,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/DKBD330000359_20250114T120145SQUARE.png&amp;h=250
 DK2100005YS,BBC Series,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/DK2100005YS_20251111T014109SQUARE.png&amp;h=250
 DKBD33000025U,Mutant X,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/DKBD33000025U_20250114T120141SQUARE.png&amp;h=250
 DKBD3300004YG,Martial Universe - Den Fulde Serie,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/DKBD3300004YG_20250114T120138SQUARE.png&amp;h=250
 DKBD3100002KB,Zee One,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/DKBD3100002KB_20250304T015456SQUARE.png&amp;h=250
+DK4200002UO,Doctor Who,https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/10/DK4200002UO_20261201T052621.png
 DK9000011G,Mr Bean Animated,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/DK9000011G_20251125T102342SQUARE.png&amp;h=250
 DKBD4700003FF,True Crime Now,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/DKBD4700003FF_20250114T121711SQUARE.png&amp;h=250
 DKBC1800003N1,Pluto TV Krimi,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/DKBC1800003N1_20250114T115836SQUARE.png&amp;h=250
@@ -1511,6 +1517,7 @@ DK2500002YE,HY Super Sport 1,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/res
 DKBD1000003K2,FIFA+,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/DKBD1000003K2_20260609T042701SQUARE.png&amp;h=250
 DK3200001QX,DFB Play TV,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/DK3200001QX_20261026T042140SQUARE.png&amp;h=250
 DK1100001H2,Barça 24H,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/DK1100001H2_20261102T070211SQUARE.png&amp;h=250
+DK1700002VX,Manchester City,https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/10/DK1700002VX_20261208T060731.png
 DK1900005PO,Real Madrid TV,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/DK1900005PO_20261110T043324SQUARE.png&amp;h=250
 DK31000011U,INTER 24/7,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/DK31000011U_20251202T002505SQUARE.png&amp;h=250
 DK2400001CZ,Top Gear,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/DK2400001CZ_20260818T050457SQUARE.png&amp;h=250
@@ -1523,6 +1530,8 @@ DKBD500002JC,That's 90s00s,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resiz
 DK2500001WY,Cool Summer Channel,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/DK2500001WY_20260324T034719SQUARE.png&amp;h=250
 DK1200004GM,Metal.Rocks,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/DK1200004GM_20260609T042724SQUARE.png&amp;h=250
 DK7000120E,ELEVN,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/DK7000120E_20260707T054526SQUARE.png&amp;h=250
+DK4100002NM,Holiday Fireplace Vibes,https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/10/DK4100002NM_20261201T052627.png
+DK41000016W,Christmas Vibes,https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/10/DK41000016W_20261201T052614.png
 DK210000663,Cozy Vibes,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/DK210000663_20260609T042647SQUARE.png&amp;h=250
 DK210001099,Storm Vibes,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/DK210001099_20260609T042753SQUARE.png&amp;h=250
 DK2100009QY,Rainy Day Vibes,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/DK2100009QY_20260609T042740SQUARE.png&amp;h=250
@@ -1548,6 +1557,7 @@ DK19000066D,HY Star Movies,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resiz
 DK2600001VV,Dramafilm - Rakuten TV,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/DK2600001VV_20260707T054644SQUARE.png&amp;h=250
 DK5000055Z,Romantik - Rakuten TV,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/DK5000055Z_20250408T021743SQUARE.png&amp;h=250
 DKBD2700002XS,Sparkle Movies,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/DKBD2700002XS_20251013T053353SQUARE.png&amp;h=250
+DK300004U0,Sony One Comedy HITS,https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/10/DK300004U0_20261201T052633.png
 DKBC1800007MM,Pluto TV Humor,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/DKBC1800007MM_20250114T115833SQUARE.png&amp;h=250
 DK2600003AZ,Komediefilm - Rakuten TV,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/DK2600003AZ_20260707T050624SQUARE.png&amp;h=250
 DK2600002IY,Actionfilm - Rakuten TV,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/DK2600002IY_20260707T050526SQUARE.png&amp;h=250
@@ -1561,14 +1571,6 @@ DKBD2300001IM,Action Hollywood Movies,https://tvpdotcomdynamiclogopeu.samsungclo
 DK2200003I2,ActionZone,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/DK2200003I2_20260901T053733SQUARE.png&amp;h=250
 DK2200009YT,RomCom TV,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/DK2200009YT_20260707T050649SQUARE.png&amp;h=250
 DK2000001T5,Youlook Film Hits Action,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/DK2000001T5_20260707T054540SQUARE.png&amp;h=250
-DK4200001BD,Antiques Roadshow,
-DK41000016W,Christmas Vibes,
-DK4200002UO,Doctor Who,
-DK4100002NM,Holiday Fireplace Vibes,
-DK1700002VX,Manchester City,
-DK18000032Y,Real Emergency,
-DK300004U0,Sony One Comedy HITS,
-DK300002NF,Sony One Comedy TV,
 EG2200008TU,سولد أوت,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/EG2200008TU_20260505T035629SQUARE.png&amp;h=250
 EG2200002G3,أبو العروسة,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/EG2200002G3_20250909T014608SQUARE.png&amp;h=250
 EG22000071T,ليالي الحلمية,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/EG22000071T_20250909T014626SQUARE.png&amp;h=250
@@ -1607,7 +1609,6 @@ ES3500003JZ,Real Madrid TV,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resiz
 ES120000498,Quantum Makers,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES120000498_20261110T043514SQUARE.png&amp;h=250
 ESBC4100004J1,24H,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ESBC4100004J1_20260929T040931SQUARE.png&amp;h=250
 ESBC4100001NZ,La 1,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ESBC4100001NZ_20261110T043507SQUARE.png&amp;h=250
-ESBD3000002GP,Canal Sur Andalucía,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ESBD3000002GP_20260528T055720SQUARE.png&amp;h=250
 ESBC4100002AG,La 2,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ESBC4100002AG_20260622T063715SQUARE.png&amp;h=250
 ES300030ZT,Telemadrid,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES300030ZT_20261013T054835SQUARE.png&amp;h=250
 ES300004C9,Sony One Shark Tank,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES300004C9_20260528T055651SQUARE.png&amp;h=250
@@ -1819,10 +1820,12 @@ FIBD400004WI,People Are Awesome,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/
 FI2800001KW,BBC Lifestyle,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FI2800001KW_20260929T041131SQUARE.png&amp;h=250
 FIBD900004PV,Love Pets,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FIBD900004PV_20250114T072951SQUARE.png&amp;h=250
 FI1200001QX,Quantum Makers,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FI1200001QX_20260707T051229SQUARE.png&amp;h=250
+FI1800002EW,Real Emergency,https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/10/FI1800002EW_20261208T061128.png
 FIBD3300001JC,Andromeda,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FIBD3300001JC_20250114T072840SQUARE.png&amp;h=250
 FIBD3300003OE,Relic Hunter,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FIBD3300003OE_20250114T073035SQUARE.png&amp;h=250
 FIBD3300004G6,Martial Universe - Koko Sarja,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FIBD3300004G6_20250114T072958SQUARE.png&amp;h=250
 FIBD31000038F,Zee One,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FIBD31000038F_20250304T015518SQUARE.png&amp;h=250
+FI4200002W9,Doctor Who,https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/10/FI4200002W9_20261201T053011.png
 FIBD4700003IP,True Crime Now,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FIBD4700003IP_20250114T073059SQUARE.png&amp;h=250
 FIBD9000018T,Real Crime,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FIBD9000018T_20250114T073027SQUARE.png&amp;h=250
 FI700003PM,Crime Scene TV,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FI700003PM_20250408T021830SQUARE.png&amp;h=250
@@ -1864,6 +1867,7 @@ FI1900012QR,Womens Sport Channel,https://tvpdotcomdynamiclogopeu.samsungcloud.tv
 FI1900008TX,HY Super Sport 1,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FI1900008TX_20260630T051816SQUARE.png&amp;h=250
 FIBD1000004GE,FIFA+,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FIBD1000004GE_20251125T101510SQUARE.png&amp;h=250
 FI1100001TP,Barça 24H,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FI1100001TP_20261102T070324SQUARE.png&amp;h=250
+FI1700002SQ,Manchester City,https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/10/FI1700002SQ_20261208T061120.png
 FI1900006IB,Real Madrid TV,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FI1900006IB_20260707T051235SQUARE.png&amp;h=250
 FI3100001JB,INTER 24/7,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FI3100001JB_20251202T002556SQUARE.png&amp;h=250
 FIBD320000146,MAVTV Motorsports Network,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FIBD320000146_20250114T072953SQUARE.png&amp;h=250
@@ -1875,6 +1879,8 @@ FIBD500002XS,That's 90s00s,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resiz
 FI2500001YJ,Cool Summer Channel,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FI2500001YJ_20250114T072901SQUARE.png&amp;h=250
 FI1200004E1,Metal.Rocks,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FI1200004E1_20260609T043154SQUARE.png&amp;h=250
 FI700005KA,ELEVN,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FI700005KA_20260707T052847SQUARE.png&amp;h=250
+FI4100003KF,Holiday Fireplace Vibes,https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/10/FI4100003KF_20261201T053034.png
+FI41000022Q,Christmas Vibes,https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/10/FI41000022Q_20261201T053002.png
 FI2100005T5,Cozy Vibes,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FI2100005T5_20260609T043123SQUARE.png&amp;h=250
 FI2100009XB,Storm Vibes,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FI2100009XB_20260609T043223SQUARE.png&amp;h=250
 FI2100008E0,Rainy Day Vibes,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FI2100008E0_20260609T043209SQUARE.png&amp;h=250
@@ -1905,11 +1911,6 @@ FIBD23000011W,Action Hollywood Movies,https://tvpdotcomdynamiclogopeu.samsungclo
 FI2200002CK,ActionZone,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FI2200002CK_20260707T051201SQUARE.png&amp;h=250
 FI2200005DX,RomCom TV,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FI2200005DX_20260707T051244SQUARE.png&amp;h=250
 FI800001YA,Youlook Film Hits Action,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FI800001YA_20260707T051310SQUARE.png&amp;h=250
-FI41000022Q,Christmas Vibes,
-FI4200002W9,Doctor Who,
-FI4100003KF,Holiday Fireplace Vibes,
-FI1700002SQ,Manchester City,
-FI1800002EW,Real Emergency,
 FR3600001R1,Un si grand soleil,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FR3600001R1_20261110T043841SQUARE.png&amp;h=250
 FRBD410000783,BFM TV,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FRBD410000783_20251209T004432SQUARE.png&amp;h=250
 FR3900002FW,Au coeur du danger,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FR3900002FW_20261110T043818SQUARE.png&amp;h=250
@@ -2399,6 +2400,7 @@ IE1600002XS,Family Feud,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?u
 IE3100005R9,Conan O'Brien TV,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IE3100005R9_20250826T004925SQUARE.png&amp;h=250
 IE450000160,Letterman TV,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IE450000160_20260421T124006SQUARE.png&amp;h=250
 IE3600001SS,Dhar Mann TV,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IE3600001SS_20251013T053559SQUARE.png&amp;h=250
+IE1300001UC,Yu-Gi-Oh!,https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/10/IE1300001UC_20261201T053847.png
 IE4100001VS,Mark Rober TV,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IE4100001VS_20260929T041844SQUARE.png&amp;h=250
 IE3200003EI,5-Minute Crafts,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IE3200003EI_20261102T070629SQUARE.png&amp;h=250
 IE2900002V5,Joe Media,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IE2900002V5_20260929T041838SQUARE.png&amp;h=250
@@ -2415,7 +2417,10 @@ IE26000017Y,Africanews,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?ur
 IEBB700022IR,Bloomberg TV+,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IEBB700022IR_20250107T025640SQUARE.png&amp;h=250
 IEBD5000001XQ,Reuters,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IEBD5000001XQ_20250107T025724SQUARE.png&amp;h=250
 IEBB700023U1,Bloomberg Originals,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IEBB700023U1_20250107T025638SQUARE.png&amp;h=250
+IE3600002IL,Ligue 1 TV,https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/10/IE3600002IL_20261215T041415.png
+IE35000018Y,Bundesliga,https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/10/IE35000018Y_20260512T060109.png
 IE11000016P,Barça 24H,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IE11000016P_20261102T070624SQUARE.png&amp;h=250
+IE1700001ME,Manchester City,https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/10/IE1700001ME_20261208T061548.png
 IE310000187,INTER 24/7,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IE310000187_20251202T002720SQUARE.png&amp;h=250
 IEBD3200001DH,MAVTV Motorsports Network,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IEBD3200001DH_20250107T025721SQUARE.png&amp;h=250
 IE5100001LE,Rally.TV FAST+,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IE5100001LE_20260120T031445SQUARE.png&amp;h=250
@@ -2423,6 +2428,8 @@ IE4000001TE,Graveyard Carz,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resiz
 IE42000069K,Racing TV Play,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IE42000069K_20260421T125840SQUARE.png&amp;h=250
 IE1200002KN,Metal.Rocks,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IE1200002KN_20260609T044144SQUARE.png&amp;h=250
 IE70000456,ELEVN,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IE70000456_20260707T052940SQUARE.png&amp;h=250
+IE4100005FO,Holiday Fireplace Vibes,https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/10/IE4100005FO_20261201T053840.png
+IE4100004YZ,Christmas Vibes,https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/10/IE4100004YZ_20261201T053818.png
 IE2100002JS,Cozy Vibes,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IE2100002JS_20260609T045541SQUARE.png&amp;h=250
 IE2100006MY,Storm Vibes,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IE2100006MY_20260609T045616SQUARE.png&amp;h=250
 IE21000053N,Rainy Day Vibes,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IE21000053N_20260609T045601SQUARE.png&amp;h=250
@@ -2441,12 +2448,6 @@ IE3800002RC,Sci-Fi - Rakuten TV,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/
 IE1200001PE,Thrillers - Rakuten TV,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IE1200001PE_20261110T044106SQUARE.png&amp;h=250
 IE2600005TF,Action Movies - Rakuten TV,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IE2600005TF_20261026T042525SQUARE.png&amp;h=250
 IE2600007XL,Drama Movies - Rakuten TV,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IE2600007XL_20241022T043449SQUARE.png&amp;h=250
-IE35000018Y,Bundesliga,
-IE4100004YZ,Christmas Vibes,
-IE4100005FO,Holiday Fireplace Vibes,
-IE3600002IL,Ligue 1 TV,
-IE1700001ME,Manchester City,
-IE1300001UC,Yu-Gi-Oh!,
 IN46000184H,Kings Of Comedy,https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IN46000184H_20261102T074441SQUARE.png&amp;h=250
 IN38000072R,The Movie Club,https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IN38000072R_20261020T052437SQUARE.png&amp;h=250
 IN4000600Q,Bollygold,https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IN4000600Q_20261020T052421SQUARE.png&amp;h=250
@@ -2456,6 +2457,7 @@ IN3800003SV,TV9 Bharatvarsh,https://tvpdotcomdynamiclogopus.samsungcloud.tv/resi
 INBD1300010WP,News18 India,https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/INBD1300010WP_20261110T043354SQUARE.png&amp;h=250
 IN3800001ZH,Aaj Tak HD,https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IN3800001ZH_20261026T044055SQUARE.png&amp;h=250
 IN21000014R,Zee Cine Classic,https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IN21000014R_20261117T052009SQUARE.png&amp;h=250
+IN38000050P,9XM,https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IN38000050P_20261117T051945SQUARE.png&amp;h=250
 IN3800008CX,South Station,https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IN3800008CX_20260805T004021SQUARE.png&amp;h=250
 IN40000100Y,The Movie Club+2,https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IN40000100Y_20260812T011014SQUARE.png&amp;h=250
 IN46000140Q,NH BollyFlix,https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IN46000140Q_20260623T015335SQUARE.png&amp;h=250
@@ -2502,6 +2504,7 @@ IN3000022R9,Fifth Gear,https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?ur
 IN4600016DM,Rangmanch,https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IN4600016DM_20260929T041357SQUARE.png&amp;h=250
 IN1600001OG,Pitaara Comedy,https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IN1600001OG_20260930T010437SQUARE.png&amp;h=250
 IN4000635D,GTC Punjabi,https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IN4000635D_20260623T014934SQUARE.png&amp;h=250
+IN400064VZ,Punjabi Shorts,https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IN400064VZ_20260623T015554SQUARE.png&amp;h=250
 IN800016BA,JOJO TV,https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IN800016BA_20261006T042355SQUARE.png&amp;h=250
 IN2100007QM,Cine Jomjomat,https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IN2100007QM_20260623T014701SQUARE.png&amp;h=250
 IN4900003U3,ETV Comedy,https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IN4900003U3_20260623T014812SQUARE.png&amp;h=250
@@ -2540,6 +2543,7 @@ IN4000003V7,TV9 Marathi,https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?u
 IN4000005BW,ABP Majha,https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IN4000005BW_20260623T013543SQUARE.png&amp;h=250
 INBD400001CP,Zee 24 Taas,https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/INBD400001CP_20260929T041420SQUARE.png&amp;h=250
 IN800013RB,NDTV Marathi,https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IN800013RB_20260623T015322SQUARE.png&amp;h=250
+IN400050DR,GTC News,https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IN400050DR_20260623T014928SQUARE.png&amp;h=250
 INBD2500017JZ,News18 Punjab Haryana,https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/INBD2500017JZ_20260623T015456SQUARE.png&amp;h=250
 INBD2500009DK,News18 Gujarati,https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/INBD2500009DK_20260623T015427SQUARE.png&amp;h=250
 INBD400010BD,ABP Asmita,https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/INBD400010BD_20260623T013536SQUARE.png&amp;h=250
@@ -2848,6 +2852,7 @@ KRBD2400001XD,YTN,https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=htt
 KRBD1400001ED,연합뉴스TV,https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/KRBD1400001ED_20260422T014054SQUARE.png&amp;h=250
 KR1300003KW,Samsung Television Network,https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/KR1300003KW_20260915T035354SQUARE.png&amp;h=250
 KRBC200002I0,MBC 나혼자산다,https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/KRBC200002I0_20261006T042849SQUARE.png&amp;h=250
+KR3800001FI,숏폼 드라마,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/KR3800001FI_20261203T011730.png
 KR4600014LF,Holiday Fireplace Vibes,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/KR4600014LF_20261208T045905SQUARE.png
 KR700006WZ,tvN 언니네 산지직송 전 시즌 이어보기,https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/KR700006WZ_20261006T042951SQUARE.png&amp;h=250
 KR4600013AW,Christmas Vibes,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/KR4600013AW_20261208T045853SQUARE.png
@@ -2998,7 +3003,6 @@ KR39000030H,요가소년,https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?
 KR260000274,힙으뜸,https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/KR260000274_20260812T044706SQUARE.png&amp;h=250
 KR44000010Y,스크린골프존,https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/KR44000010Y_20260422T014046SQUARE.png&amp;h=250
 KR1900001KQ,Samsung Television Network,
-KR3800001FI,숏폼 드라마,
 LU2700001ID,Top Gear,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/LU2700001ID_20250107T022342SQUARE.png&amp;h=250
 LUBD5100001J6,Destination Nature,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/LUBD5100001J6_20250107T022504SQUARE.png&amp;h=250
 LU4300002X8,BFM TV,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/LU4300002X8_20260707T054722SQUARE.png&amp;h=250
@@ -3006,7 +3010,9 @@ LUBB7000013V,IRONBOAR,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url
 LU40000011Y,RMC Life,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/LU40000011Y_20251202T002745SQUARE.png&amp;h=250
 LU4300004WN,RMC Story,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/LU4300004WN_20251209T004829SQUARE.png&amp;h=250
 LU4300003EY,RMC Découverte,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/LU4300003EY_20251209T004825SQUARE.png&amp;h=250
+LU4400001NJ,Keeping Up With...,https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/10/LU4400001NJ_20261215T041612.png
 LU2500003ST,Les Anges,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/LU2500003ST_20251125T102459SQUARE.png&amp;h=250
+LU4200001FJ,Antiques Roadshow,https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/10/LU4200001FJ_20261201T054113.png
 LU2500004B4,Qui veut gagner des millions,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/LU2500004B4_20251125T102502SQUARE.png&amp;h=250
 LU2500005UE,Y’a que la vérité qui compte,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/LU2500005UE_20251118T015509SQUARE.png&amp;h=250
 LU3100003AK,Conan O'Brien TV,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/LU3100003AK_20250826T004512SQUARE.png&amp;h=250
@@ -3014,10 +3020,13 @@ LU4600001TJ,Letterman TV,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?
 LU4100001YW,Mark Rober TV,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/LU4100001YW_20251111T012446SQUARE.png&amp;h=250
 LUBB700002BG,Young Hollywood,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/LUBB700002BG_20250107T022337SQUARE.png&amp;h=250
 LU28000026D,BBC Lifestyle,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/LU28000026D_20260929T042110SQUARE.png&amp;h=250
+LU2100007V7,Quantum Makers,https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/10/LU2100007V7_20261201T054146.png
 LU4000005A4,Confessions Intimes,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/LU4000005A4_20261020T053611SQUARE.png&amp;h=250
 LU3300001JA,Alerte à Malibu,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/LU3300001JA_20251013T053612SQUARE.png&amp;h=250
+LU4200002XU,Doctor Who,https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/10/LU4200002XU_20261201T054127.png
 LU300000542,Les filles d’à côté,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/LU300000542_20250826T004519SQUARE.png&amp;h=250
 LU3000003RY,Génération Sitcoms,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/LU3000003RY_20250826T004515SQUARE.png&amp;h=250
+LU3800001G0,Eastenders,https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/10/LU3800001G0_20261201T054133.png
 LU500003D4,Alerte Cobra,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/LU500003D4_20260210T040148SQUARE.png&amp;h=250
 LU25000029I,Homicide,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/LU25000029I_20251202T002740SQUARE.png&amp;h=250
 LU2000001FB,Ice Pilots,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/LU2000001FB_20260721T040427SQUARE.png&amp;h=250
@@ -3037,6 +3046,7 @@ LU3000001KF,Tennis TV,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url
 LU5000001WW,Red Bull TV,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/LU5000001WW_20260707T052700SQUARE.png&amp;h=250
 LU300000436,After Foot TV,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/LU300000436_20260210T040145SQUARE.png&amp;h=250
 LU11000018A,Barça 24H,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/LU11000018A_20261102T070740SQUARE.png&amp;h=250
+LU1700001I8,Manchester City,https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/10/LU1700001I8_20261208T061748.png
 LU3100001S2,INTER 24/7,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/LU3100001S2_20251202T002742SQUARE.png&amp;h=250
 LUBD3200001ZV,MAVTV Motorsports Network,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/LUBD3200001ZV_20250107T022357SQUARE.png&amp;h=250
 LU51000019K,Rally.TV FAST+,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/LU51000019K_20260120T031451SQUARE.png&amp;h=250
@@ -3044,6 +3054,8 @@ LU2400001XG,World of Freesports - WoF,https://tvpdotcomdynamiclogopeu.samsungclo
 LU12000011C,Metal.Rocks,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/LU12000011C_20260609T044521SQUARE.png&amp;h=250
 LU7000016R,ELEVN,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/LU7000016R_20260707T053020SQUARE.png&amp;h=250
 LUBB700009NS,Qwest TV,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/LUBB700009NS_20250107T022322SQUARE.png&amp;h=250
+LU4100004NB,Holiday Fireplace Vibes,https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/10/LU4100004NB_20261201T054139.png
+LU4100003BI,Christmas Vibes,https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/10/LU4100003BI_20261201T054120.png
 LU21000018F,Cozy Vibes,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/LU21000018F_20260609T044459SQUARE.png&amp;h=250
 LU2100005BL,Storm Vibes,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/LU2100005BL_20260609T044556SQUARE.png&amp;h=250
 LU2100004SA,Rainy Day Vibes,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/LU2100004SA_20260609T044536SQUARE.png&amp;h=250
@@ -3062,14 +3074,6 @@ LU3000006NF,Scream'IN,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url
 LU3000008IX,Dragon TV,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/LU3000008IX_20261013T054310SQUARE.png&amp;h=250
 LU3800002SK,Monstres et Créatures TV,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/LU3800002SK_20261020T053617SQUARE.png&amp;h=250
 LU2900001FV,Shark TV,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/LU2900001FV_20260901T055121SQUARE.png&amp;h=250
-LU4200001FJ,Antiques Roadshow,
-LU4100003BI,Christmas Vibes,
-LU4200002XU,Doctor Who,
-LU3800001G0,Eastenders,
-LU4100004NB,Holiday Fireplace Vibes,
-LU4400001NJ,Keeping Up With...,
-LU1700001I8,Manchester City,
-LU2100007V7,Quantum Makers,
 MX3400004CR,Mood de Temporada,https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/MX3400004CR_20261102T074031SQUARE.png&amp;h=250
 MX1100017F7,Todo Novelas, Más Pasiones,https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/MX1100017F7_20261117T052314SQUARE.png&amp;h=250
 MXBD1700015C9,Rebelde en ViX,https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/MXBD1700015C9_20261117T052310SQUARE.png&amp;h=250
@@ -3091,6 +3095,7 @@ MXBA490010385,MVS Noticias,https://tvpdotcomdynamiclogopus.samsungcloud.tv/resiz
 MXBD1700016GH,C4 en Alerta,https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/MXBD1700016GH_20260128T011145SQUARE.png&amp;h=250
 MX3000553L,TVOAI Channel,https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/MX3000553L_20260708T005322SQUARE.png&amp;h=250
 MXBC3800003N1,TeleFórmula,https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/MXBC3800003N1_20260623T004714SQUARE.png&amp;h=250
+MX43000030G,Jorge Ramos: Así Veo las Cosas,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/MX43000030G_20261201T052630.png
 MXBB260002537,El Financiero,https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/MXBB260002537_20260128T011101SQUARE.png&amp;h=250
 MXBC380000599,Moconomy,https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/MXBC380000599_20260128T011428SQUARE.png&amp;h=250
 MXBA4900043OR,Bloomberg TV,https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/MXBA4900043OR_20260422T005731SQUARE.png&amp;h=250
@@ -3133,6 +3138,8 @@ MX33000010U,Cozy Vibes,https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?ur
 MX1300021UO,Fireplace Vibes,https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/MX1300021UO_20260422T005805SQUARE.png&amp;h=250
 MXBA4900053NB,Stingray Naturescape,https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/MXBA4900053NB_20260128T010628SQUARE.png&amp;h=250
 MXBA49000643A,ZENLife By Stingray,https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/MXBA49000643A_20260128T011548SQUARE.png&amp;h=250
+MX470000172,Christmas Vibes,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/MX470000172_20261201T052612.png
+MX47000026H,Holiday Fireplace Vibes,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/MX47000026H_20261201T052623.png
 MXBB26000164Q,NatureTime,https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/MXBB26000164Q_20261020T053056SQUARE.png&amp;h=250
 MX3200005H7,Terra Mater Wild,https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/MX3200005H7_20260901T055143SQUARE.png&amp;h=250
 MXBA4900060LY,Planeta Salvaje,https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/MXBA4900060LY_20260623T004618SQUARE.png&amp;h=250
@@ -3209,8 +3216,10 @@ MX3600007JK,Daria,https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=htt
 MX2800003AI,The Walking Dead by AMC,https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/MX2800003AI_20261102T074007SQUARE.png&amp;h=250
 MX2000200K,Popcorn Central,https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/MX2000200K_20260728T005207SQUARE.png&amp;h=250
 MX2900004O5,Z Nation,https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/MX2900004O5_20260128T010712SQUARE.png&amp;h=250
+MX1400004VG,Rookie Blue,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/MX1400004VG_20260422T005818.png
 MX600001XZ,FreeTV Acción,https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/MX600001XZ_20260325T012957SQUARE.png&amp;h=250
 MX4300001C3,Western Bound Español,https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/MX4300001C3_20260128T011544SQUARE.png&amp;h=250
+MX1500012FL,Heartland,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/MX1500012FL_20260422T005808.png
 MX500005SD,The Chosen,https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/MX500005SD_20260929T042838SQUARE.png&amp;h=250
 MX700002BI,Free TV Asia,https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/MX700002BI_20260610T005530SQUARE.png&amp;h=250
 MX2900002PQ,Camino al Cielo,https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/MX2900002PQ_20260128T010709SQUARE.png&amp;h=250
@@ -3252,17 +3261,13 @@ MXBA4900106HV,Netmovies,https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?u
 MXBD3900007X9,Filmelier TV,https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/MXBD3900007X9_20260128T011203SQUARE.png&amp;h=250
 MXBD1700009ZM,MovieSphere,https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/MXBD1700009ZM_20260422T005812SQUARE.png&amp;h=250
 MX15000062H,Cinépolis Channel,https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/MX15000062H_20260929T042818SQUARE.png&amp;h=250
-MX470000172,Christmas Vibes,
-MX1500012FL,Heartland,
-MX47000026H,Holiday Fireplace Vibes,
-MX43000030G,Jorge Ramos: Así Veo las Cosas,
-MX1400004VG,Rookie Blue,
 NL1200003M6,Dragonball Z,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/NL1200003M6_20261110T044351SQUARE.png&amp;h=250
 NLBD1400001W6,Homes Under the Hammer,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/NLBD1400001W6_20261110T044356SQUARE.png&amp;h=250
 NL2700004LJ,Ax Men,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/NL2700004LJ_20261110T044338SQUARE.png&amp;h=250
 NLBD4300001BE,Telegraaf TV,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/NLBD4300001BE_20260707T053506SQUARE.png&amp;h=250
 NL3300009LC,Chateau Meiland,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/NL3300009LC_20260707T053345SQUARE.png&amp;h=250
 NL3700001QD,Festive Hub,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/NL3700001QD_20261006T034327SQUARE.png&amp;h=250
+NL44000036T,Keeping Up With...,https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/10/NL44000036T_20261215T041627.png
 NL2700002KY,Duck Dynasty,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/NL2700002KY_20251125T102531SQUARE.png&amp;h=250
 NL500004O9,Project Runway,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/NL500004O9_20260804T052539SQUARE.png&amp;h=250
 NLBB160000996,Hell's Kitchen,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/NLBB160000996_20260407T040358SQUARE.png&amp;h=250
@@ -3270,6 +3275,7 @@ NLBC4700002A3,Don't Tell the Bride,https://tvpdotcomdynamiclogopeu.samsungcloud.
 NL500002QV,Escape to the Country,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/NL500002QV_20260721T040539SQUARE.png&amp;h=250
 NL31000063G,Lang Leve de Liefde,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/NL31000063G_20261013T054422SQUARE.png&amp;h=250
 NL33000026J,De Bondgenoten,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/NL33000026J_20260929T042251SQUARE.png&amp;h=250
+NL4200001G5,Antiques Roadshow,https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/10/NL4200001G5_20261201T054354.png
 NL38000010W,LADbible,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/NL38000010W_20251028T010520SQUARE.png&amp;h=250
 NLBD900004TV,Robot Wars by Mech+,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/NLBD900004TV_20250114T081158SQUARE.png&amp;h=250
 NL5000037K,Family Feud,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/NL5000037K_20260127T040439SQUARE.png&amp;h=250
@@ -3292,17 +3298,21 @@ NLBD1400003KK,Four In A Bed,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resi
 NL12000024G,Quantum Makers,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/NL12000024G_20260707T053441SQUARE.png&amp;h=250
 NLBC3900001UH,5-Minuten Knutselen,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/NLBC3900001UH_20250114T081533SQUARE.png&amp;h=250
 NLBD700005LM,Love Pets,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/NLBD700005LM_20250114T081949SQUARE.png&amp;h=250
+NL1800002NO,Real Emergency,https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/10/NL1800002NO_20261208T062024.png
 NL2100001CD,BBC Drama,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/NL2100001CD_20251028T010506SQUARE.png&amp;h=250
 NLBD3200003OA,Filmrise Free Series,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/NLBD3200003OA_20250114T081116SQUARE.png&amp;h=250
 NL3300004PT,SBS6 Classics,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/NL3300004PT_20251216T040706SQUARE.png&amp;h=250
 NLBD1900002QA,Martial Universe - De Volledige Serie,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/NLBD1900002QA_20250114T081954SQUARE.png&amp;h=250
 NLBD180000589,Zee One,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/NLBD180000589_20250701T033254SQUARE.png&amp;h=250
 NLBB16000073H,Are We There Yet?,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/NLBB16000073H_20250114T081538SQUARE.png&amp;h=250
+NL3600004TF,Sony One Favorieten,https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/10/NL3600004TF_20260421T124106.png
+NL4200002ZF,Doctor Who,https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/10/NL4200002ZF_20261201T054407.png
 NL200028T8,Series K Edge,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/NL200028T8_20260505T040104SQUARE.png&amp;h=250
 NL44000015D,Series K: Heart,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/NL44000015D_20251209T004911SQUARE.png&amp;h=250
 NL1700003AG,CJ ENM K-Reality,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/NL1700003AG_20260915T042032SQUARE.png&amp;h=250
 NL20002700,Series K Legacy,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/NL20002700_20260505T040109SQUARE.png&amp;h=250
 NL900001RW,Mr Bean Animated,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/NL900001RW_20260113T032457SQUARE.png&amp;h=250
+NL3800003ZB,Eastenders,https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/10/NL3800003ZB_20261201T054413.png
 NLBD47000032T,True Crime Now,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/NLBD47000032T_20261026T042917SQUARE.png&amp;h=250
 NLBC47000032B,Real Crime,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/NLBC47000032B_20250114T081555SQUARE.png&amp;h=250
 NL2000010W0,Ice Pilots,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/NL2000010W0_20260721T040547SQUARE.png&amp;h=250
@@ -3358,6 +3368,7 @@ NL2600010ZG,DFB Play TV,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?u
 NL1100002ME,Barça 24H,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/NL1100002ME_20261110T044346SQUARE.png&amp;h=250
 NL3300006RE,Voetbal International,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/NL3300006RE_20260721T040625SQUARE.png&amp;h=250
 NLBD1000001Q3,FIFA+,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/NLBD1000001Q3_20251028T010515SQUARE.png&amp;h=250
+NL1700005ZX,Manchester City,https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/10/NL1700005ZX_20261208T062010.png
 NL38000043I,Real Madrid TV,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/NL38000043I_20261013T054438SQUARE.png&amp;h=250
 NL3100001UO,INTER 24/7,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/NL3100001UO_20260630T051642SQUARE.png&amp;h=250
 NL3900001I2,FIFA+ Women,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/NL3900001I2_20251028T010517SQUARE.png&amp;h=250
@@ -3383,15 +3394,19 @@ NL31000088P,TMF,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https
 NL3200002F1,Your 60's,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/NL3200002F1_20250923T010016SQUARE.png&amp;h=250
 NL31000109A,Your 70's,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/NL31000109A_20250923T010020SQUARE.png&amp;h=250
 NL33000079P,Your 80's,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/NL33000079P_20250923T010024SQUARE.png&amp;h=250
+NL440000212,100% NL Clips,https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/10/NL440000212_20261201T054347.png
 NLBB3900001IT,Stingray Karaoke,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/NLBB3900001IT_20260616T034232SQUARE.png&amp;h=250
 NLBB3900003PC,Stingray Grootste Hits,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/NLBB3900003PC_20250114T081205SQUARE.png&amp;h=250
 NLBB39000047N,Movie Music by Stingray,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/NLBB39000047N_20250304T015550SQUARE.png&amp;h=250
+NL330000584,Slam Sets,https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/10/NL330000584_20261201T054426.png
 NL25000011P,Cool Summer Channel,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/NL25000011P_20250114T081910SQUARE.png&amp;h=250
 NL120000463,Metal.Rocks,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/NL120000463_20260609T044848SQUARE.png&amp;h=250
 NL700002P1,ELEVN,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/NL700002P1_20260707T053327SQUARE.png&amp;h=250
 NL1000001HL,SMTOWN,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/NL1000001HL_20260929T042233SQUARE.png&amp;h=250
 NL4700001BX,CJ ENM K-POP,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/NL4700001BX_20260915T042037SQUARE.png&amp;h=250
 NLBD4100005DJ,NEW KPOP,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/NLBD4100005DJ_20260127T040444SQUARE.png&amp;h=250
+NL41000042F,Holiday Fireplace Vibes,https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/10/NL41000042F_20261201T054419.png
+NL4100003LQ,Christmas Vibes,https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/10/NL4100003LQ_20261201T054400.png
 NLBB700001FT,Deluxe Lounge HD,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/NLBB700001FT_20260915T042042SQUARE.png&amp;h=250
 NL1900005XC,Cozy Vibes,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/NL1900005XC_20260528T052942SQUARE.png&amp;h=250
 NL1900006E2,Storm Vibes,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/NL1900006E2_20260528T053111SQUARE.png&amp;h=250
@@ -3424,20 +3439,9 @@ NL4300002JI,Youlook Western,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resi
 NL19000092P,Western Bound,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/NL19000092P_20260727T041032SQUARE.png&amp;h=250
 NLBC1100004RX,ARTFLIX - Movie Classics,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/NLBC1100004RX_20261110T044333SQUARE.png&amp;h=250
 NLBD2300001K7,Action Hollywood Movies,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/NLBD2300001K7_20250114T081050SQUARE.png&amp;h=250
+NL3600003CQ,Sony One Actie Hits,https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/10/NL3600003CQ_20260528T053048.png
 NL36000018Q,Youlook Film Hits Action,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/NL36000018Q_20260707T053600SQUARE.png&amp;h=250
 NLBC11000034H,Grjngo - Western Movies,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/NLBC11000034H_20260707T053427SQUARE.png&amp;h=250
-NL440000212,100% NL Clips,
-NL4200001G5,Antiques Roadshow,
-NL4100003LQ,Christmas Vibes,
-NL4200002ZF,Doctor Who,
-NL3800003ZB,Eastenders,
-NL41000042F,Holiday Fireplace Vibes,
-NL44000036T,Keeping Up With...,
-NL1700005ZX,Manchester City,
-NL1800002NO,Real Emergency,
-NL330000584,Slam Sets,
-NL3600003CQ,Sony One Actie Hits,
-NL3600004TF,Sony One Favorieten,
 NO2200003BI,ActionZone,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/NO2200003BI_20261110T044502SQUARE.png&amp;h=250
 NO26000066H,100% Jul - Rakuten TV,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/NO26000066H_20261110T044456SQUARE.png&amp;h=250
 NO9000018M,Mr Bean Animated,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/NO9000018M_20261110T044524SQUARE.png&amp;h=250
@@ -3450,9 +3454,11 @@ NOBD18000012J,Homes Under The Hammer,https://tvpdotcomdynamiclogopeu.samsungclou
 NOBD500004JB,Don't Tell the Bride,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/NOBD500004JB_20250923T011816SQUARE.png&amp;h=250
 NO500005JI,Project Runway,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/NO500005JI_20260505T040211SQUARE.png&amp;h=250
 NO500003L3,Escape to the Country,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/NO500003L3_20260707T053858SQUARE.png&amp;h=250
+NO4200001IQ,Antiques Roadshow,https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/10/NO4200001IQ_20261201T054628.png
 NOBD100000230,Robot Wars by Mech+,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/NOBD100000230_20250114T080251SQUARE.png&amp;h=250
 NO5000042T,Family Feud,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/NO5000042T_20260324T035418SQUARE.png&amp;h=250
 NO4500004OB,Letterman TV,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/NO4500004OB_20260421T124126SQUARE.png&amp;h=250
+NO300002V9,Sony One Comedy TV,https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/10/NO300002V9_20260421T124134.png
 NO2200001C3,Anger Management,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/NO2200001C3_20261026T042953SQUARE.png&amp;h=250
 NOBD4000078V,Just For Laughs,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/NOBD4000078V_20250114T080222SQUARE.png&amp;h=250
 NOBD400004D0,FailArmy,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/NOBD400004D0_20250114T080208SQUARE.png&amp;h=250
@@ -3464,12 +3470,15 @@ NO28000018Y,BBC Lifestyle,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize
 NOBD9000045D,Love Pets,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/NOBD9000045D_20261110T044517SQUARE.png&amp;h=250
 NO12000023V,Quantum Makers,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/NO12000023V_20260707T053937SQUARE.png&amp;h=250
 NO2100001U3,Rookie Blue,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/NO2100001U3_20260310T032129SQUARE.png&amp;h=250
+NO3000076Q,Sony One FAVES,https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/10/NO3000076Q_20260421T124141.png
+NO18000013S,Real Emergency,https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/10/NO18000013S_20261208T062127.png
 NOBD330000101,Andromeda,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/NOBD330000101_20250114T080141SQUARE.png&amp;h=250
 NOBD33000038J,Relic Hunter,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/NOBD33000038J_20250114T080249SQUARE.png&amp;h=250
 NO210000497,BBC Series,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/NO210000497_20251111T012525SQUARE.png&amp;h=250
 NOBD3300002RE,Mutant X,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/NOBD3300002RE_20250114T080232SQUARE.png&amp;h=250
 NOBD3300004HR,Martial Universe - Hele Serien,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/NOBD3300004HR_20250114T080229SQUARE.png&amp;h=250
 NOBD3100004GN,Zee One,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/NOBD3100004GN_20250701T033300SQUARE.png&amp;h=250
+NO420000210,Doctor Who,https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/10/NO420000210_20261201T054640.png
 NOBD4700003MY,True Crime Now,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/NOBD4700003MY_20250114T080313SQUARE.png&amp;h=250
 NOBC180000376,Pluto TV Krim,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/NOBC180000376_20250114T080242SQUARE.png&amp;h=250
 NOBD900002PG,Real Crime,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/NOBD900002PG_20250114T080244SQUARE.png&amp;h=250
@@ -3527,6 +3536,7 @@ NO1900008G8,HY Super Sport 1,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/res
 NOBD10000044W,FIFA+,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/NOBD10000044W_20260721T040756SQUARE.png&amp;h=250
 NO32000020A,DFB Play TV,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/NO32000020A_20251230T031516SQUARE.png&amp;h=250
 NO11000014P,Barça 24H,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/NO11000014P_20261102T070828SQUARE.png&amp;h=250
+NO1700002YC,Manchester City,https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/10/NO1700002YC_20261208T062120.png
 NO1900006IT,Real Madrid TV,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/NO1900006IT_20260707T052707SQUARE.png&amp;h=250
 NO3100001EJ,INTER 24/7,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/NO3100001EJ_20260113T032519SQUARE.png&amp;h=250
 NO24000010F,Top Gear,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/NO24000010F_20261110T044531SQUARE.png&amp;h=250
@@ -3541,6 +3551,8 @@ NOBD5000028K,That's 90s00s,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resiz
 NO2500001HU,Cool Summer Channel,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/NO2500001HU_20250819T032343SQUARE.png&amp;h=250
 NO1200004IO,Metal.Rocks,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/NO1200004IO_20260609T045111SQUARE.png&amp;h=250
 NO7000058C,ELEVN,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/NO7000058C_20260707T053824SQUARE.png&amp;h=250
+NO41000021U,Holiday Fireplace Vibes,https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/10/NO41000021U_20261201T054647.png
+NO4100001J5,Christmas Vibes,https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/10/NO4100001J5_20261201T054634.png
 NO2100005II,Cozy Vibes,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/NO2100005II_20260609T045032SQUARE.png&amp;h=250
 NO2100009MO,Storm Vibes,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/NO2100009MO_20260609T045140SQUARE.png&amp;h=250
 NO21000083D,Rainy Day Vibes,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/NO21000083D_20260609T045126SQUARE.png&amp;h=250
@@ -3573,19 +3585,11 @@ NOBD400006QF,Grjngo - Western Movies,https://tvpdotcomdynamiclogopeu.samsungclou
 NO37000073R,Youlook Western,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/NO37000073R_20251209T005008SQUARE.png&amp;h=250
 NO1900011D2,Western Bound,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/NO1900011D2_20260727T041049SQUARE.png&amp;h=250
 NO2200004S7,Chills &amp; Thrills,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/NO2200004S7_20261102T070833SQUARE.png&amp;h=250
+NO300004OI,Sony One Action HITS,https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/10/NO300004OI_20260421T124128.png
 NOBC1800002JO,Pluto TV Action,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/NOBC1800002JO_20250114T080637SQUARE.png&amp;h=250
 NOBD23000013H,Action Hollywood Movies,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/NOBD23000013H_20250121T011705SQUARE.png&amp;h=250
 NO2200006T2,RomCom TV,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/NO2200006T2_20260707T053942SQUARE.png&amp;h=250
 NO800001XP,Youlook Film Hits Action,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/NO800001XP_20260901T055608SQUARE.png&amp;h=250
-NO4200001IQ,Antiques Roadshow,
-NO4100001J5,Christmas Vibes,
-NO420000210,Doctor Who,
-NO41000021U,Holiday Fireplace Vibes,
-NO1700002YC,Manchester City,
-NO18000013S,Real Emergency,
-NO300004OI,Sony One Action HITS,
-NO300002V9,Sony One Comedy TV,
-NO3000076Q,Sony One FAVES,
 NZBD2800003HM,Christmas Movies,https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/NZBD2800003HM_20261117T052415SQUARE.png&amp;h=250
 NZ800008FX,CNA International,https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/NZ800008FX_20261117T052404SQUARE.png&amp;h=250
 NZ1100002ZP,Exposed,https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/NZ1100002ZP_20261110T043740SQUARE.png&amp;h=250
@@ -3660,8 +3664,10 @@ NZ4000001O6,Mark Rober TV,https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize
 NZ4000008B3,Challenge Accepted,https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/NZ4000008B3_20260812T033417SQUARE.png&amp;h=250
 NZ4000003T9,The Try Guys,https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/NZ4000003T9_20260812T034137SQUARE.png&amp;h=250
 NZ4000002OX,Brave Wilderness,https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/NZ4000002OX_20260812T033346SQUARE.png&amp;h=250
+NZ34000092S,COPS Reloaded,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/NZ34000092S_20261201T052144.png
 NZBC900011J9,IRONBOAR,https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/NZBC900011J9_20260812T031534SQUARE.png&amp;h=250
 NZBC900013VW,INTROUBLE,https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/NZBC900013VW_20260812T031537SQUARE.png&amp;h=250
+NZ3400012WK,Jail,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/NZ3400012WK_20261201T052206.png
 NZ2300008J1,Ghost,https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/NZ2300008J1_20260812T033553SQUARE.png&amp;h=250
 NZBC17000205S,Haunt TV,https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/NZBC17000205S_20260812T031453SQUARE.png&amp;h=250
 NZ9000085G,Ghost Hunters,https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/NZ9000085G_20260812T033559SQUARE.png&amp;h=250
@@ -3787,10 +3793,8 @@ NZ1400008VZ,Beach Bonfire Vibes,https://tvpdotcomdynamiclogopus.samsungcloud.tv/
 NZ1400009H5,Ocean Vibes,https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/NZ1400009H5_20260812T033801SQUARE.png&amp;h=250
 NZ1200006ZO,Hanukkah Vibes,https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/NZ1200006ZO_20260908T033755SQUARE.png&amp;h=250
 NZBD38000037K,Fireplace Vibes,https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/NZBD38000037K_20260812T031415SQUARE.png&amp;h=250
+NZ39000014S,Christmas Vibes,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/NZ39000014S_20261201T052151.png
 NZ3900002V5,Holiday Fireplace Vibes,https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/NZ3900002V5_20261110T043751SQUARE.png&amp;h=250
-NZ39000014S,Christmas Vibes,
-NZ34000092S,COPS Reloaded,
-NZ3400012WK,Jail,
 PH600002MO,Free Movies,https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/PH600002MO_20261026T044329SQUARE.png&amp;h=250
 PH4100005WT,Premier Sports 2,https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/PH4100005WT_20261110T043940SQUARE.png&amp;h=250
 PH4100004ML,Premier Sports,https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/PH4100004ML_20261110T043933SQUARE.png&amp;h=250
@@ -3801,6 +3805,7 @@ PH3600010CG,Luke Nguyen's World,https://tvpdotcomdynamiclogopus.samsungcloud.tv/
 PH21000019N,Asian Drama,https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/PH21000019N_20261026T044313SQUARE.png&amp;h=250
 PH8000047L,Samurai vs Ninja,https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/PH8000047L_20261026T044335SQUARE.png&amp;h=250
 PH9000038L,Bilyonaryo,https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/PH9000038L_20261110T043913SQUARE.png&amp;h=250
+PH3900004LH,Christmas Vibes,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/PH3900004LH_20261201T051529.png
 PH2700001G0,Breaking News by LeadStory,https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/PH2700001G0_20261110T043859SQUARE.png&amp;h=250
 PH800003II,News World,https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/PH800003II_20261110T043929SQUARE.png&amp;h=250
 PH2600001YB,Breaking Sports News,https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/PH2600001YB_20261110T043854SQUARE.png&amp;h=250
@@ -3896,7 +3901,6 @@ PH5000002OY,Time2Rlx,https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=
 PH1300005P3,Stingray SPA,https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/PH1300005P3_20260812T012846SQUARE.png&amp;h=250
 PH34000018B,Fireplace Vibes,https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/PH34000018B_20261006T043637SQUARE.png&amp;h=250
 PH34000020D,Ocean Vibes,https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/PH34000020D_20261006T043659SQUARE.png&amp;h=250
-PH3900004LH,Christmas Vibes,
 PT26000058C,Euronews LIVE,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/PT26000058C_20250415T021017SQUARE.png&amp;h=250
 PT3100002TV,Conan O'Brien TV,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/PT3100002TV_20250826T004443SQUARE.png&amp;h=250
 PT38000021H,Dhar Mann TV,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/PT38000021H_20251111T012548SQUARE.png&amp;h=250
@@ -3922,11 +3926,14 @@ PTBB700024S8,Bloomberg Originals,https://tvpdotcomdynamiclogopeu.samsungcloud.tv
 PT30000010K,Tennis TV,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/PT30000010K_20250923T011839SQUARE.png&amp;h=250
 PT3800001EC,Red Bull TV,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/PT3800001EC_20251125T103105SQUARE.png&amp;h=250
 PT1100002N0,Barça 24H,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/PT1100002N0_20261102T070856SQUARE.png&amp;h=250
+PT1700002WR,Manchester City,https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/10/PT1700002WR_20261208T062145.png
 PT3100001XU,INTER 24/7,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/PT3100001XU_20251202T002759SQUARE.png&amp;h=250
 PTBD32000011G,MAVTV Motorsports Network,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/PTBD32000011G_20250114T080806SQUARE.png&amp;h=250
 PT1200002I1,Metal.Rocks,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/PT1200002I1_20260609T045700SQUARE.png&amp;h=250
 PT1700001BX,ELEVN,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/PT1700001BX_20260707T054037SQUARE.png&amp;h=250
 PTBB70000925,Qwest TV,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/PTBB70000925_20250114T082106SQUARE.png&amp;h=250
+PT4100004GY,Holiday Fireplace Vibes,https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/10/PT4100004GY_20261201T054748.png
+PT4100003Z9,Christmas Vibes,https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/10/PT4100003Z9_20261201T054741.png
 PT21000046K,Cozy Vibes,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/PT21000046K_20260609T045638SQUARE.png&amp;h=250
 PT2100008S0,Storm Vibes,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/PT2100008S0_20260609T045729SQUARE.png&amp;h=250
 PT21000079Q,Rainy Day Vibes,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/PT21000079Q_20260609T045715SQUARE.png&amp;h=250
@@ -3940,9 +3947,7 @@ PT2100003N9,Pingu,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=htt
 PT26000041A,Em família - Rakuten TV,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/PT26000041A_20250114T082115SQUARE.png&amp;h=250
 PTBB700003GG,MyTime Movie Network,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/PTBB700003GG_20250114T080744SQUARE.png&amp;h=250
 PT500002ZM,Top Movies - Rakuten TV,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/PT500002ZM_20250422T043402SQUARE.png&amp;h=250
-PT4100003Z9,Christmas Vibes,
-PT4100004GY,Holiday Fireplace Vibes,
-PT1700002WR,Manchester City,
+SA2800002O7,العربية,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/SA2800002O7_20261006T034445SQUARE.png&amp;h=250
 SA22000083L,سولد أوت,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/SA22000083L_20260505T040254SQUARE.png&amp;h=250
 SA16000063O,أكشن,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/SA16000063O_20261006T034441SQUARE.png&amp;h=250
 SA13000023J,Top Gear,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/SA13000023J_20241015T040729SQUARE.png&amp;h=250
@@ -3960,13 +3965,17 @@ SA2900001O7,Tennis+,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=h
 SA4000002P9,INTER 24/7,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/SA4000002P9_20251202T002802SQUARE.png&amp;h=250
 SA29000044C,WedoTV Sports,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/SA29000044C_20260324T035610SQUARE.png&amp;h=250
 SA9000011W,Barça 24H,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/SA9000011W_20261102T070907SQUARE.png&amp;h=250
+SA17000091I,Manchester City,https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/10/SA17000091I_20261208T062152.png
 SA29000026X,WedoTV Big Stories,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/SA29000026X_20260310T032143SQUARE.png&amp;h=250
 SA2900003NM,WedoTV Cars,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/SA2900003NM_20260915T042143SQUARE.png&amp;h=250
+SA2800004PT,المشهد,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/SA2800004PT_20261006T034449SQUARE.png&amp;h=250
 SA3000019S,France 24,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/SA3000019S_20250826T004437SQUARE.png&amp;h=250
 SA23000016H,Al Jazeera,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/SA23000016H_20251118T015539SQUARE.png&amp;h=250
 SA40000016Z,Bloomberg TV+,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/SA40000016Z_20260120T031536SQUARE.png&amp;h=250
 SA1400001N4,CNN Headlines International,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/SA1400001N4_20260929T042538SQUARE.png&amp;h=250
+SA28000036I,الحدث,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/SA28000036I_20260915T042149SQUARE.png&amp;h=250
 SA30000109R,NewsWorld,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/SA30000109R_20260721T040908SQUARE.png&amp;h=250
+SA280000583,الشرق للأخبار,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/SA280000583_20260915T042153SQUARE.png&amp;h=250
 SA2800006RE,CNBC Arabia,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/SA2800006RE_20260915T042138SQUARE.png&amp;h=250
 SA300002R3,Euronews,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/SA300002R3_20261006T034434SQUARE.png&amp;h=250
 SA600002PB,ألوان Z,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/SA600002PB_20250812T090930SQUARE.png&amp;h=250
@@ -3987,7 +3996,6 @@ SA3400002HE,عالم الجزيرة,https://tvpdotcomdynamiclogopeu.samsungcloud
 SA2200006CF,كارتون,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/SA2200006CF_20250909T014702SQUARE.png&amp;h=250
 SA800001CB,Mr Bean Animated,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/SA800001CB_20260622T064520SQUARE.png&amp;h=250
 SA4400001V9,Metal.Rocks,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/SA4400001V9_20260609T045155SQUARE.png&amp;h=250
-SA17000091I,Manchester City,
 SEBC1400005PO,The Wicked Tuna Channel,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/SEBC1400005PO_20261117T042149SQUARE.png&amp;h=250
 SE2600007GG,100% Jul - Rakuten TV,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/SE2600007GG_20261117T042111SQUARE.png&amp;h=250
 SE900001PB,Mr Bean Animated,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/SE900001PB_20261117T042132SQUARE.png&amp;h=250
@@ -4003,6 +4011,7 @@ SEBD1100010V8,Homes Under The Hammer,https://tvpdotcomdynamiclogopeu.samsungclou
 SEBB1600002O1,Don't Tell The Bride,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/SEBB1600002O1_20250617T031642SQUARE.png&amp;h=250
 SE50000393,Project Runway,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/SE50000393_20260113T032702SQUARE.png&amp;h=250
 SE50000152,Escape to the Country,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/SE50000152_20250513T010619SQUARE.png&amp;h=250
+SE4200001JB,Antiques Roadshow,https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/10/SE4200001JB_20261201T054935.png
 SE3800002KS,LADbible,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/SE3800002KS_20251028T010637SQUARE.png&amp;h=250
 SEBC3400008O1,Robot Wars by Mech+,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/SEBC3400008O1_20250114T073602SQUARE.png&amp;h=250
 SE500002SE,Family Feud,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/SE500002SE_20250819T032418SQUARE.png&amp;h=250
@@ -4023,6 +4032,8 @@ SEBC47000041H,Love Pets,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?u
 SEBC35000032T,5-Minuters Pyssel,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/SEBC35000032T_20250114T082025SQUARE.png&amp;h=250
 SE4000003YS,AW TV,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/SE4000003YS_20260622T064642SQUARE.png&amp;h=250
 SE21000017M,Rookie Blue,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/SE21000017M_20250808T153522SQUARE.png&amp;h=250
+SE300003G3,Sony One FAVES,https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/10/SE300003G3_20260421T124227.png
+SE180000217,Real Emergency,https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/10/SE180000217_20261208T062403.png
 SEBD3300001J7,Andromeda,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/SEBD3300001J7_20250114T073447SQUARE.png&amp;h=250
 SEBD3300003DU,Relic Hunter,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/SEBD3300003DU_20250114T073600SQUARE.png&amp;h=250
 SE2100004NQ,BBC Series,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/SE2100004NQ_20251111T012638SQUARE.png&amp;h=250
@@ -4030,6 +4041,7 @@ SEBD3300002RD,Mutant X,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?ur
 SEBB39000058L,Martial Universe - Hela Serien,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/SEBB39000058L_20250114T073545SQUARE.png&amp;h=250
 SE1700004SR,CJ ENM K-Reality,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/SE1700004SR_20260915T042338SQUARE.png&amp;h=250
 SEBD4100001PY,Zee One,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/SEBD4100001PY_20250304T015615SQUARE.png&amp;h=250
+SE42000022L,Doctor Who,https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/10/SE42000022L_20261201T054947.png
 SE200052IG,Series K Edge,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/SE200052IG_20260505T040405SQUARE.png&amp;h=250
 SE44000014S,Series K: Heart,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/SE44000014S_20251209T005057SQUARE.png&amp;h=250
 SE200051JB,Series K Legacy,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/SE200051JB_20260505T040409SQUARE.png&amp;h=250
@@ -4090,6 +4102,7 @@ SE19000108B,HY Super Sport 1,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/res
 SEBD1100005ZP,FIFA+,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/SEBD1100005ZP_20260721T041047SQUARE.png&amp;h=250
 SE3200002ZP,DFB Play TV,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/SE3200002ZP_20260707T054330SQUARE.png&amp;h=250
 SE11000019G,Barça 24H,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/SE11000019G_20261102T071007SQUARE.png&amp;h=250
+SE1700006DG,Manchester City,https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/10/SE1700006DG_20261208T062348.png
 SE1900008AW,Real Madrid TV,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/SE1900008AW_20260707T052727SQUARE.png&amp;h=250
 SE3100001G4,INTER 24/7,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/SE3100001G4_20251118T015553SQUARE.png&amp;h=250
 SE3900002KO,FIFA+ Women,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/SE3900002KO_20251028T010632SQUARE.png&amp;h=250
@@ -4110,6 +4123,8 @@ SE4700001SM,CJ ENM K-POP,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?
 SE10000010V,SMTOWN,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/SE10000010V_20260929T042704SQUARE.png&amp;h=250
 SE1200003M8,Metal.Rocks,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/SE1200003M8_20260609T045352SQUARE.png&amp;h=250
 SE700009RN,ELEVN,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/SE700009RN_20260714T040555SQUARE.png&amp;h=250
+SE4100003FD,Holiday Fireplace Vibes,https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/10/SE4100003FD_20261201T054954.png
+SE4100002XO,Christmas Vibes,https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/10/SE4100002XO_20261201T054941.png
 SEBB700001Y4,Deluxe Lounge HD,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/SEBB700001Y4_20260915T042329SQUARE.png&amp;h=250
 SE1900004WR,Cozy Vibes,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/SE1900004WR_20260528T052159SQUARE.png&amp;h=250
 SE1900005DH,Storm Vibes,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/SE1900005DH_20260528T052327SQUARE.png&amp;h=250
@@ -4136,6 +4151,7 @@ SE1900009RL,HY Star Movies,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resiz
 SE2600008H5,Dramafilmer - Rakuten TV,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/SE2600008H5_20260707T054737SQUARE.png&amp;h=250
 SE2600006N1,Romantik - Rakuten TV,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/SE2600006N1_20250114T074128SQUARE.png&amp;h=250
 SEBD3100001MW,Sparkle Movies,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/SEBD3100001MW_20250114T074138SQUARE.png&amp;h=250
+SE3000044R,Sony One Comedy HITS,https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/10/SE3000044R_20261201T055000.png
 SEBC16000099B,Pluto TV Komedi,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/SEBC16000099B_20250114T074119SQUARE.png&amp;h=250
 SE2600005CP,Komedifilmer - Rakuten TV,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/SE2600005CP_20260707T054401SQUARE.png&amp;h=250
 SE26000024J,Actionfilmer - Rakuten TV,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/SE26000024J_20260707T054315SQUARE.png&amp;h=250
@@ -4150,14 +4166,6 @@ SEBD2300001MS,Action Hollywood Movies,https://tvpdotcomdynamiclogopeu.samsungclo
 SE22000037C,ActionZone,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/SE22000037C_20260929T042709SQUARE.png&amp;h=250
 SE2200006FI,Romcom TV,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/SE2200006FI_20260707T054422SQUARE.png&amp;h=250
 SEBD190000468,Youlook Film Hits Action,https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/SEBD190000468_20260707T054455SQUARE.png&amp;h=250
-SE4200001JB,Antiques Roadshow,
-SE4100002XO,Christmas Vibes,
-SE42000022L,Doctor Who,
-SE4100003FD,Holiday Fireplace Vibes,
-SE1700006DG,Manchester City,
-SE180000217,Real Emergency,
-SE3000044R,Sony One Comedy HITS,
-SE300003G3,Sony One FAVES,
 SG3600010GG,CNA International,https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/SG3600010GG_20261110T044124SQUARE.png&amp;h=250
 SG1300016H0,MasterChef,https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/SG1300016H0_20261110T044127SQUARE.png&amp;h=250
 SG3100006J4,Mr Bean Animated,https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/SG3100006J4_20261110T044134SQUARE.png&amp;h=250
@@ -4257,7 +4265,7 @@ SG50000022E,Time2Rlx,https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=
 SG1300003ZO,Stingray SPA,https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/SG1300003ZO_20260812T015539SQUARE.png&amp;h=250
 SG3400002K9,Fireplace Vibes,https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/SG3400002K9_20261006T043806SQUARE.png&amp;h=250
 SG3400001SQ,Ocean Vibes,https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/SG3400001SQ_20261006T043828SQUARE.png&amp;h=250
-SG390000237,Christmas Vibes,
+SG390000237,Christmas Vibes,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/SG390000237_20261201T051722.png
 TH3600012W7,Thairath TV,https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/TH3600012W7_20261110T044321SQUARE.png&amp;h=250
 TH3600009GL,CNA International,https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/TH3600009GL_20261026T044528SQUARE.png&amp;h=250
 TH4100019SI,Undercover Boss,https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/TH4100019SI_20260929T042654SQUARE.png&amp;h=250
@@ -4350,7 +4358,7 @@ TH36000049G,Time2Rlx,https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=
 TH13000047A,Stingray SPA,https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/TH13000047A_20260812T021825SQUARE.png&amp;h=250
 TH3400001P0,Fireplace Vibes,https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/TH3400001P0_20261006T043851SQUARE.png&amp;h=250
 TH3400002B6,Ocean Vibes,https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/TH3400002B6_20261006T043855SQUARE.png&amp;h=250
-TH3900006KW,Christmas Vibes,
+TH3900006KW,Christmas Vibes,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/TH3900006KW_20261201T052719.png
 USBA3000041ZP,Movie Hub,https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBA3000041ZP_20261120T235823SQUARE.png&amp;h=250
 US3000017V6,Chicago Med,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US3000017V6_20261228T194147SQUARE.png
 USBC1300008AZ,Plated,https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBC1300008AZ_20261120T235846SQUARE.png&amp;h=250
@@ -4947,222 +4955,222 @@ US2900004L2,Luxe Fireplace Vibes,https://tvpdotcomdynamiclogopus.samsungcloud.tv
 USBA3800004EL,Fireplace Vibes,https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBA3800004EL_20260421T143340SQUARE.png&amp;h=250
 US3600005FR,Holiday Fireplace Vibes,https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US3600005FR_20261102T091205SQUARE.png&amp;h=250
 US3600006IN,Christmas Vibes,https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US3600006IN_20261102T091154SQUARE.png&amp;h=250
-USBD4200005LE,10 TAMPA BAY,
-US3900002Q7,10TV,
-USBD3300003ZH,11ALIVE,
-USBD4200006QZ,12NEWS,
-US17000141O,13 News Now,
-US1700007WX,13 On Your Side,
-USBD420001406,13 WTHR,
-US2400003DG,24/7 Now News Dayton,
-US200073JF,25 News KXXV / KRHD,
-USBD4200013QY,5 On Your Side,
-USBD3000200T,6abc Philadelphia,
-USBD42000020Q,9NEWS,
-US1400002J8,ABC10,
-USBD2500014ON,ABC11 North Carolina,
-USBC4400009WT,ABC13 Houston,
-USBC600016FD,ABC15 Arizona,
-USBD250001581,ABC30 Central CA,
-USBD42000221D,ABC6 News Columbus,
-USBC4400010RH,ABC7 Bay Area,
-USBD300019RE,ABC7 Chicago,
-USBD300018E4,ABC7 Los Angeles,
-USBD300017KE,ABC7 New York,
-USBC600020KB,ABC7 WWSB,
-USBC1000018KZ,Action News Jax,
-US700009AA,Arizona's Family,
-US700006QS,Atlanta News First,
-USBC39000078O,Boston 25,
-US380000137,CBS 6 Richmond WTVR,
-USBD1200028IB,CBS News Baltimore,
-USBD2700010WB,CBS News Bay Area,
-USBD1200014PF,CBS News Boston,
-USBD7000081I,CBS News Chicago,
-USBD1700013GB,CBS News Colorado,
-US2300001U1,CBS News Detroit,
-USBD7000099T,CBS News Los Angeles,
-USBD1200030UU,CBS News Miami,
-USBD1200031DR,CBS News Minnesota,
-USBD12000275I,CBS News New York,
-USBD700005NB,CBS News Philadelphia,
-USBD1200029SG,CBS News Pittsburgh,
-USBD2700012MU,CBS News Sacramento,
-USBD17000129L,CBS News Texas,
-USBD5100001W6,CBS2 News Salt Lake,
-US1700009YI,CBS8,
-US700001QW,Channel 3 Eyewitness News,
-US3300005V2,CHGO Sports,
-USBC50000977,Cleveland 19 News Plus,
-US3300007XN,DNVR Sports,
-US1700006DM,First Coast News,
-USBC600014FT,FOX 13 Salt Lake,
-US200066WD,FOX 47 News Lansing,
-USBC500005PQ,FOX 8 WVUE New Orleans,
-USBD45000015M,FOX LOCAL Atlanta,
-USBD450000253,FOX LOCAL Austin,
-USBD3300002A3,FOX LOCAL Chicago,
-USBD1200013ET,FOX LOCAL Dallas-Fort Worth,
-USBD4500008KW,FOX LOCAL Detroit,
-USBD2700008BI,FOX LOCAL Houston,
-USBD2700020OY,FOX LOCAL Los Angeles,
-USBD45000071K,FOX LOCAL Milwaukee,
-USBD4500003S8,FOX LOCAL Minnesota,
-USBD2700009DK,FOX LOCAL New York,
-USBD4500004WO,FOX LOCAL Orlando,
-USBD2700021HP,FOX LOCAL Philadelphia,
-USBD45000096U,FOX LOCAL Phoenix,
-USBD2700019N0,FOX LOCAL San Francisco,
-USBD450000577,FOX LOCAL Seattle,
-USBD45000068X,FOX LOCAL Tampa Bay,
-USBD2700018KT,FOX LOCAL Washington DC,
-USBD2700006UF,FOX13 Memphis,
-US3800002KX,FOX17 West Michigan,
-USBD2700007BL,FOX23 Tulsa,
-US1700012IE,Fox43,
-US1700011Z3,FOX61,
-USBC21000192C,Hawaii News Now,
-US200071IU,Idaho News 6 Boise,
-USBD4200003KA,KARE 11,
-US410000824,KATC News Acadiana,
-USBD5100002EG,KATU2 News Portland,
-US200069G9,KBZK News Bozeman,
-US700008G6,KCTV 5,
-US3200002P6,KDBC News El Paso,
-US1700010GT,KENS 5,
-US1600012X9,KERO 23 Bakersfield,
-US600002XZ,KEYE News Austin,
-USBC36000196C,KGTV San Diego,
-US450001368,KGUN 9 Tucson News,
-USBD42000153D,KGW,
-USBD42000100A,KHOU 11,
-USBD4200004MV,KING 5,
-USBC1000021BG,KIRO Seattle,
-US200068XY,KJRH2 News Oklahoma,
-USBC600015PR,KMGH Denver 7+ News,
-US7000038R,KMOV News 4,
-US2400001L5,KMPH News Fresno,
-US1600009DD,KMTV 3 News Omaha,
-US4500014NY,KOAA News5 Colorado,
-US600010S1,KOKH News Okla. City,
-USBC32000111F,KOLD News 13,
-USBD4200018SW,KOMO News Seattle,
-US450001732,KPAX Missoula,
-US4100011MZ,KRIS Corpus Christi,
-US20007204,KRTV Great Falls,
-US4100009LE,KSBY News,
-USBC390000406,KSHB 41 Kansas City,
-US600006BT,KSNV News Las Vegas,
-US3800006HR,KTNV 13 Action News,
-US1600010WN,KTVH News Helena,
-US17000130I,KVUE,
-US380000501,LEX18 Lexington,
-US4000065HN,N+ Univision 24/7 Los Angeles,
-US40000672P,N+ Univision 24/7 Nueva York,
-USBC3200005A0,NBC Bay Area News,
-USBC10000037I,NBC Boston News,
-USBC1500002OJ,NBC Chicago News,
-USBC1500006LK,NBC Connecticut News,
-USBC15000058Z,NBC Dallas Fort Worth News,
-USBC1300007Z8,NBC Los Angeles News,
-USBC1300014R0,NBC New York News,
-USBC1500003VX,NBC Philadelphia News,
-USBC3200006YA,NBC San Diego News,
-USBC1500007HN,NBC South Florida News,
-USBC1500004LO,NBC Washington, DC News,
-US200070ZJ,NBC26 Green Bay,
-USBC1500001FW,News 12 New York,
-US3800004JC,News 3 WTKR Norfolk,
-USBC360002051,News 5 Cleveland,
-US3300006EC,PHLY Sports,
-US41000125A,Q2 News Billings,
-US3300014MB,SLVR SoCal,
-USBC4400020H7,Telemundo California,
-USBC4400019I1,Telemundo Florida,
-USBC4400021Q3,Telemundo Noreste,
-USBC4400018D0,Telemundo Texas,
-US4100007JT,TMJ4 News Milwaukee,
-USBC600003ZY,Very Baltimore by WBAL-TV,
-USBC6000095O,Very Carolina by WXII,
-USBC210001762,Very Iowa by KCCI,
-USBC60000489,Very Kansas City by KMBC/KCWE,
-USBC21000187L,Very Maine by WMTW,
-USBC600005A0,Very Milwaukee by WISN 12,
-USBC600007NW,Very New Mexico by KOAT,
-USBC600006OO,Very Oklahoma by KOCO,
-USBC3600017DT,Very Orlando by WESH 2,
-USBC600008HZ,Very Pennsylvania by WGAL,
-USBC3600018E1,Very Pittsburgh by WTAE,
-USBC600002A6,Very Sacramento by KCRA,
-USBC3600016PW,Very South Florida by WPBF,
-USBC1500008Z8,WAVE News,
-USBC2100020VG,WBAY Action 2 News,
-USBD4200019GF,WBFF News Baltimore,
-USBC500007W8,WBRC FOX6 News,
-US700004OA,WBTV News,
-US320000396,WCIV News Charleston,
-US1400004HN,WCNC,
-US38000031M,WCPO 9 Cincinnati,
-USBD3500046GS,WFAA,
-US3300001TG,WFMY News 2,
-USBC3600021AI,WFTS Tampa Bay,
-USBC1000014RN,WFTV Orlando,
-USBC10000150Q,WHIO Dayton,
-US6000053B,WHP News Harrisburg,
-US24000022U,WJAC News Johnstown,
-USBD42000211O,WJAR News Providence,
-USBD4200020DR,WJLA ABC7 News D.C.,
-US41000103P,WKBW 7 News Buffalo,
-US600009OG,WKRC News Cincinnati,
-US6000044L,WLOS News Asheville,
-US3200004N9,WLUK News Green Bay,
-US45000154N,WMAR 2 Baltimore,
-USBB3200005EK,WN Atlanta,
-USBC3200014TP,WN Baltimore,
-USBB1900005BN,WN Boston,
-USBC3200001S5,WN Charlotte,
-USBC15000128G,WN Chicago,
-USBC2100001V8,WN Cleveland,
-USBC1500014UR,WN Dallas/Ft Worth,
-USBC13000214S,WN Denver,
-USBC1300018NR,WN Detroit,
-USBB44000139G,WN Houston,
-USBC3200013TC,WN Indianapolis,
-USBC1500011UJ,WN Los Angeles,
-USBC1300020A9,WN Miami,
-USBC13000190M,WN Minneapolis,
-USBC32000165M,WN Nashville,
-USBC1500010A8,WN New York,
-USBC13000229S,WN Orlando,
-USBC1500013VJ,WN Philadelphia,
-USBC1300016YK,WN Phoenix,
-USBC3200004L1,WN Pittsburgh,
-USBC3200002JJ,WN Portland,
-USBC32000155J,WN Raleigh-Durham,
-USBC21000026A,WN Sacramento,
-USBC3200018Z2,WN Salt Lake City,
-USBC32000177I,WN San Diego,
-USBB3600008BU,WN San Francisco,
-USBC1300017VM,WN Seattle,
-USBC3200003AL,WN St Louis,
-USBC1300015UH,WN Tampa,
-USBB4400014OC,WN Washington DC,
-US33000033N,WNEP,
-US600003I9,WOAI News San Antonio,
-US3200005JP,WPDE News Myrtle Beach,
-US600008T7,WPEC News West Palm Beach,
-USBD2500020ST,WPTV West Palm Beach,
-USBC1000016W4,WPXI Pittsburgh,
-US300004UN,WRAL News+,
-USBC1000013YH,WSB Atlanta,
-US3200006RV,WSBT News South Bend,
-USBC1000017D8,WSOC Charlotte,
-US3200007XN,WTOV News Steubenville,
-USBC6000110D,WTVF 5 Nashville,
-US200067EO,WTXL Tallahassee,
-USBD4200001LI,WUSA 9,
-USBC320000952,WVLT News,
-USBC3200008L2,WWBT NBC12 News,
-US600007XB,WWMT News Grand Rapids,
-USBC500010IP,WXIX FOX19 News,
-USBC600013ZE,WXYZ Detroit 7 News,
+USBD4200005LE,10 TAMPA BAY,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBD4200005LE_20260421T144204.png
+US3900002Q7,10TV,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/US3900002Q7_20260421T143914.png
+USBD3300003ZH,11ALIVE,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBD3300003ZH_20260421T144200.png
+USBD4200006QZ,12NEWS,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBD4200006QZ_20250304T041409.png
+US17000141O,13 News Now,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/US17000141O_20261215T094709.png
+US1700007WX,13 On Your Side,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/US1700007WX_20261215T094745.png
+USBD420001406,13 WTHR,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBD420001406_20260421T143842.png
+US2400003DG,24/7 Now News Dayton,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/US2400003DG_20260421T143936.png
+US200073JF,25 News KXXV / KRHD,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/US200073JF_20261125T213853.png
+USBD4200013QY,5 On Your Side,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBD4200013QY_20260421T144009.png
+USBD3000200T,6abc Philadelphia,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBD3000200T_20260421T143908.png
+USBD42000020Q,9NEWS,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBD42000020Q_20260421T144123.png
+US1400002J8,ABC10,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/US1400002J8_20260421T144127.png
+USBD2500014ON,ABC11 North Carolina,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBD2500014ON_20261125T213719.png
+USBC4400009WT,ABC13 Houston,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBC4400009WT_20261125T213951.png
+USBC600016FD,ABC15 Arizona,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBC600016FD_20261125T214415.png
+USBD250001581,ABC30 Central CA,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBD250001581_20261125T214431.png
+USBD42000221D,ABC6 News Columbus,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBD42000221D_20261125T213800.png
+USBC4400010RH,ABC7 Bay Area,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBC4400010RH_20260421T144028.png
+USBD300019RE,ABC7 Chicago,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBD300019RE_20260421T134008.png
+USBD300018E4,ABC7 Los Angeles,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBD300018E4_20260421T134021.png
+USBD300017KE,ABC7 New York,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBD300017KE_20260421T144117.png
+USBC600020KB,ABC7 WWSB,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBC600020KB_20261125T213711.png
+USBC1000018KZ,Action News Jax,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBC1000018KZ_20261125T213727.png
+US700009AA,Arizona's Family,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/US700009AA_20260421T143946.png
+US700006QS,Atlanta News First,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/US700006QS_20260421T143930.png
+USBC39000078O,Boston 25,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBC39000078O_20260421T143924.png
+US380000137,CBS 6 Richmond WTVR,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/US380000137_20260421T134032.png
+USBD1200028IB,CBS News Baltimore,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBD1200028IB_20260421T144147.png
+USBD2700010WB,CBS News Bay Area,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBD2700010WB_20260421T144103.png
+USBD1200014PF,CBS News Boston,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBD1200014PF_20260421T144137.png
+USBD7000081I,CBS News Chicago,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBD7000081I_20260421T144113.png
+USBD1700013GB,CBS News Colorado,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBD1700013GB_20260421T143849.png
+US2300001U1,CBS News Detroit,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/US2300001U1_20260421T144047.png
+USBD7000099T,CBS News Los Angeles,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBD7000099T_20260421T144144.png
+USBD1200030UU,CBS News Miami,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBD1200030UU_20260421T144034.png
+USBD1200031DR,CBS News Minnesota,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBD1200031DR_20261125T214239.png
+USBD12000275I,CBS News New York,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBD12000275I_20260421T144217.png
+USBD700005NB,CBS News Philadelphia,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBD700005NB_20260421T134104.png
+USBD1200029SG,CBS News Pittsburgh,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBD1200029SG_20260421T144050.png
+USBD2700012MU,CBS News Sacramento,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBD2700012MU_20260421T143835.png
+USBD17000129L,CBS News Texas,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBD17000129L_20260421T143904.png
+USBD5100001W6,CBS2 News Salt Lake,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBD5100001W6_20260421T144024.png
+US1700009YI,CBS8,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/US1700009YI_20261215T094726.png
+US700001QW,Channel 3 Eyewitness News,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/US700001QW_20260421T144015.png
+US3300005V2,CHGO Sports,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/US3300005V2_20260421T143403.png
+USBC50000977,Cleveland 19 News Plus,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBC50000977_20260421T133935.png
+US3300007XN,DNVR Sports,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/US3300007XN_20260421T143357.png
+US1700006DM,First Coast News,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/US1700006DM_20260421T134025.png
+USBC600014FT,FOX 13 Salt Lake,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBC600014FT_20261125T214150.png
+US200066WD,FOX 47 News Lansing,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/US200066WD_20261125T214333.png
+USBC500005PQ,FOX 8 WVUE New Orleans,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBC500005PQ_20261125T214128.png
+USBD45000015M,FOX LOCAL Atlanta,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBD45000015M_20260421T144130.png
+USBD450000253,FOX LOCAL Austin,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBD450000253_20261125T214351.png
+USBD3300002A3,FOX LOCAL Chicago,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBD3300002A3_20260421T144207.png
+USBD1200013ET,FOX LOCAL Dallas-Fort Worth,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBD1200013ET_20260421T144057.png
+USBD4500008KW,FOX LOCAL Detroit,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBD4500008KW_20260421T143911.png
+USBD2700008BI,FOX LOCAL Houston,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBD2700008BI_20260421T144021.png
+USBD2700020OY,FOX LOCAL Los Angeles,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBD2700020OY_20260421T134112.png
+USBD45000071K,FOX LOCAL Milwaukee,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBD45000071K_20260421T144041.png
+USBD4500003S8,FOX LOCAL Minnesota,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBD4500003S8_20260421T143918.png
+USBD2700009DK,FOX LOCAL New York,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBD2700009DK_20260421T144230.png
+USBD4500004WO,FOX LOCAL Orlando,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBD4500004WO_20260421T144150.png
+USBD2700021HP,FOX LOCAL Philadelphia,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBD2700021HP_20260421T144214.png
+USBD45000096U,FOX LOCAL Phoenix,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBD45000096U_20260421T144044.png
+USBD2700019N0,FOX LOCAL San Francisco,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBD2700019N0_20260421T144210.png
+USBD450000577,FOX LOCAL Seattle,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBD450000577_20260421T143949.png
+USBD45000068X,FOX LOCAL Tampa Bay,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBD45000068X_20260421T144110.png
+USBD2700018KT,FOX LOCAL Washington DC,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBD2700018KT_20260421T144002.png
+USBD2700006UF,FOX13 Memphis,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBD2700006UF_20261125T214359.png
+US3800002KX,FOX17 West Michigan,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/US3800002KX_20260421T144141.png
+USBD2700007BL,FOX23 Tulsa,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBD2700007BL_20261125T213912.png
+US1700012IE,Fox43,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/US1700012IE_20261215T094735.png
+US1700011Z3,FOX61,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/US1700011Z3_20260421T134051.png
+USBC21000192C,Hawaii News Now,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBC21000192C_20261125T214013.png
+US200071IU,Idaho News 6 Boise,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/US200071IU_20260421T133950.png
+USBD4200003KA,KARE 11,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBD4200003KA_20260421T144120.png
+US410000824,KATC News Acadiana,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/US410000824_20261125T213859.png
+USBD5100002EG,KATU2 News Portland,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBD5100002EG_20261125T214042.png
+US200069G9,KBZK News Bozeman,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/US200069G9_20260421T133957.png
+US700008G6,KCTV 5,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/US700008G6_20260421T134108.png
+US3200002P6,KDBC News El Paso,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/US3200002P6_20261125T214252.png
+US1700010GT,KENS 5,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/US1700010GT_20261215T094717.png
+US1600012X9,KERO 23 Bakersfield,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/US1600012X9_20261125T214157.png
+US600002XZ,KEYE News Austin,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/US600002XZ_20260421T143839.png
+USBC36000196C,KGTV San Diego,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBC36000196C_20260421T143956.png
+US450001368,KGUN 9 Tucson News,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/US450001368_20260421T134036.png
+USBD42000153D,KGW,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBD42000153D_20260421T143952.png
+USBD42000100A,KHOU 11,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBD42000100A_20260421T144053.png
+USBD4200004MV,KING 5,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBD4200004MV_20260421T144157.png
+USBC1000021BG,KIRO Seattle,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBC1000021BG_20261125T214259.png
+US200068XY,KJRH2 News Oklahoma,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/US200068XY_20260421T134039.png
+USBC600015PR,KMGH Denver 7+ News,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBC600015PR_20261125T214136.png
+US7000038R,KMOV News 4,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/US7000038R_20261125T213815.png
+US2400001L5,KMPH News Fresno,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/US2400001L5_20260421T143959.png
+US1600009DD,KMTV 3 News Omaha,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/US1600009DD_20260728T010608.png
+US4500014NY,KOAA News5 Colorado,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/US4500014NY_20260421T133939.png
+US600010S1,KOKH News Okla. City,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/US600010S1_20260421T144100.png
+USBC32000111F,KOLD News 13,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBC32000111F_20261125T214422.png
+USBD4200018SW,KOMO News Seattle,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBD4200018SW_20260421T144154.png
+US450001732,KPAX Missoula,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/US450001732_20260421T133942.png
+US4100011MZ,KRIS Corpus Christi,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/US4100011MZ_20261125T214226.png
+US20007204,KRTV Great Falls,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/US20007204_20260421T133946.png
+US4100009LE,KSBY News,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/US4100009LE_20261125T214307.png
+USBC390000406,KSHB 41 Kansas City,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBC390000406_20260421T143829.png
+US600006BT,KSNV News Las Vegas,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/US600006BT_20260421T144134.png
+US3800006HR,KTNV 13 Action News,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/US3800006HR_20260421T143744.png
+US1600010WN,KTVH News Helena,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/US1600010WN_20261125T214142.png
+US17000130I,KVUE,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/US17000130I_20260421T134100.png
+US380000501,LEX18 Lexington,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/US380000501_20260421T143826.png
+US4000065HN,N+ Univision 24/7 Los Angeles,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/US4000065HN_20261106T175019.png
+US40000672P,N+ Univision 24/7 Nueva York,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/US40000672P_20261106T175026.png
+USBC3200005A0,NBC Bay Area News,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBC3200005A0_20261125T214035.png
+USBC10000037I,NBC Boston News,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBC10000037I_20261125T213738.png
+USBC1500002OJ,NBC Chicago News,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBC1500002OJ_20261125T214233.png
+USBC1500006LK,NBC Connecticut News,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBC1500006LK_20261125T213705.png
+USBC15000058Z,NBC Dallas Fort Worth News,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBC15000058Z_20261125T213846.png
+USBC1300007Z8,NBC Los Angeles News,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBC1300007Z8_20260421T143634.png
+USBC1300014R0,NBC New York News,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBC1300014R0_20260421T143921.png
+USBC1500003VX,NBC Philadelphia News,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBC1500003VX_20261125T213833.png
+USBC3200006YA,NBC San Diego News,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBC3200006YA_20261125T213826.png
+USBC1500007HN,NBC South Florida News,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBC1500007HN_20260421T143650.png
+USBC1500004LO,NBC Washington, DC News,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBC1500004LO_20261125T214049.png
+US200070ZJ,NBC26 Green Bay,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/US200070ZJ_20260421T134047.png
+USBC1500001FW,News 12 New York,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBC1500001FW_20261125T213651.png
+US3800004JC,News 3 WTKR Norfolk,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/US3800004JC_20260421T143533.png
+USBC360002051,News 5 Cleveland,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBC360002051_20260421T143823.png
+US3300006EC,PHLY Sports,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/US3300006EC_20260421T143400.png
+US41000125A,Q2 News Billings,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/US41000125A_20261125T213924.png
+US3300014MB,SLVR SoCal,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/US3300014MB_20250909T002736.png
+USBC4400020H7,Telemundo California,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBC4400020H7_20260421T142232.png
+USBC4400019I1,Telemundo Florida,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBC4400019I1_20260421T142239.png
+USBC4400021Q3,Telemundo Noreste,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBC4400021Q3_20260421T142236.png
+USBC4400018D0,Telemundo Texas,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBC4400018D0_20260421T142249.png
+US4100007JT,TMJ4 News Milwaukee,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/US4100007JT_20260421T143943.png
+USBC600003ZY,Very Baltimore by WBAL-TV,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBC600003ZY_20261125T214022.png
+USBC6000095O,Very Carolina by WXII,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBC6000095O_20261125T214026.png
+USBC210001762,Very Iowa by KCCI,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBC210001762_20261125T213919.png
+USBC60000489,Very Kansas City by KMBC/KCWE,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBC60000489_20261125T213822.png
+USBC21000187L,Very Maine by WMTW,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBC21000187L_20261125T213646.png
+USBC600005A0,Very Milwaukee by WISN 12,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBC600005A0_20261125T214123.png
+USBC600007NW,Very New Mexico by KOAT,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBC600007NW_20261125T213734.png
+USBC600006OO,Very Oklahoma by KOCO,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBC600006OO_20261125T214407.png
+USBC3600017DT,Very Orlando by WESH 2,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBC3600017DT_20260727T081010.png
+USBC600008HZ,Very Pennsylvania by WGAL,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBC600008HZ_20261125T214031.png
+USBC3600018E1,Very Pittsburgh by WTAE,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBC3600018E1_20260727T081004.png
+USBC600002A6,Very Sacramento by KCRA,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBC600002A6_20260727T081047.png
+USBC3600016PW,Very South Florida by WPBF,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBC3600016PW_20260727T081016.png
+USBC1500008Z8,WAVE News,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBC1500008Z8_20261125T213744.png
+USBC2100020VG,WBAY Action 2 News,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBC2100020VG_20261125T214007.png
+USBD4200019GF,WBFF News Baltimore,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBD4200019GF_20260421T144220.png
+USBC500007W8,WBRC FOX6 News,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBC500007W8_20261125T214245.png
+US700004OA,WBTV News,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/US700004OA_20260421T143852.png
+US320000396,WCIV News Charleston,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/US320000396_20261125T214117.png
+US1400004HN,WCNC,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/US1400004HN_20260421T144031.png
+US38000031M,WCPO 9 Cincinnati,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/US38000031M_20260421T134029.png
+USBD3500046GS,WFAA,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBD3500046GS_20260421T144227.png
+US3300001TG,WFMY News 2,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/US3300001TG_20260421T143927.png
+USBC3600021AI,WFTS Tampa Bay,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBC3600021AI_20260421T143933.png
+USBC1000014RN,WFTV Orlando,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBC1000014RN_20261125T213752.png
+USBC10000150Q,WHIO Dayton,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBC10000150Q_20261125T214325.png
+US6000053B,WHP News Harrisburg,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/US6000053B_20260421T143901.png
+US24000022U,WJAC News Johnstown,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/US24000022U_20261125T214219.png
+USBD42000211O,WJAR News Providence,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBD42000211O_20261125T214204.png
+USBD4200020DR,WJLA ABC7 News D.C.,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBD4200020DR_20260421T144107.png
+US41000103P,WKBW 7 News Buffalo,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/US41000103P_20261125T213659.png
+US600009OG,WKRC News Cincinnati,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/US600009OG_20260421T144224.png
+US6000044L,WLOS News Asheville,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/US6000044L_20260421T144005.png
+US3200004N9,WLUK News Green Bay,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/US3200004N9_20260421T143832.png
+US45000154N,WMAR 2 Baltimore,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/US45000154N_20260421T134012.png
+USBB3200005EK,WN Atlanta,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBB3200005EK_20260421T144401.png
+USBC3200014TP,WN Baltimore,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBC3200014TP_20260421T144357.png
+USBB1900005BN,WN Boston,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBB1900005BN_20260421T134152.png
+USBC3200001S5,WN Charlotte,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBC3200001S5_20260421T144319.png
+USBC15000128G,WN Chicago,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBC15000128G_20260421T144240.png
+USBC2100001V8,WN Cleveland,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBC2100001V8_20260421T144315.png
+USBC1500014UR,WN Dallas/Ft Worth,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBC1500014UR_20260421T144246.png
+USBC13000214S,WN Denver,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBC13000214S_20260421T144322.png
+USBC1300018NR,WN Detroit,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBC1300018NR_20260421T144237.png
+USBB44000139G,WN Houston,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBB44000139G_20260421T144302.png
+USBC3200013TC,WN Indianapolis,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBC3200013TC_20260421T144335.png
+USBC1500011UJ,WN Los Angeles,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBC1500011UJ_20260421T144341.png
+USBC1300020A9,WN Miami,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBC1300020A9_20260421T144338.png
+USBC13000190M,WN Minneapolis,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBC13000190M_20260421T144259.png
+USBC32000165M,WN Nashville,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBC32000165M_20260421T144306.png
+USBC1500010A8,WN New York,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBC1500010A8_20260421T144344.png
+USBC13000229S,WN Orlando,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBC13000229S_20260421T144256.png
+USBC1500013VJ,WN Philadelphia,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBC1500013VJ_20260421T144234.png
+USBC1300016YK,WN Phoenix,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBC1300016YK_20260421T144354.png
+USBC3200004L1,WN Pittsburgh,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBC3200004L1_20260421T144332.png
+USBC3200002JJ,WN Portland,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBC3200002JJ_20260421T134156.png
+USBC32000155J,WN Raleigh-Durham,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBC32000155J_20260421T144328.png
+USBC21000026A,WN Sacramento,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBC21000026A_20260421T144325.png
+USBC3200018Z2,WN Salt Lake City,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBC3200018Z2_20260421T144309.png
+USBC32000177I,WN San Diego,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBC32000177I_20260421T144253.png
+USBB3600008BU,WN San Francisco,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBB3600008BU_20260421T144249.png
+USBC1300017VM,WN Seattle,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBC1300017VM_20260421T144312.png
+USBC3200003AL,WN St Louis,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBC3200003AL_20260421T144243.png
+USBC1300015UH,WN Tampa,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBC1300015UH_20260421T144351.png
+USBB4400014OC,WN Washington DC,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBB4400014OC_20260421T144348.png
+US33000033N,WNEP,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/US33000033N_20261125T213945.png
+US600003I9,WOAI News San Antonio,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/US600003I9_20261125T213959.png
+US3200005JP,WPDE News Myrtle Beach,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/US3200005JP_20260421T143846.png
+US600008T7,WPEC News West Palm Beach,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/US600008T7_20261125T214106.png
+USBD2500020ST,WPTV West Palm Beach,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBD2500020ST_20260421T144038.png
+USBC1000016W4,WPXI Pittsburgh,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBC1000016W4_20261125T213930.png
+US300004UN,WRAL News+,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/US300004UN_20260421T143855.png
+USBC1000013YH,WSB Atlanta,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBC1000013YH_20261125T214211.png
+US3200006RV,WSBT News South Bend,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/US3200006RV_20260421T143939.png
+USBC1000017D8,WSOC Charlotte,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBC1000017D8_20261125T214058.png
+US3200007XN,WTOV News Steubenville,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/US3200007XN_20261125T214341.png
+USBC6000110D,WTVF 5 Nashville,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBC6000110D_20261125T213905.png
+US200067EO,WTXL Tallahassee,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/US200067EO_20260421T133953.png
+USBD4200001LI,WUSA 9,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBD4200001LI_20241112T001628.png
+USBC320000952,WVLT News,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBC320000952_20261125T213839.png
+USBC3200008L2,WWBT NBC12 News,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBC3200008L2_20261125T213807.png
+US600007XB,WWMT News Grand Rapids,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/US600007XB_20260421T143858.png
+USBC500010IP,WXIX FOX19 News,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBC500010IP_20261125T213938.png
+USBC600013ZE,WXYZ Detroit 7 News,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/10/USBC600013ZE_20261125T214316.png
