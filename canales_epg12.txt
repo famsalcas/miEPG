@@ -1,5 +1,6 @@
 # Fuente: https://raw.githubusercontent.com/matthuisman/i.mjh.nz/refs/heads/master/SamsungTVPlus/us.xml
 USBA3000041ZP,Movie Hub,https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBA3000041ZP_20261120T235823SQUARE.png&amp;h=250
+US3000017V6,Chicago Med,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US3000017V6_20261228T194147SQUARE.png
 USBC1300008AZ,Plated,https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBC1300008AZ_20261120T235846SQUARE.png&amp;h=250
 US21000043S,MeatEater,https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US21000043S_20261120T235940SQUARE.png&amp;h=250
 US300003S3,Pawn Stars,https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US300003S3_20261120T235955SQUARE.png&amp;h=250
@@ -39,7 +40,10 @@ US1600002OK,Lifetime Movies Love &amp; Drama,https://tvpdotcomdynamiclogopus.sam
 USBD17000117B,MovieSphere,https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD17000117B_20241105T024212SQUARE.png&amp;h=250
 USBA300017PK,Pluto TV Fantastic,https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBA300017PK_20261116T193805SQUARE.png&amp;h=250
 US18000163F,Miramax Movie Channel,https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US18000163F_20261009T160639SQUARE.png&amp;h=250
+USAJ30000148W,CINEVAULT,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USAJ30000148W_20260421T133423SQUARE.png
+USBB3200015M8,CINEVAULT: Classics,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBB3200015M8_20260421T133902SQUARE.png
 USAJ26000054W,Paramount Movie Channel,https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USAJ26000054W_20261106T174914SQUARE.png&amp;h=250
+USBB3200030CG,Universal Movies,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBB3200030CG_20261208T205126SQUARE.png
 USBD700011RE,Gravitas Movies,https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD700011RE_20241203T004808SQUARE.png&amp;h=250
 USBC3900018K6,MyTime Movie Network,https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBC3900018K6_20240520T223400SQUARE.png&amp;h=250
 USAJ30000122O,NEW KMOVIES,https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USAJ30000122O_20260812T022135SQUARE.png&amp;h=250
@@ -56,6 +60,7 @@ US4500003B0,Wild West TV,https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?
 USBC3200020QF,Western Bound,https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBC3200020QF_20250623T224734SQUARE.png&amp;h=250
 US190000918,Wanted: Dead or Alive,https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US190000918_20260421T133736SQUARE.png&amp;h=250
 USBA300035FV,Porchlight,https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBA300035FV_20240528T020917SQUARE.png&amp;h=250
+US1800010NE,Lassie,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US1800010NE_20260421T133921SQUARE.png
 US18000078A,Little House on the Prairie,https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US18000078A_20261120T235929SQUARE.png&amp;h=250
 USBD1200002PM,get TV,https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD1200002PM_20260421T134200SQUARE.png&amp;h=250
 USBD1200021JM,Shout! TV,https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD1200021JM_20250401T004834SQUARE.png&amp;h=250
@@ -128,6 +133,7 @@ US160000159,Live PD Presents,https://tvpdotcomdynamiclogopus.samsungcloud.tv/res
 US900059YT,A&amp;E Live PD: Greatest Shifts,https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US900059YT_20260528T041942SQUARE.png&amp;h=250
 USBD42000250Q,American Crimes,https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD42000250Q_20260901T055738SQUARE.png&amp;h=250
 US10000092P,COPS,https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US10000092P_20260421T142126SQUARE.png&amp;h=250
+US1900005VB,Oxygen True Crimes Archive,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US1900005VB_20260707T035819SQUARE.png
 USBB52000236D,Crime ThrillHer,https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBB52000236D_20260811T043527SQUARE.png&amp;h=250
 USBB5200022PY,Crimes Cults Killers,https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBB5200022PY_20250805T005746SQUARE.png&amp;h=250
 USBB3200017MY,Forensic Files,https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBB3200017MY_20260922T055601SQUARE.png&amp;h=250
@@ -145,12 +151,16 @@ US2900010UT,Bondi Rescue,https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?
 US2100006EH,Challenge Accepted,https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US2100006EH_20261109T015452SQUARE.png&amp;h=250
 USBD170000771,Little Women: LA,https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD170000771_20250805T005821SQUARE.png&amp;h=250
 USBC3900021HS,Dance Moms,https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBC3900021HS_20260929T044330SQUARE.png&amp;h=250
+US18000133I,E! Keeping Up,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US18000133I_20260707T035813SQUARE.png
+US18000059V,Real Housewives Vault,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US18000059V_20261218T191731SQUARE.png
+US1800003BG,Bravo Vault,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US1800003BG_20261125T213631SQUARE.png
 USBC440000193,Matched Married Meet,https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBC440000193_20250929T231758SQUARE.png&amp;h=250
 USBA3000093U,MTV Pluto TV,https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBA3000093U_20260421T133520SQUARE.png&amp;h=250
 US3900011JQ,The Hills/Laguna Beach,https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US3900011JQ_20260616T032129SQUARE.png&amp;h=250
 US3900012LC,Jersey Shore,https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US3900012LC_20260811T043536SQUARE.png&amp;h=250
 US39000134M,Teen Mom,https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US39000134M_20260421T142302SQUARE.png&amp;h=250
 USBB520002604,Perform,https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBB520002604_20250325T015251SQUARE.png&amp;h=250
+US1800008PZ,Bad Girls Club,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US1800008PZ_20260421T133855SQUARE.png
 USBD12000061R,All Reality We TV,https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD12000061R_20241014T232207SQUARE.png&amp;h=250
 USBD1200005XR,All Weddings We TV,https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD1200005XR_20251125T030838SQUARE.png&amp;h=250
 USBD17000040J,Bring It!,https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD17000040J_20250520T211342SQUARE.png&amp;h=250
@@ -185,6 +195,7 @@ USBD25000138Y,At Home with Family Handyman,https://tvpdotcomdynamiclogopus.samsu
 USBC3200022W6,Tastemade Home,https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBC3200022W6_20240910T003655SQUARE.png&amp;h=250
 US2100008CW,TheSorryGirls TV,https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US2100008CW_20260421T143231SQUARE.png&amp;h=250
 USBB40000028E,NBC LX Home,https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBB40000028E_20250325T014929SQUARE.png&amp;h=250
+USBB3200024V5,Million Dollar Listing Vault,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBB3200024V5_20260421T142931SQUARE.png
 USBD1200022S1,The Design Network,https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD1200022S1_20250415T010006SQUARE.png&amp;h=250
 USBD4200017GS,PBS Antiques Roadshow,https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD4200017GS_20240520T221538SQUARE.png&amp;h=250
 USBC600018CF,Antiques Roadshow UK,https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBC600018CF_20260907T200500SQUARE.png&amp;h=250
@@ -253,6 +264,7 @@ US4100001KP,Women's Sports Network,https://tvpdotcomdynamiclogopus.samsungcloud.
 US400001M2,PGA Tour,https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US400001M2_20250616T221728SQUARE.png&amp;h=250
 US4600010KE,DP World Tour,https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US4600010KE_20260421T143337SQUARE.png&amp;h=250
 USBB400000145,GolfPass,https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBB400000145_20260818T061041SQUARE.png&amp;h=250
+US4100032SP,Rick Shiels Golf TV,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US4100032SP_20261221T201145SQUARE.png
 USBC600001QL,T2,https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBC600001QL_20260707T035924SQUARE.png&amp;h=250
 USBD4200016QR,PickleballTV,https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD4200016QR_20240520T220130SQUARE.png&amp;h=250
 USBD12000183X,Billiard TV,https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD12000183X_20250428T223415SQUARE.png&amp;h=250
@@ -278,7 +290,9 @@ USBC3200019WF,NHRA TV,https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url
 US17000281T,Donut,https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US17000281T_20260303T094105SQUARE.png&amp;h=250
 USBD4200011W4,Hagerty,https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD4200011W4_20240709T002126SQUARE.png&amp;h=250
 USAJ3504545A,Cars,https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USAJ3504545A_20260421T142850SQUARE.png&amp;h=250
+US44000290Q,Monster Jam,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US44000290Q_20261215T090616SQUARE.png
 US400002PS,Animation+,https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US400002PS_20250902T225851SQUARE.png&amp;h=250
+US3500021O4,Jimmy Fallon TV,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US3500021O4_20261208T205213SQUARE.png
 US4000004N1,Letterman TV,https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US4000004N1_20260505T062520SQUARE.png&amp;h=250
 USBD120001614,Conan O'Brien TV,https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD120001614_20260421T143126SQUARE.png&amp;h=250
 US4100038R9,AFV with Alfonso Ribeiro,https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US4100038R9_20261023T223546SQUARE.png&amp;h=250
@@ -292,6 +306,7 @@ USBC1300009VM,LOL! Network,https://tvpdotcomdynamiclogopus.samsungcloud.tv/resiz
 US2500009PQ,BET x Tyler Perry Comedy,https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US2500009PQ_20261008T213604SQUARE.png&amp;h=250
 US1900011ZN,Are We There Yet?,https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US1900011ZN_20261009T160616SQUARE.png&amp;h=250
 US1800015K5,National Lampoon,https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US1800015K5_20260714T040825SQUARE.png&amp;h=250
+US350000563,GET Comedy,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US350000563_20260421T143347SQUARE.png
 US3700002P0,Laff More,https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US3700002P0_20260421T143015SQUARE.png&amp;h=250
 US4500009VV,BBC Comedy,https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US4500009VV_20260421T143330SQUARE.png&amp;h=250
 US170002608,Mr. Bean Animated,https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US170002608_20250826T234547SQUARE.png&amp;h=250
@@ -301,6 +316,7 @@ US1900012GD,The Conners,https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?u
 US4100028ZF,According to Jim,https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US4100028ZF_20261023T182348SQUARE.png&amp;h=250
 USBA300019WF,TV Land Sitcoms,https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBA300019WF_20260421T143002SQUARE.png&amp;h=250
 USBB3500003D6,Family Ties,https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBB3500003D6_20260421T142903SQUARE.png&amp;h=250
+US18000096O,Saved by the Bell,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US18000096O_20260421T143424SQUARE.png
 USBC4400004KK,Just for Laughs GAGS,https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBC4400004KK_20260421T143113SQUARE.png&amp;h=250
 USAJ3504702A,FailArmy,https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USAJ3504702A_20240520T215836SQUARE.png&amp;h=250
 US4100039PO,America’s Funniest Home Videos,https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US4100039PO_20251125T030910SQUARE.png&amp;h=250
@@ -375,6 +391,7 @@ US800014B2,Z Nation,https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=h
 USBD1200004NS,The Walking Dead Universe,https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD1200004NS_20261001T230824SQUARE.png&amp;h=250
 US1900002QK,Universal Monsters,https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US1900002QK_20260421T142339SQUARE.png&amp;h=250
 US39000221B,Tales from the Crypt,https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US39000221B_20261117T052553SQUARE.png&amp;h=250
+US1800014CG,Alfred Hitchcock Presents,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US1800014CG_20260421T142108SQUARE.png
 USBD1200007FE,OuterSphere,https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD1200007FE_20240611T050306SQUARE.png&amp;h=250
 US300002BE,The Curse of Oak Island,https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US300002BE_20261103T171632SQUARE.png&amp;h=250
 USBC4400006BR,Haunt TV,https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBC4400006BR_20241014T232155SQUARE.png&amp;h=250
@@ -441,12 +458,15 @@ USBD50000048H,Caillou,https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url
 US1600011FY,Barney and Friends,https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US1600011FY_20260915T035200SQUARE.png&amp;h=250
 USBD350002338,Baby Einstein,https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD350002338_20260414T005514SQUARE.png&amp;h=250
 USBD490000209,Barbie and Friends,https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD490000209_20260414T005516SQUARE.png&amp;h=250
+US2900011CJ,My Little Pony,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US2900011CJ_20260421T142205SQUARE.png
 USBC4400012QS,Strawberry Shortcake,https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBC4400012QS_20260915T035056SQUARE.png&amp;h=250
 US1000015RF,Grizzy and the Lemmings,https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US1000015RF_20260804T045917SQUARE.png&amp;h=250
 US2000024KD,Johnny Test,https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US2000024KD_20260804T045841SQUARE.png&amp;h=250
 US5100003NU,Pokémon,https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US5100003NU_20260421T141802SQUARE.png&amp;h=250
 US1000003G8,Yu-Gi-Oh,https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US1000003G8_20260414T005637SQUARE.png&amp;h=250
 US2200007QG,Ninja Kidz,https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US2200007QG_20260421T141947SQUARE.png&amp;h=250
+US2900012T8,Power Rangers,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US2900012T8_20260421T142220SQUARE.png
+US29000168D,Transformers,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US29000168D_20260505T062527SQUARE.png
 US2900013AY,Hot Wheels Action,https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US2900013AY_20260421T142012SQUARE.png&amp;h=250
 USBA2300001S8,The LEGO Channel,https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBA2300001S8_20260414T005632SQUARE.png&amp;h=250
 USBD3300020PM,Sonic The Hedgehog,https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD3300020PM_20260414T005621SQUARE.png&amp;h=250
@@ -477,6 +497,7 @@ US41000060J,WAPA+,https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=htt
 USBB3200016HO,Telemundo Al Día,https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBB3200016HO_20260421T142051SQUARE.png&amp;h=250
 US3000005RS,Noticias Telemundo Ahora,https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US3000005RS_20260421T142020SQUARE.png&amp;h=250
 US1800002UQ,El Señor de los Cielos,https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US1800002UQ_20260721T032643SQUARE.png&amp;h=250
+US1800004S5,Caso Cerrado,https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US1800004S5_20260421T142132SQUARE.png
 USBA300040WR,Estrella TV,https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBA300040WR_20240520T212527SQUARE.png&amp;h=250
 USAJ2200020N4,Estrella News,https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USAJ2200020N4_20240520T212525SQUARE.png&amp;h=250
 US2200003ZN,Curiosity Motores,https://tvpdotcomdynamiclogopus.samsungcloud.tv/resize?url=https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US2200003ZN_20240910T003743SQUARE.png&amp;h=250
@@ -598,13 +619,9 @@ USBD300018E4,ABC7 Los Angeles,
 USBD300017KE,ABC7 New York,
 USBC600020KB,ABC7 WWSB,
 USBC1000018KZ,Action News Jax,
-US1800014CG,Alfred Hitchcock Presents,
 US700009AA,Arizona's Family,
 US700006QS,Atlanta News First,
-US1800008PZ,Bad Girls Club,
 USBC39000078O,Boston 25,
-US1800003BG,Bravo Vault,
-US1800004S5,Caso Cerrado,
 US380000137,CBS 6 Richmond WTVR,
 USBD1200028IB,CBS News Baltimore,
 USBD2700010WB,CBS News Bay Area,
@@ -624,12 +641,8 @@ USBD5100001W6,CBS2 News Salt Lake,
 US1700009YI,CBS8,
 US700001QW,Channel 3 Eyewitness News,
 US3300005V2,CHGO Sports,
-US3000017V6,Chicago Med,
-USAJ30000148W,CINEVAULT,
-USBB3200015M8,CINEVAULT: Classics,
 USBC50000977,Cleveland 19 News Plus,
 US3300007XN,DNVR Sports,
-US18000133I,E! Keeping Up,
 US1700006DM,First Coast News,
 USBC600014FT,FOX 13 Salt Lake,
 US200066WD,FOX 47 News Lansing,
@@ -656,10 +669,8 @@ US3800002KX,FOX17 West Michigan,
 USBD2700007BL,FOX23 Tulsa,
 US1700012IE,Fox43,
 US1700011Z3,FOX61,
-US350000563,GET Comedy,
 USBC21000192C,Hawaii News Now,
 US200071IU,Idaho News 6 Boise,
-US3500021O4,Jimmy Fallon TV,
 USBD4200003KA,KARE 11,
 US410000824,KATC News Acadiana,
 USBD5100002EG,KATU2 News Portland,
@@ -693,11 +704,7 @@ US600006BT,KSNV News Las Vegas,
 US3800006HR,KTNV 13 Action News,
 US1600010WN,KTVH News Helena,
 US17000130I,KVUE,
-US1800010NE,Lassie,
 US380000501,LEX18 Lexington,
-USBB3200024V5,Million Dollar Listing Vault,
-US44000290Q,Monster Jam,
-US2900011CJ,My Little Pony,
 US4000065HN,N+ Univision 24/7 Los Angeles,
 US40000672P,N+ Univision 24/7 Nueva York,
 USBC3200005A0,NBC Bay Area News,
@@ -715,21 +722,14 @@ US200070ZJ,NBC26 Green Bay,
 USBC1500001FW,News 12 New York,
 US3800004JC,News 3 WTKR Norfolk,
 USBC360002051,News 5 Cleveland,
-US1900005VB,Oxygen True Crimes Archive,
 US3300006EC,PHLY Sports,
-US2900012T8,Power Rangers,
 US41000125A,Q2 News Billings,
-US18000059V,Real Housewives Vault,
-US4100032SP,Rick Shiels Golf TV,
-US18000096O,Saved by the Bell,
 US3300014MB,SLVR SoCal,
 USBC4400020H7,Telemundo California,
 USBC4400019I1,Telemundo Florida,
 USBC4400021Q3,Telemundo Noreste,
 USBC4400018D0,Telemundo Texas,
 US4100007JT,TMJ4 News Milwaukee,
-US29000168D,Transformers,
-USBB3200030CG,Universal Movies,
 USBC600003ZY,Very Baltimore by WBAL-TV,
 USBC6000095O,Very Carolina by WXII,
 USBC210001762,Very Iowa by KCCI,
